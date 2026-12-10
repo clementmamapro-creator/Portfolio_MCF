@@ -71,7 +71,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
   <span class="tag"><i></i>Disponible pour un CDI dès janvier 2027, Île-de-France</span>
   <h1>Je conçois des applications Power Platform que les équipes utilisent vraiment.</h1>
   <p class="lead">Trois ans à SNCF Voyageurs, d'abord au contact des voyageurs, puis à construire les outils des équipes : Power Apps, Power Automate, Power BI, et maintenant des agents IA avec Copilot Studio.</p>
-  <div class="btns"><a class="btn p" href="#apps">Essayer mes applications</a><a class="btn" href="#certifs">Voir mes certifications</a></div>
+  <div class="btns"><a class="btn p" href="#apps">Essayer mes applications</a><a class="btn" href="#certifs">Voir mes attestations</a></div>
  </div>
  <div class="stage" aria-label="Démo animée de l'application LAGIT+">
   <canvas id="three" aria-hidden="true"></canvas>
@@ -93,7 +93,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
  <div><strong data-n="9000">0</strong><span>salariés utilisent mes applications Power Apps</span></div>
  <div><strong data-n="6">0</strong><span>pipelines de données Airflow et dbt en production</span></div>
  <div><strong data-n="12">0</strong><span>modules dans l'application AJIG</span></div>
- <div><strong>Expert</strong><span>certifié Power BI par Orsys, 2026</span></div>
+ <div><strong>Expert</strong><span>formation Power BI Orsys validée, 2026</span></div>
 </div></section>
 
 <style>
@@ -248,20 +248,26 @@ select,button,input{font:inherit;font-size:16px}
 
 <style>
 .certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cert img{display:block;width:100%;margin-top:14px;border:1px solid var(--line)}button.cert{font:inherit;color:inherit;text-align:left;cursor:zoom-in;width:100%}button.cert:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(10,12,18,.86);display:grid;place-items:center;padding:20px}#lb[hidden]{display:none}#lb img{max-width:min(960px,100%);max-height:86vh;background:#fff}#lbX{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border:0;background:#fff;color:#15171c;font-weight:600;cursor:pointer}
 .cert{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px;min-height:200px}
-.cert::after{content:"Clément Ferry Mama  portfolio  copie non contractuelle  Clément Ferry Mama  portfolio";position:absolute;inset:-40%;display:flex;align-items:center;justify-content:center;transform:rotate(-24deg);font:600 22px/2.2 Poppins;color:var(--ink);opacity:.06;pointer-events:none;text-align:center}
+
 .cert h3{font-size:20px;margin:10px 0 6px}.cert p{margin:0;color:var(--mute);font-size:14px}
 .lvl{display:flex;gap:6px;margin-top:16px}.lvl i{flex:1;height:8px;border-radius:4px;background:var(--coral)}
 @media(max-width:760px){.certs{grid-template-columns:1fr}}
 </style>
 <section class="band" id="certifs"><div class="in">
- <h2>Certifications et diplômes</h2>
- <p class="lead">Les attestations sont affichées avec un filigrane à mon nom. Les originaux sont disponibles sur demande.</p>
+ <h2>Formations et diplômes</h2>
+ <p class="lead">Parcours Power BI complet chez Orsys, du niveau débutant au niveau expert, chaque niveau validé par une évaluation. Les attestations sont affichées avec un filigrane, et les informations personnelles sont masquées. Cliquez pour agrandir.</p>
  <div class="certs">
-  <div class="cert reveal"><span class="chip">Orsys, 2026</span><h3>Power BI, niveau Expert</h3><p>Après les niveaux débutant et avancé. Modélisation, DAX, Power Query, gestion des espaces de travail.</p><div class="lvl"><i></i><i></i><i></i></div></div>
+  <button class="cert reveal" data-img="certifs/cert_exp.webp"><span class="chip">Orsys, octobre 2026, 3 jours</span><h3>Power BI Expert</h3><p>Langage M, DAX avancé, optimisation des rapports, détection des traitements longs.</p><div class="lvl"><i></i><i></i><i></i></div><img src="certifs/cert_exp.webp" alt="Attestation Power BI Expert, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_avc.webp"><span class="chip">Orsys, décembre 2025, 2 jours</span><h3>Power BI avancé</h3><p>Requêtes sur sources hétérogènes, colonnes et mesures DAX, diffusion des rapports.</p><div class="lvl"><i></i><i></i><i style="opacity:.2"></i></div><img src="certifs/cert_avc.webp" alt="Attestation Power BI avancé, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, novembre 2025, 1 jour</span><h3>Power BI débutant</h3><p>Sources de données, visuels, rapports et partage.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_rgpd.webp"><span class="chip">SNCF Voyageurs, 2024</span><h3>RGPD, salariés en contact clients</h3><p>Protection des données personnelles, confidentialité, violations de données.</p><img src="certifs/cert_rgpd.webp" alt="Certificat formation RGPD" loading="lazy"></button>
   <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Mastère Data Engineer</h3><p>Titre RNCP, en alternance à SNCF Voyageurs.</p></div>
   <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Master Chef de Projet et Marketing Digital</h3><p>Gestion de projet IT, recueil des besoins, conduite du changement.</p></div>
  </div>
+ <div id="lb" hidden><button id="lbX" aria-label="Fermer">Fermer</button><img id="lbI" alt=""></div>
 </div></section>
 
 <style>
@@ -394,6 +400,9 @@ render();
 
 /* inclinaison 3D des maquettes */
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.demo').forEach(d=>{const a=d.querySelector('.app');d.addEventListener('pointermove',e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;a.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`});d.addEventListener('pointerleave',()=>a.style.transform='')});
+/* attestations */
+document.querySelectorAll('button.cert').forEach(b=>b.addEventListener('click',()=>{$('#lbI').src=b.dataset.img;$('#lbI').alt=b.querySelector('h3').textContent;$('#lb').hidden=false;$('#lbX').focus()}));
+const closeLb=()=>{$('#lb').hidden=true};$('#lbX').onclick=closeLb;$('#lb').onclick=e=>{if(e.target.id==='lb')closeLb()};addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
 /* chat RAG */
 const conv=[["u","Mon client a-t-il eu une procédure collective ?"],["b","Oui. Une procédure de sauvegarde a été ouverte en mars.","Source : annonce BODACC, mars"],["u","Est-ce que je peux lui accorder 60 jours de paiement ?"],["b","Prudence : son score de risque est élevé. Un acompte ou un délai de 30 jours est plus sûr.","Score expliqué avec SHAP"]];
 let ci=0;const chat=$('#chat');const nextMsg=()=>{if(ci>=conv.length){ci=0;chat.innerHTML=''}const m=conv[ci++];const d=document.createElement('div');d.className='msg '+m[0];d.innerHTML=esc(m[1])+(m[2]?`<small>${esc(m[2])}</small>`:'');chat.append(d)};
@@ -433,9 +442,9 @@ const kb=[
  ["Revue de performance IDFM","J'ai mis en place 6 pipelines Airflow et dbt qui automatisent plus de 10 processus, et un rapport Power BI utilisé par 34 personnes. Environ 80 % de temps de production gagné."],
  ["SOFS","SOFS est un outil Excel et VBA de répartition du personnel sur les trains : heure, voie, taux de couverture, astreinte déclenchée quand un train est découvert. Un outil de pilotage pour les managers."],
  ["Acquit Solutions","Acquit Solutions est mon projet d'IA en production pour les TPE : 6,8 millions de bilans INPI et 3,4 millions d'annonces BODACC ingérés chaque semaine, un scoring testé sur 599 000 entreprises et expliqué avec SHAP, un assistant juridique RAG qui cite ses sources."],
- ["Certifications","Je suis certifié Power BI par Orsys aux niveaux débutant, avancé et expert (2026). Mastère Data Engineer à DSP Digital School of Paris en 2026, Master Chef de Projet et Marketing Digital en 2025."],
+ ["Formations","J'ai suivi tout le parcours de formation Power BI d'Orsys, débutant, avancé puis expert en octobre 2026, chaque niveau validé par une évaluation. Mastère Data Engineer à DSP Digital School of Paris en 2026, Master Chef de Projet et Marketing Digital en 2025. Formation RGPD en 2024."],
  ["Copilot Studio et IA","J'utilise Copilot et Copilot Studio dans l'écosystème Microsoft, et je travaille avec des agents IA au quotidien. Mon projet Acquit Solutions met en production un RAG et un modèle de scoring."],
- ["Formation des équipes","Je forme les équipes à Power BI, notamment à la gestion des espaces de travail, et je les accompagne sur Power Automate. J'ai animé des webinaires de formation sur nos outils."],
+ ["Accompagnement des équipes","J'accompagne les équipes sur Power BI, notamment à la gestion des espaces de travail, et je les accompagne sur Power Automate. J'ai animé des webinaires sur nos outils."],
  ["Parcours","J'ai commencé à SNCF Voyageurs côté expérience client sur la ligne H, avant de passer à la data et à l'IA. Je cherche un CDI en Île-de-France à partir de janvier 2027."],
  ["Contact","Vous pouvez m'écrire à clementmamapro@gmail.com ou sur LinkedIn. Je suis disponible à partir de janvier 2027."]];
 const stop=new Set("le la les un une des de du d l et en à au aux sur pour par avec vous votre vos mon ma mes je j est sont quel quelle quels quelles combien comment qui que quoi qu a ce cet cette il elle on y ne pas plus".split(' '));
@@ -450,7 +459,7 @@ const run=q=>{const qv=vec(norm(q));const r=dv.map((v,i)=>[cos(qv,v),i]).sort((a
  const p=document.createElement('p');p.textContent=kb[r[0][1]][1];const s=document.createElement('p');s.className='src';s.textContent='Source : fiche '+kb[r[0][1]][0];
  const sc=document.createElement('div');sc.className='score';r.slice(0,3).forEach(([v,i])=>{const b=document.createElement('span');b.textContent=kb[i][0]+' '+Math.round(v*100)+' %';sc.append(b)});ans.append(p,s,sc)};
 document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('askQ').value.trim();if(q)run(q)});
-const sg=["Combien d'utilisateurs sur vos applications ?","Avez-vous une certification Power BI ?","Quel projet d'IA avez-vous mis en production ?","Quand êtes-vous disponible ?"];
+const sg=["Combien d'utilisateurs sur vos applications ?","Quelles formations Power BI avez-vous validées ?","Quel projet d'IA avez-vous mis en production ?","Quand êtes-vous disponible ?"];
 const sb=document.getElementById('sugg');sg.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{document.getElementById('askQ').value=t;run(t)};sb.append(b)});
 }
 </script>

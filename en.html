@@ -71,7 +71,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
   <span class="tag"><i></i>Open to a permanent role from January 2027, Paris area</span>
   <h1>I build Power Platform apps that teams actually use.</h1>
   <p class="lead">Three years at SNCF Voyageurs, the French national railway's passenger division: first working with passengers, then building the tools teams rely on. Power Apps, Power Automate, Power BI, and now AI agents with Copilot Studio.</p>
-  <div class="btns"><a class="btn p" href="#apps">Try my apps</a><a class="btn" href="#certifs">See my certifications</a></div>
+  <div class="btns"><a class="btn p" href="#apps">Try my apps</a><a class="btn" href="#certifs">See my certificates</a></div>
  </div>
  <div class="stage" aria-label="Animated demo of the LAGIT+ app">
   <canvas id="three" aria-hidden="true"></canvas>
@@ -93,7 +93,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
  <div><strong data-n="9000">0</strong><span>employees use my Power Apps</span></div>
  <div><strong data-n="6">0</strong><span>Airflow and dbt data pipelines in production</span></div>
  <div><strong data-n="12">0</strong><span>modules in the AJIG app</span></div>
- <div><strong>Expert</strong><span>Power BI certified by Orsys, 2026</span></div>
+ <div><strong>Expert</strong><span>Power BI training passed at Orsys, 2026</span></div>
 </div></section>
 
 <style>
@@ -248,20 +248,26 @@ select,button,input{font:inherit;font-size:16px}
 
 <style>
 .certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cert img{display:block;width:100%;margin-top:14px;border:1px solid var(--line)}button.cert{font:inherit;color:inherit;text-align:left;cursor:zoom-in;width:100%}button.cert:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(10,12,18,.86);display:grid;place-items:center;padding:20px}#lb[hidden]{display:none}#lb img{max-width:min(960px,100%);max-height:86vh;background:#fff}#lbX{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border:0;background:#fff;color:#15171c;font-weight:600;cursor:pointer}
 .cert{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px;min-height:200px}
-.cert::after{content:"Clément Ferry Mama  portfolio  portfolio copy  Clément Ferry Mama  portfolio";position:absolute;inset:-40%;display:flex;align-items:center;justify-content:center;transform:rotate(-24deg);font:600 22px/2.2 Poppins;color:var(--ink);opacity:.06;pointer-events:none;text-align:center}
+
 .cert h3{font-size:20px;margin:10px 0 6px}.cert p{margin:0;color:var(--mute);font-size:14px}
 .lvl{display:flex;gap:6px;margin-top:16px}.lvl i{flex:1;height:8px;border-radius:4px;background:var(--coral)}
 @media(max-width:760px){.certs{grid-template-columns:1fr}}
 </style>
 <section class="band" id="certifs"><div class="in">
- <h2>Certifications and degrees</h2>
- <p class="lead">Certificates are shown with a watermark in my name. Originals available on request.</p>
+ <h2>Training and degrees</h2>
+ <p class="lead">Full Power BI track at Orsys, from beginner to expert, each level passed with an assessment. Certificates are watermarked and personal details are hidden. Click to enlarge.</p>
  <div class="certs">
-  <div class="cert reveal"><span class="chip">Orsys, 2026</span><h3>Power BI, Expert level</h3><p>After the beginner and advanced levels. Data modelling, DAX, Power Query, workspace management.</p><div class="lvl"><i></i><i></i><i></i></div></div>
+  <button class="cert reveal" data-img="certifs/cert_exp.webp"><span class="chip">Orsys, October 2026, 3 days</span><h3>Power BI Expert</h3><p>M language, advanced DAX, report optimisation, finding slow queries.</p><div class="lvl"><i></i><i></i><i></i></div><img src="certifs/cert_exp.webp" alt="Attestation Power BI Expert, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_avc.webp"><span class="chip">Orsys, December 2025, 2 days</span><h3>Power BI advanced</h3><p>Queries across mixed sources, DAX columns and measures, report sharing.</p><div class="lvl"><i></i><i></i><i style="opacity:.2"></i></div><img src="certifs/cert_avc.webp" alt="Attestation Power BI avancé, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, November 2025, 1 day</span><h3>Power BI beginner</h3><p>Data sources, visuals, reports and sharing.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_rgpd.webp"><span class="chip">SNCF Voyageurs, 2024</span><h3>GDPR for customer-facing staff</h3><p>Personal data protection, confidentiality, data breaches.</p><img src="certifs/cert_rgpd.webp" alt="Certificat formation RGPD" loading="lazy"></button>
   <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Mastère Data Engineer</h3><p>State-recognised master's degree, work-study at SNCF Voyageurs.</p></div>
   <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Master Chef de Projet et Marketing Digital</h3><p>IT project management, requirements gathering, change management.</p></div>
  </div>
+ <div id="lb" hidden><button id="lbX" aria-label="Close">Close</button><img id="lbI" alt=""></div>
 </div></section>
 
 <style>
@@ -394,6 +400,9 @@ render();
 
 /* inclinaison 3D des maquettes */
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.demo').forEach(d=>{const a=d.querySelector('.app');d.addEventListener('pointermove',e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;a.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`});d.addEventListener('pointerleave',()=>a.style.transform='')});
+/* attestations */
+document.querySelectorAll('button.cert').forEach(b=>b.addEventListener('click',()=>{$('#lbI').src=b.dataset.img;$('#lbI').alt=b.querySelector('h3').textContent;$('#lb').hidden=false;$('#lbX').focus()}));
+const closeLb=()=>{$('#lb').hidden=true};$('#lbX').onclick=closeLb;$('#lb').onclick=e=>{if(e.target.id==='lb')closeLb()};addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
 /* chat RAG */
 const conv=[["u","Has my customer been through insolvency proceedings?"],["b","Yes. Safeguard proceedings were opened in March.","Source: BODACC notice, March"],["u","Can I give them 60-day payment terms?"],["b","Be careful: their risk score is high. A deposit or 30-day terms is safer.","Score explained with SHAP"]];
 let ci=0;const chat=$('#chat');const nextMsg=()=>{if(ci>=conv.length){ci=0;chat.innerHTML=''}const m=conv[ci++];const d=document.createElement('div');d.className='msg '+m[0];d.innerHTML=esc(m[1])+(m[2]?`<small>${esc(m[2])}</small>`:'');chat.append(d)};
@@ -427,30 +436,30 @@ if(window.THREE&&c){
 <script>
 {
 const kb=[
- ["LAGIT+","LAGIT+ est une application Power Apps que j'ai conçue seul. Plus de 9 000 salariés l'utilisent pour partager les missions terrain entre établissements, avec des notifications par secteur de gare."],
- ["INVENTIM","INVENTIM est une application mobile d'inventaire du patrimoine de 53 stations des lignes L, J et A, construite avec Power Apps, Dataverse, SharePoint et Power Automate. J'ai piloté le projet du cahier des charges à la recette."],
- ["AJIG","AJIG regroupe en 12 modules les comptes rendus des centres opérationnels. Un tableau de bord Power BI suit les salariés, les incidents et les activités en gare. Gain de 15 à 20 minutes par salarié et par jour."],
- ["IDFM performance review","J'ai mis en place 6 pipelines Airflow et dbt qui automatisent plus de 10 processus, et un rapport Power BI utilisé par 34 personnes. About 80% of production time saved."],
- ["SOFS","SOFS est un outil Excel et VBA de répartition du personnel sur les trains : heure, voie, taux de couverture, astreinte déclenchée quand un train est découvert. Un outil de pilotage pour les managers."],
- ["Acquit Solutions","Acquit Solutions est mon projet d'IA en production pour les TPE : 6,8 millions de bilans INPI et 3,4 millions d'annonces BODACC ingérés chaque semaine, un scoring testé sur 599 000 entreprises et expliqué avec SHAP, un assistant juridique RAG qui cite ses sources."],
- ["Certifications","Je suis certifié Power BI par Orsys aux niveaux débutant, avancé et expert (2026). Mastère Data Engineer à DSP Digital School of Paris en 2026, Master Chef de Projet et Marketing Digital en 2025."],
- ["Copilot Studio et IA","J'utilise Copilot et Copilot Studio dans l'écosystème Microsoft, et je travaille avec des agents IA au quotidien. Mon projet Acquit Solutions met en production un RAG et un modèle de scoring."],
- ["Formation des équipes","Je forme les équipes à Power BI, notamment à la gestion des espaces de travail, et je les accompagne sur Power Automate. J'ai animé des webinaires de formation sur nos outils."],
- ["Parcours","J'ai commencé à SNCF Voyageurs côté expérience client sur la ligne H, avant de passer à la data et à l'IA. Je cherche un CDI en Île-de-France à partir de janvier 2027."],
- ["Contact","Vous pouvez m'écrire à clementmamapro@gmail.com ou sur LinkedIn. Je suis disponible à partir de janvier 2027."]];
-const stop=new Set("le la les un une des de du d l et en à au aux sur pour par avec vous votre vos mon ma mes je j est sont quel quelle quels quelles combien comment qui que quoi qu a ce cet cette il elle on y ne pas plus".split(' '));
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9+ ]/g,' ').split(/\s+/).filter(w=>w&&!stop.has(w)).map(w=>w.length>5?w.slice(0,6):w);
+ ["LAGIT+","LAGIT+ is a Power Apps app I designed on my own. More than 9,000 employees use it to share field missions across sites, with push notifications by station area."],
+ ["INVENTIM","INVENTIM is a mobile app to inventory assets across 53 stations on lines L, J and A, built with Power Apps, Dataverse, SharePoint and Power Automate. I led the project from requirements to acceptance testing."],
+ ["AJIG","AJIG gathers operations centre reports in 12 modules. A Power BI dashboard tracks staffing, incidents and station activity. It saves 15 to 20 minutes per employee per day."],
+ ["IDFM performance review","I set up 6 Airflow and dbt pipelines automating more than 10 processes, and a Power BI report used by 34 people. About 80% of production time saved."],
+ ["SOFS","SOFS is an Excel and VBA tool that assigns staff to trains: time, platform, coverage rate, and an on-call alert when a train is uncovered. A steering tool for managers."],
+ ["Acquit Solutions","Acquit Solutions is my AI project in production for small businesses: 6.8 million company accounts and 3.4 million legal notices ingested every week, a scoring model tested on 599,000 companies and explained with SHAP, and a legal RAG assistant that cites its sources."],
+ ["Certificates","I completed the full Orsys Power BI training track, beginner, advanced and then expert in October 2026, each level passed with an assessment. Data Engineering master's from DSP Digital School of Paris (2026), master's in IT project management and digital marketing (2025), GDPR training (2024)."],
+ ["Copilot Studio and AI","I use Copilot and Copilot Studio in the Microsoft ecosystem and work with AI agents every day. My Acquit Solutions project runs a RAG assistant and a scoring model in production."],
+ ["Supporting teams","I coach teams on Power BI, including workspace management, and support them on Power Automate. I have run webinars on our tools."],
+ ["Career","I started at SNCF Voyageurs in customer experience on line H, then moved to data and AI. I am looking for a permanent role in the Paris area from January 2027."],
+ ["Contact","You can reach me at clementmamapro@gmail.com or on LinkedIn. I am available from January 2027. I speak French and English."]];
+const stop=new Set("the a an of to in on for with and or is are do does did you your yours have has how what which who when where can any my i it this that".split(' '));
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9+ ]/g,' ').split(/\s+/).filter(w=>w&&!stop.has(w)).map(w=>w.length>5?w.slice(0,6):w.replace(/s$/,''));
 const docs=kb.map(d=>norm(d[0]+' '+d[1]+' '+d[0]));const df={};docs.forEach(d=>new Set(d).forEach(w=>df[w]=(df[w]||0)+1));
 const idf=w=>Math.log((docs.length+1)/((df[w]||0)+1))+1;
 const vec=t=>{const v={};t.forEach(w=>v[w]=(v[w]||0)+idf(w));return v};const dv=docs.map(vec);
 const cos=(a,b)=>{let s=0,na=0,nb=0;for(const k in a){na+=a[k]**2;if(b[k])s+=a[k]*b[k]}for(const k in b)nb+=b[k]**2;return s/(Math.sqrt(na*nb)||1)};
 const ans=document.getElementById('ans');
 const run=q=>{const qv=vec(norm(q));const r=dv.map((v,i)=>[cos(qv,v),i]).sort((a,b)=>b[0]-a[0]);ans.replaceChildren();
- if(r[0][0]<.08){const p=document.createElement('p');p.textContent="Je n'ai pas trouvé cette information sur ce site. Essayez avec un nom de projet ou un outil.";ans.append(p);return}
- const p=document.createElement('p');p.textContent=kb[r[0][1]][1];const s=document.createElement('p');s.className='src';s.textContent='Source : fiche '+kb[r[0][1]][0];
+ if(r[0][0]<.08){const p=document.createElement('p');p.textContent="I could not find that on this site. Try a project name or a tool.";ans.append(p);return}
+ const p=document.createElement('p');p.textContent=kb[r[0][1]][1];const s=document.createElement('p');s.className='src';s.textContent='Source: '+kb[r[0][1]][0];
  const sc=document.createElement('div');sc.className='score';r.slice(0,3).forEach(([v,i])=>{const b=document.createElement('span');b.textContent=kb[i][0]+' '+Math.round(v*100)+' %';sc.append(b)});ans.append(p,s,sc)};
 document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('askQ').value.trim();if(q)run(q)});
-const sg=["Combien d'utilisateurs sur vos applications ?","Avez-vous une certification Power BI ?","Quel projet d'IA avez-vous mis en production ?","Quand êtes-vous disponible ?"];
+const sg=["How many users do your apps have?","Which Power BI training have you passed?","Which AI project is in production?","When are you available?"];
 const sb=document.getElementById('sugg');sg.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{document.getElementById('askQ').value=t;run(t)};sb.append(b)});
 }
 </script>

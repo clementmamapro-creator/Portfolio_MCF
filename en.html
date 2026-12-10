@@ -253,6 +253,27 @@ select,button,input{font:inherit;font-size:16px}
 .af-lg{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:#51504f}.af-lg i{width:12px;height:12px;display:inline-block;margin-left:10px}
 @media(max-width:700px){.af-grid{grid-template-columns:120px repeat(14,14px)}}
 </style>
+<style>
+.xl-demo{padding:clamp(10px,2vw,22px)}
+.xl{background:#fff;color:#222;border:1px solid #c8c8c8;font:13px "Segoe UI",Inter,system-ui,sans-serif;box-shadow:0 30px 60px -32px rgba(10,40,20,.5)}
+.xl-title{background:#217346;color:#fff;display:flex;justify-content:space-between;padding:7px 12px;font-size:12px}
+.xl-rib{background:#f3f3f3;border-bottom:1px solid #d6d6d6;display:flex;gap:8px;padding:8px 10px;flex-wrap:wrap;align-items:center}
+.xl-rib button{min-height:36px;padding:0 12px;border:1px solid #c6c6c6;background:#fff;color:#222;cursor:pointer;font:inherit}.xl-rib button.pr{background:#217346;color:#fff;border-color:#217346}
+.xl-rib button:focus-visible,.xl-tabs button:focus-visible,.xl input:focus-visible,.xl select:focus-visible{outline:2px solid #e05206;outline-offset:1px}
+.xl-msg{margin-left:auto;background:#e6f2ea;color:#1d5e36;padding:6px 10px;font-size:12px}
+.xl-fx{display:flex;gap:10px;align-items:center;padding:4px 10px;border-bottom:1px solid #d6d6d6}.xl-fx b{font-style:italic;color:#666;font-family:Georgia,serif}.xl-fx code{font:12px ui-monospace,Consolas,monospace;color:#333}
+.xl-body{height:440px;overflow:auto;padding:10px}
+table.xl{border-collapse:collapse;margin-bottom:10px;font-size:12.5px}table.xl th{background:#efefef;color:#555;font-weight:400;border:1px solid #d4d4d4;padding:2px 6px;min-width:70px}table.xl td{border:1px solid #e1e1e1;padding:3px 8px;white-space:nowrap}
+table.xl .rh{background:#efefef;color:#666;text-align:center;min-width:30px;border-color:#d4d4d4}table.xl td.hd{background:#217346;color:#fff;font-weight:600}
+table.xl td.ok{background:#c8f0c8}table.xl td.ko{background:#ffc8c8}table.xl td.dim{color:#aaa;text-decoration:line-through}
+table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
+.xp{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.xp select{font:inherit;min-height:30px}
+.xh{margin:10px 0 4px;font:700 13px "Segoe UI",Inter,sans-serif;color:#217346}
+.xk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:10px}.xk div{border:1px solid #d6d6d6;border-top:4px solid #217346;padding:8px 10px}.xk div.bad{border-top-color:#d83b01}.xk b{font:600 24px "Segoe UI",Inter,sans-serif;display:block}.xk span{font-size:12px;color:#555}
+.xt{border:1px solid #d6d6d6;padding:8px}.xt svg{width:100%;display:block}.xlg{display:flex;gap:6px;align-items:center;font-size:12px;color:#555;flex-wrap:wrap}.xlg i{width:10px;height:10px;display:inline-block;margin-left:10px}
+.xl-tabs{display:flex;gap:2px;background:#f3f3f3;border-top:1px solid #d6d6d6;padding:0 6px;overflow-x:auto}.xl-tabs button{flex:none;min-height:34px;padding:0 14px;border:0;background:transparent;color:#444;cursor:pointer;font:inherit}.xl-tabs button[aria-selected=true]{background:#fff;color:#217346;font-weight:700;border-bottom:3px solid #217346}
+@media(max-width:700px){.xk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 <section class="band" id="apps"><div class="in">
  <h2>Three Power Apps you can try</h2>
  <p class="lead">Each demo reproduces how an app I built at SNCF Voyageurs works. Screens are rebuilt and the data is made up: the company's real data stays inside the company.</p>
@@ -290,12 +311,11 @@ select,button,input{font:inherit;font-size:16px}
 <div class="af"><div class="af-h"><b>Airflow</b><span>DAG revue_performance_idfm</span><span class="af-s" id="afS"></span><button type="button" id="afRun">Lancer le DAG</button></div><div class="af-grid" id="afGrid"></div><div class="af-lg"><i class="ok"></i>success<i class="rt"></i>retried then succeeded<i class="rn"></i>running<i class="no"></i>queued</div></div></div><p class="fake">Concept diagram and simulated run history, no real data.</p></div>
  </article>
 
- <article class="case reveal">
+ <article class="case wide-case reveal">
   <div><span class="chip">Excel, VBA, operations steering</span><h3>SOFS, assigning staff to trains</h3>
-   <ul class="facts"><li>Each train gets a staff member, with departure time and platform.</li><li>Coverage updates live, and on-call staff are alerted when a train is left uncovered.</li><li>A steering tool for managers, built on formalised business rules.</li></ul>
+   <ul class="facts"><li>Imports the train schedule, then assigns trains automatically to morning and evening staff based on their shifts.</li><li>Business rules by time slot and train type, two scenarios (2 or 3 staff) and a minimum of 5 minutes between two trains for the same person.</li><li>Live coverage rate, uncovered trains flagged, and a printable sheet for each staff member.</li></ul>
    <div class="stack-t"><span>Excel</span><span>VBA</span><span>Business rules</span><button type="button" class="gear" data-code="sofs" data-title="SOFS"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>See the code</span></button></div></div>
-  <div class="demo"><div class="app"><div class="apphead">Today's schedule<small id="cov"></small></div><div style="overflow-x:auto"><table class="grid-x" id="sofs"></table></div>
-   <div class="ctl"><button id="sofsBtn">Assign</button><button id="absBtn" style="background:var(--blue)">Simulate an absence</button></div></div><p class="fake">Simulation on sample data, invented names.</p></div>
+  <div class="demo xl-demo"><div class="xl" id="xl"><div class="xl-title"><span>Tableau_de_repartition_SOFS.xlsm</span><span>Excel</span></div><div class="xl-rib"><button type="button" id="xImp"></button><button type="button" id="xChk"></button><button type="button" id="xRun" class="pr"></button><span class="xl-msg" id="xlMsg" hidden></span></div><div class="xl-fx"><b>fx</b><code id="xlFx"></code></div><div class="xl-body" id="xlBody"></div><div class="xl-tabs" id="xlTabs" role="tablist"></div></div><p class="fake">Rebuilt from my workbook and its VBA logic, on a sample day: names and train numbers are invented.</p></div>
  </article>
 </div></section>
 
@@ -597,11 +617,55 @@ btn.onclick=()=>{btn.disabled=true;const r=runs[13];r.fill('no');let i=0;st.text
 }
 
 /* SOFS */
-const trains=[["6h12","Platform 2"],["6h40","Platform 4"],["7h05","Platform 1"],["7h33","Platform 3"],["8h02","Platform 2"]];
-let staff=["Amina K.","Julien P.","Sofia M.","Karim D.","Léa B."],asg=[];
-const drawS=()=>{const c=asg.filter(Boolean).length;$('#sofs').innerHTML='<tr><th>Departure</th><th>Platform</th><th>Staff</th><th>Status</th></tr>'+trains.map((t,i)=>`<tr><td>${t[0]}</td><td>${t[1]}</td><td>${esc(asg[i]||'')}</td><td><span class="pill ${asg[i]?'ok':(asg.length?'ko':'wait')}">${asg[i]?'Covered':(asg.length?'On-call alerted':'To assign')}</span></td></tr>`).join('');$('#cov').textContent='Coverage '+Math.round(c/trains.length*100)+' %'};
-$('#sofsBtn').onclick=()=>{asg=trains.map((t,i)=>staff[i]||null);drawS()};
-$('#absBtn').onclick=()=>{if(!asg.length)asg=trains.map((t,i)=>staff[i]||null);const i=asg.findIndex(Boolean);if(i>-1)asg[i]=null;drawS()};drawS();
+{
+const EN=document.documentElement.lang==='en';
+const T=EN?{tabs:['Dashboard','Settings','Filtered data','Assignment','Staff sheets'],imp:'Import file',chk:'Check settings',run:'Update assignment',day:'Day',scn:'Scenario (2 or 3 staff)',am:'MORNING staff',pm:'EVENING staff',nm:'Name',st:'Start',en:'End',slots:'Time slots',rule:'Rules (scenario 2)',cm:'Comment',k:['Trains','Covered','Not covered (<5 min)','Not covered (off duty)','Coverage'],tn:'Train no.',tm:'Time',tr:'Track',ag:'Assigned staff',ty:'Type',sta:'Status',gap:'Gap (min)',cov:'COVERED',lt5:'NOT COVERED (<5 min)',off:'NOT COVERED (off duty)',ok:'Settings checked: all shifts are valid.',bad:'Check the shifts: an end time is before its start time.',done:'Assignment done.',imported:'File imported: new day loaded.',sheet:'Sheet',date:'Date',tl:'Shifts and trains over the day',lg:['covered','not covered','off duty']}
+:{tabs:['Pilotage','Paramètres','Données filtrées','Répartition SOFS','Fiches salariés'],imp:'Importer le fichier',chk:'Vérifier les paramètres',run:'Actualiser la répartition',day:'Jour',scn:'Scénario (2 ou 3 SOFS)',am:'Salariés MATINÉE',pm:'Salariés SOIRÉE',nm:'Nom',st:'Heure début',en:'Heure fin',slots:'Créneaux horaires',rule:'Règles (scénario 2)',cm:'Commentaire',k:['Trains','Couverts','Non couverts (<5 min)','Non couverts (hors service)','Taux de couverture'],tn:'Numéro de train',tm:'Heure',tr:'Voie',ag:'Salarié affecté',ty:'Type (validé)',sta:'Statut',gap:'Écart (min)',cov:'COUVERT',lt5:'NON COUVERT (<5 min)',off:'NON COUVERT (hors service)',ok:'Paramètres vérifiés : tous les horaires sont valides.',bad:'Vérifiez les horaires : une heure de fin précède une heure de début.',done:'Répartition terminée.',imported:'Fichier importé : nouvelle journée chargée.',sheet:'Feuille',date:'Date',tl:'Services et trains sur la journée',lg:['couvert','non couvert','hors service']};
+const $=s=>document.querySelector(s),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const m=s=>{const[a,b]=s.split(':').map(Number);return a*60+b},hm=x=>String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0');
+let scen=2,tab=0,seed=7,res=[],agentSel=0;
+const AM=[['Léo M. (réserve)','06:00','13:45'],['Sarah K.','07:00','14:47'],['Nora T.','07:00','14:47']];
+const PM=[['Inès R.','14:27','22:12'],['Hugo P.','15:48','23:02'],['Malik D. (réserve)','15:48','23:02']];
+const SL=EN?[['06:00','07:00','Staff1 = VB2N + reuse + EVO split','Morning start'],['07:00','13:45','Staff1 = VB2N ; Staff2 = reuse + EVO split','Morning'],['13:45','14:27','Staff2 = VB2N + reuse + EVO split','End of morning'],['14:27','15:48','Evening staff1 = everything','Handover'],['15:48','22:12','Evening staff1 = VB2N ; evening staff2 = reuse + EVO split','Evening'],['22:12','23:02','Evening staff2 = everything','Late evening']]
+:[['06:00','07:00','Agent1 = VB2N + Réutilisation + Coupe EVO','Début service matinée'],['07:00','13:45','Agent1 = VB2N ; Agent2 = Réutilisation + Coupe EVO','Plage matinée'],['13:45','14:27','Agent2 = VB2N + Réutilisation + Coupe EVO','Transition fin matinée'],['14:27','15:48','Agent1 soir = tout','Passage de relais'],['15:48','22:12','Agent1 soir = VB2N ; Agent2 soir = Réutilisation + Coupe EVO','Soirée'],['22:12','23:02','Agent2 soir = tout','Fin de soirée']];
+let trains=[];
+const gen=()=>{let s=seed;const r=()=>((s=Math.imul(s^s>>>15,s|1)+0x6d2b79f5|0)>>>0)%1000/1000;trains=[];let t=m('06:10');while(t<m('23:00')){const ty=r()<.42?'VB2N':r()<.97?'W NAT':'EVO G1';trains.push({n:String(ty==='VB2N'?130100+Math.floor(r()*899):747000+Math.floor(r()*999)),t,v:10+Math.floor(r()*18),ty});t+=3+Math.floor(r()*14)}};
+const active=(list,t)=>list.filter(a=>m(a[1])<=t&&t<m(a[2]));
+const assign=()=>{const last={};let tour=0;res=trains.map(x=>{const t=x.t;let act=[...active(AM.slice(0,scen),t),...active(PM.slice(0,scen),t)];if(!act.length)return{...x,a:'--',s:'off',g:0};let ch;
+ if(act.length===1)ch=act[0];else if(scen===2){const v=x.ty==='VB2N';if(t<m('07:00'))ch=AM[0];else if(t<m('13:45'))ch=v?AM[0]:AM[1];else if(t<m('14:27'))ch=AM[1];else if(t<m('15:48'))ch=PM[0];else if(t<m('22:12'))ch=v?PM[0]:PM[1];else ch=PM[1];if(!act.includes(ch))ch=act[0]}
+ else{tour=tour%act.length;ch=act[tour++]}
+ const k=ch[0];if(last[k]!=null&&t-last[k]<5)return{...x,a:'--',s:'lt5',g:t-last[k]};last[k]=t;return{...x,a:k,s:'cov',g:0}})};
+const kpis=()=>{const c=s=>res.filter(x=>x.s===s).length,n=res.length;return[n,c('cov'),c('lt5'),c('off'),Math.round(c('cov')/n*1000)/10]};
+const col='ABCDEFGH';
+const grid=(head,rows,cls)=>`<table class="xl"><thead><tr><th class="rh"></th>${head.map((_,i)=>`<th>${col[i]}</th>`).join('')}</tr></thead><tbody><tr><td class="rh">1</td>${head.map(h=>`<td class="hd">${h}</td>`).join('')}</tr>${rows.map((r,i)=>`<tr><td class="rh">${i+2}</td>${r.map((c,j)=>`<td class="${cls?cls(r,j):''}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const stl=s=>({cov:T.cov,lt5:T.lt5,off:T.off})[s];
+const draw=()=>{const k=kpis();let body='';
+ if(tab===0){const W=900,H=60+6*34,x=t=>120+(t-m('06:00'))/(m('23:30')-m('06:00'))*(W-140);const ags=[...AM.slice(0,scen),...PM.slice(0,scen)];
+  let g='';for(let h=6;h<=23;h++)g+=`<line x1="${x(h*60)}" x2="${x(h*60)}" y1="28" y2="${H-10}" stroke="#e3e3e3"/><text x="${x(h*60)}" y="20" font-size="11" text-anchor="middle" fill="#666">${h}h</text>`;
+  ags.forEach((a,i)=>{const y=40+i*34;g+=`<text x="110" y="${y+16}" font-size="12" text-anchor="end" fill="#222">${esc(a[0])}</text><rect x="${x(m(a[1]))}" y="${y+4}" width="${x(m(a[2]))-x(m(a[1]))}" height="18" fill="${i<scen?'#cfe6d6':'#d6e0f2'}" stroke="#217346"/>`;res.filter(r=>r.a===a[0]).forEach(r=>{g+=`<rect x="${x(r.t)-1}" y="${y+2}" width="3" height="22" fill="#1d6b3a"><title>${r.n} ${hm(r.t)}</title></rect>`})});
+  res.filter(r=>r.s!=='cov').forEach(r=>{g+=`<circle cx="${x(r.t)}" cy="${H-14}" r="4" fill="${r.s==='off'?'#7a7a7a':'#d83b01'}"><title>${r.n} ${hm(r.t)}</title></circle>`});
+  body=`<div class="xk">${T.k.map((l,i)=>`<div class="${i===2||i===3?'bad':''}"><b>${i===4?(EN?k[4]+'%':String(k[4])+' %'):k[i]}</b><span>${l}</span></div>`).join('')}</div><div class="xt"><b>${T.tl}</b><svg viewBox="0 0 ${W} ${H}">${g}</svg><div class="xlg"><i style="background:#1d6b3a"></i>${T.lg[0]}<i style="background:#d83b01;border-radius:50%"></i>${T.lg[1]}<i style="background:#7a7a7a;border-radius:50%"></i>${T.lg[2]}</div></div>`}
+ if(tab===1){const row=(a,i,p)=>[`${esc(a[0])}`,`<input type="time" value="${a[1]}" data-p="${p}${i}1" aria-label="${T.st} ${esc(a[0])}">`,`<input type="time" value="${a[2]}" data-p="${p}${i}2" aria-label="${T.en} ${esc(a[0])}">`,''];
+  body=`<div class="xp"><label>${T.day} <b>${new Date().toLocaleDateString(EN?'en-GB':'fr-FR')}</b></label><label>${T.scn} <select id="scn"><option ${scen===2?'selected':''}>2</option><option ${scen===3?'selected':''}>3</option></select></label></div>
+  <h5 class="xh">${T.am}</h5>${grid([T.nm,T.st,T.en,''],AM.map((a,i)=>row(a,i,'a')),(r,j)=>j===0&&AM.findIndex(a=>a[0]===r[0])>=scen?'dim':'')}<h5 class="xh">${T.pm}</h5>${grid([T.nm,T.st,T.en,''],PM.map((a,i)=>row(a,i,'p')))}<h5 class="xh">${T.slots}</h5>${grid([T.st,T.en,T.rule,T.cm],SL)}`}
+ if(tab===2)body=grid([T.tn,T.tm,T.tr,T.ty],trains.map(x=>[x.n,hm(x.t),x.v,x.ty]));
+ if(tab===3)body=grid([T.tn,T.tm,T.tr,T.ag,T.ty,T.sta,T.gap],res.map(x=>[x.n,hm(x.t),x.v,esc(x.a),x.ty,stl(x.s),x.g]),(r,j)=>j===5?(r[5]===T.cov?'ok':'ko'):'');
+ if(tab===4){const ags=[...AM.slice(0,scen),...PM.slice(0,scen)];const a=ags[Math.min(agentSel,ags.length-1)];
+  body=`<div class="xp"><label>${T.ag} <select id="agSel">${ags.map((x,i)=>`<option value="${i}" ${x===a?'selected':''}>${esc(x[0])}</option>`).join('')}</select></label><span>${T.date} : ${new Date().toLocaleDateString(EN?'en-GB':'fr-FR')}</span></div>${grid([T.tn,T.tm,T.tr,T.ty],res.filter(r=>r.a===a[0]).map(x=>[x.n,hm(x.t),x.v,x.ty]))}`}
+ $('#xlBody').innerHTML=body;$('#xlTabs').innerHTML=T.tabs.map((t,i)=>`<button type="button" data-xt="${i}" aria-selected="${i===tab}">${t}</button>`).join('');
+ $('#xlFx').textContent=['=KPI_Resume(Repartition_SOFS)','=Parametres!B6','=Donnees_filtrees!A1','=AffecterAgent(B2;E2;Parametres!B6)','=Fiches_Agents'][tab]};
+const msg=t=>{const s=$('#xlMsg');s.textContent=t;s.hidden=false;clearTimeout(msg.h);msg.h=setTimeout(()=>s.hidden=true,2600)};
+const X=$('#xl');
+X.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.xt){tab=+b.dataset.xt;draw()}
+ if(b.id==='xImp'){seed++;gen();assign();draw();msg(T.imported)}
+ if(b.id==='xChk'){msg([...AM,...PM].every(a=>m(a[2])>m(a[1]))?T.ok:T.bad)}
+ if(b.id==='xRun'){assign();tab=3;draw();msg(T.done)}});
+X.addEventListener('change',e=>{const t=e.target;if(t.id==='scn'){scen=+t.value;assign();draw()}if(t.id==='agSel'){agentSel=+t.value;draw()}
+ if(t.dataset.p){const p=t.dataset.p,L=p[0]==='a'?AM:PM;L[+p[1]][+p[2]]=t.value;assign()}});
+$('#xImp').textContent=T.imp;$('#xChk').textContent=T.chk;$('#xRun').textContent=T.run;
+gen();assign();draw();
+}
 
 /* rapports Power BI */
 const EN=document.documentElement.lang==='en';
@@ -944,26 +1008,58 @@ CALCULATE ( [Gain €], DATEADD ( Calendrier[Date], -1, MONTH ) )
 
 % du bonus max =
 DIVIDE ( [Gain €], SUM ( Referentiel[bonus_max] ) )`]],
-sofs:[['VBA','Répartition des trains',`' Affecte un salarié disponible à chaque train du programme du jour
-Sub RepartirTrains()
-    Dim wsP As Worksheet, wsS As Worksheet, i As Long, j As Long
-    Set wsP = Sheets("Programme"): Set wsS = Sheets("Salariés")
-    Application.ScreenUpdating = False
+sofs:[['VBA','Affectation d\'un train',`' Choisit le salarié d'un train selon le scénario, les créneaux et le délai mini
+Private Function AffecterAgent(ByVal minutes As Long, ByVal typeVal As String, _
+    ByVal scenario As Long, wsParam As Worksheet, ByRef statut As String, _
+    ByRef ecart As Long, ByRef tour As Long) As String
 
-    For i = 2 To wsP.Cells(wsP.Rows.Count, 1).End(xlUp).Row
-        wsP.Cells(i, 4).ClearContents
-        For j = 2 To wsS.Cells(wsS.Rows.Count, 1).End(xlUp).Row
-            If EstDisponible(wsS.Cells(j, 1).Value, wsP.Cells(i, 1).Value) Then
-                wsP.Cells(i, 4).Value = wsS.Cells(j, 1).Value
-                Exit For
-            End If
-        Next j
-        If wsP.Cells(i, 4).Value = "" Then DeclencherAstreinte wsP.Cells(i, 1).Value, wsP.Cells(i, 2).Value
-    Next i
+    Dim actifs As Collection: Set actifs = AgentsActifs(minutes, wsParam)
+    If scenario = 2 Then Set actifs = FilterActifsSansA3(actifs, wsParam)
 
-    Sheets("Pilotage").Range("TauxCouverture").Value = _
-        Application.CountA(wsP.Range("D2:D500")) / Application.CountA(wsP.Range("A2:A500"))
-    Application.ScreenUpdating = True
+    If actifs.Count = 0 Then
+        AffecterAgent = "--": statut = "NON COUVERT (hors service)": Exit Function
+    End If
+
+    Dim chosen As String
+    If actifs.Count = 1 Then
+        chosen = actifs(1)
+    ElseIf scenario = 2 Then
+        chosen = FindSlotAgent(minutes, typeVal, wsParam)   ' règles des créneaux
+        If Len(chosen) = 0 Then chosen = IIf(typeVal = "VB2N", actifs(1), actifs(2))
+    Else
+        tour = (tour Mod actifs.Count) + 1                  ' scénario 3 : tour de rôle
+        chosen = actifs(tour)
+    End If
+
+    ' Délai minimal de 5 minutes entre deux trains pour un même salarié
+    If lastTime.Exists(chosen) Then
+        ecart = minutes - lastTime(chosen)
+        If ecart < 5 Then statut = "NON COUVERT (<5min)": AffecterAgent = "--": Exit Function
+    End If
+
+    lastTime(chosen) = minutes
+    AffecterAgent = chosen: statut = "COUVERT": ecart = 0
+End Function`],['VBA','Boucle de répartition',`Public Sub ActualiserRepartition()
+    Dim wsSrc As Worksheet: Set wsSrc = Sheets("Donnees_filtrees")
+    Dim wsRep As Worksheet: Set wsRep = Sheets("Repartition_SOFS")
+    Dim wsParam As Worksheet: Set wsParam = Sheets("Parametres")
+    Dim scenario As Long: scenario = CLng(Val(wsParam.Range("B6").Value))
+    If scenario <> 2 And scenario <> 3 Then scenario = 2
+
+    wsRep.Cells.Clear
+    wsRep.Range("A1:H1").Value = Array("Numéro de train", "Heure", "Voie", "Agent affecté", _
+                                       "Type (validé)", "Statut", "Ecart_Min", "Commentaire")
+    Dim r As Long, outRow As Long: outRow = 2
+    For r = 2 To wsSrc.Cells(wsSrc.Rows.Count, 1).End(xlUp).Row
+        Dim t As Date: t = CoerceTime(wsSrc.Cells(r, 2).Value)
+        Dim typeVal As String: typeVal = UCase(Trim(CStr(wsSrc.Cells(r, 5).Value)))
+        Dim statut As String, ecart As Long
+        wsRep.Cells(outRow, 4).Value = AffecterAgent(MinutesPivot(t), typeVal, scenario, wsParam, statut, ecart, tour)
+        wsRep.Cells(outRow, 6).Value = statut
+        wsRep.Cells(outRow, 6).Interior.Color = IIf(statut Like "NON*", RGB(255, 200, 200), RGB(200, 255, 200))
+        outRow = outRow + 1
+    Next r
+    KPI_Resume wsRep, outRow - 1
 End Sub`]]};
 const dlg=document.createElement('div');dlg.id='codeDlg';dlg.hidden=true;dlg.setAttribute('role','dialog');dlg.setAttribute('aria-modal','true');
 dlg.innerHTML=`<div class="cd"><div class="cdh"><b id="cdT"></b><button type="button" id="cdX">${EN?'Close':'Fermer'}</button></div><div class="cdtabs" id="cdTabs"></div><p class="cdn">${EN?'Excerpts rewritten for this portfolio in the style of my apps: table and column names are generic.':'Extraits réécrits pour le portfolio dans le style de mes applications : noms de tables et de colonnes génériques.'}</p><div class="cdb"><button type="button" id="cdC">${EN?'Copy':'Copier'}</button><pre><code id="cdCode"></code></pre></div></div>`;

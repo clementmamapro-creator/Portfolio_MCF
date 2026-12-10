@@ -138,7 +138,7 @@ select,button,input{font:inherit;font-size:16px}
 .aj-nav button:focus-visible,.aj-out:focus-visible,.aj-main button:focus-visible{outline:2px solid #e05206;outline-offset:1px}
 .aj-main{padding:14px 18px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .aj-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b9ccd8;padding:4px 0 12px;gap:10px;flex-wrap:wrap}.aj-top b{font:400 19px Lato,Inter,sans-serif;padding-left:6%}
-.aj-user{display:flex;align-items:center;gap:10px;font:700 12px Arial,sans-serif}.aj-user span{border:1px solid #cfdde7;border-radius:14px;padding:5px 10px;background:#eef5fa}.aj-user i{width:36px;height:36px;display:grid;place-items:center;background:#5d6a75;color:#fff;font-style:normal}
+.aj-user{display:flex;align-items:center;gap:10px;font:700 12px Arial,sans-serif}.aj-user span{border:1px solid #cfdde7;border-radius:14px;padding:5px 10px;background:#eef5fa}.aj-user img{object-fit:cover;width:36px;height:36px;display:grid;place-items:center;background:#5d6a75;color:#fff;font-style:normal}
 .aj-hello small{color:#1b8fc0;font-size:13px}.aj-hello h4{font:400 24px Lato,Inter,sans-serif;margin:0}
 .aj-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .aj-kpi div{border-radius:20px;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:8px;font:400 clamp(15px,1.7vw,22px)/1.2 Lato,Inter,sans-serif;box-shadow:0 10px 20px -10px rgba(0,0,0,.35)}
@@ -165,7 +165,7 @@ select,button,input{font:inherit;font-size:16px}
 .mob button{font:inherit;cursor:pointer}.mob button:focus-visible,.mob input:focus-visible,.mob select:focus-visible{outline:2px solid #e05206;outline-offset:1px}
 .lg{background:#f3f3f3;color:#1d2a33;font:13px/1.35 Georgia,"Times New Roman",serif}
 .lg-head{background:#1f6f86;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:64px}
-.lg-head .av{width:40px;height:40px;border-radius:50%;background:#c9d6dc;color:#1f6f86;display:grid;place-items:center;font:700 13px Inter,sans-serif;border:2px solid #fff;flex:none}
+.lg-head .av{object-fit:cover;width:40px;height:40px;border-radius:50%;background:#c9d6dc;color:#1f6f86;display:grid;place-items:center;font:700 13px Inter,sans-serif;border:2px solid #fff;flex:none}
 .lg-head b{font-size:13px;font-weight:700}.lg-acts{margin-left:auto;display:flex;gap:12px}.lg-acts button{background:none;border:0;color:#fff;font:11px Inter,sans-serif;display:grid;justify-items:center;gap:2px}
 .lg-acts svg{width:20px;height:20px}
 .lg-body{flex:1;overflow:auto;padding-bottom:84px}
@@ -180,7 +180,7 @@ select,button,input{font:inherit;font-size:16px}
 .lg-row b{color:#1f6f86;font-size:14px;display:block}.lg-row small{font-size:11px;color:#333}.lg-row em{margin-left:auto;font-style:normal;font-size:11px;text-align:right;white-space:nowrap}
 .lg-row .fn{color:#e35f0b;font-size:11px;margin-left:auto;text-align:right}
 .lg-prof{margin:14px;background:#a9d0dd;border-radius:6px;padding:16px;display:grid;gap:12px}
-.lg-prof .id{display:flex;gap:12px;align-items:center}.lg-prof .big{width:80px;height:80px;border-radius:50%;background:#c9d6dc;display:grid;place-items:center;font:700 22px Inter,sans-serif;color:#1f6f86;flex:none}
+.lg-prof .id{display:flex;gap:12px;align-items:center}.lg-prof .big{object-fit:cover;width:80px;height:80px;border-radius:50%;background:#c9d6dc;display:grid;place-items:center;font:700 22px Inter,sans-serif;color:#1f6f86;flex:none}
 .lg-prof .card{background:#b9dbe6;border:1px solid #9cc3d0;padding:8px;font-size:11px}
 .lg-prof .tg{background:#fff;border-radius:18px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:12px}
 .lg-prof .tg button{width:40px;height:22px;border-radius:11px;border:0;background:#bbb;position:relative}.lg-prof .tg button::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}.lg-prof .tg button[aria-pressed=true]{background:#1f6f86}.lg-prof .tg button[aria-pressed=true]::after{left:21px}
@@ -218,6 +218,16 @@ select,button,input{font:inherit;font-size:16px}
 .iv-add{background:#e3f0ec;padding:10px;display:grid;gap:6px}.iv-add b{font-size:12px;color:#0d6e5e}
 @media(max-width:760px){.mob{transform:none!important;height:580px}}
 </style>
+<style>
+.gear{display:inline-flex;align-items:center;gap:10px;margin-top:16px;min-height:44px;padding:0 16px 0 10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;border-radius:2px}
+.gear svg{width:26px;height:26px;fill:none;stroke:var(--coral);stroke-width:1.8;transition:transform .6s}.gear:hover svg,.gear:focus-visible svg{transform:rotate(120deg)}.gear:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#codeDlg{position:fixed;inset:0;z-index:60;background:rgba(8,10,16,.82);display:grid;place-items:center;padding:16px}#codeDlg[hidden]{display:none}
+.cd{width:min(860px,100%);max-height:88vh;display:grid;grid-template-rows:auto auto auto minmax(0,1fr);background:#0f1320;color:#e7e9ef;border:1px solid #2a3145}
+.cdh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #2a3145}.cdh b{font:600 17px Poppins,sans-serif}.cdh button,.cdb>button{min-height:40px;padding:0 14px;border:0;background:#fff;color:#0f1320;font-weight:600;cursor:pointer}
+.cdtabs{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px}.cdtabs button{min-height:38px;padding:0 12px;border:1px solid #3a4360;background:transparent;color:#c9cdd8;cursor:pointer;font-size:13px}.cdtabs button[aria-pressed=true]{background:#e4572e;border-color:#e4572e;color:#fff}
+.cdn{margin:0;padding:0 16px 8px;font-size:13px;color:#8d94a8}
+.cdb{position:relative;overflow:auto;border-top:1px solid #2a3145}.cdb>button{position:sticky;float:right;top:10px;margin:10px}.cdb pre{margin:0;padding:16px;font:13px/1.55 ui-monospace,Consolas,monospace;white-space:pre;color:#d7dbe6}
+</style>
 <section class="band" id="apps"><div class="in">
  <h2>Trois applications Power Apps, à essayer</h2>
  <p class="lead">Chaque démo reprend le fonctionnement d'une application que j'ai construite à SNCF Voyageurs. Les écrans sont refaits et les données sont fictives : les vraies données de l'entreprise restent dans l'entreprise.</p>
@@ -225,32 +235,32 @@ select,button,input{font:inherit;font-size:16px}
  <article class="case reveal">
   <div><span class="chip">Power Apps, Power Automate, SharePoint</span><h3>LAGIT+, la communication entre établissements</h3>
    <ul class="facts"><li>Plus de 9 000 salariés l'utilisent, et de nouvelles connexions arrivent chaque jour.</li><li>Chaque mission terrain réalisée est partagée avec les établissements concernés, avec des notifications par secteur de gare.</li><li>Conçue entièrement par moi, de la maquette à la mise en production.</li></ul>
-   <div class="stack-t"><span>Power Apps</span><span>Power Automate</span><span>SharePoint</span><span>Notifications push</span></div></div>
-  <div class="demo mob-demo"><div class="mob lg" id="lgApp"><div class="lg-head"><span class="av">CF</span><b id="lgHello">Bon après-midi, Clément</b><span class="lg-acts" id="lgActs"></span></div><div class="lg-body" id="lgBody"></div><nav class="lg-nav" id="lgNav"></nav></div><p class="fake">Interface recréée d'après mon application, sur données fictives : noms et rapports inventés.</p></div>
+   <div class="stack-t"><span>Power Apps</span><span>Power Automate</span><span>SharePoint</span><span>Notifications push</span><button type="button" class="gear" data-code="lagit" data-title="LAGIT+"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
+  <div class="demo mob-demo"><div class="mob lg" id="lgApp"><div class="lg-head"><img class="av" data-photo alt=""><b id="lgHello">Bon après-midi, Clément</b><span class="lg-acts" id="lgActs"></span></div><div class="lg-body" id="lgBody"></div><nav class="lg-nav" id="lgNav"></nav></div><p class="fake">Interface recréée d'après mon application, sur données fictives : noms et rapports inventés.</p></div>
  </article>
 
  <article class="case reveal">
   <div><span class="chip">Power Apps, Dataverse, SharePoint, Power Automate</span><h3>INVENTIM, l'inventaire du patrimoine des gares</h3>
    <ul class="facts"><li>Application mobile pour inventorier le patrimoine de 53 gares des lignes L, J et A.</li><li>J'ai piloté le projet, du cahier des charges à la recette, et conçu les flux Power Automate.</li><li>Elle remplace un classeur Excel tenu à la main.</li></ul>
-   <div class="stack-t"><span>Power Apps</span><span>Dataverse</span><span>SharePoint</span><span>Power Automate</span></div></div>
+   <div class="stack-t"><span>Power Apps</span><span>Dataverse</span><span>SharePoint</span><span>Power Automate</span><button type="button" class="gear" data-code="inventim" data-title="INVENTIM"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo mob-demo"><div class="mob iv" id="ivApp"></div><p class="fake">Interface recréée d'après mon application, sur données fictives. Les noms de gares sont réels, les inventaires sont inventés.</p></div>
  </article>
 
  <article class="case wide-case reveal">
   <div><span class="chip">Power Apps, Power BI</span><h3>AJIG, les comptes rendus des centres opérationnels</h3>
    <ul class="facts"><li>Un module par type d'événement : transbordement, prise de parole, GSMR portative, NO GO, arrêt supplémentaire, bagages, VAEI, erreur d'affichage.</li><li>Plus de 3 700 comptes rendus créés, et un tableau de bord Power BI qui en découle pour suivre les salariés, les incidents et l'activité en gare.</li><li>15 à 20 minutes gagnées par salarié et par jour.</li></ul>
-   <div class="stack-t"><span>Power Apps</span><span>Power BI</span><span>SharePoint</span><span>Power Automate</span></div></div>
+   <div class="stack-t"><span>Power Apps</span><span>Power BI</span><span>SharePoint</span><span>Power Automate</span><button type="button" class="gear" data-code="ajig" data-title="AJIG"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo aj-demo"><div class="aj" id="aj">
    <aside class="aj-side"><div class="aj-logo" aria-hidden="true"><svg viewBox="0 0 40 40" width="44" height="44"><g transform="translate(20 20)"><circle r="11" fill="none" stroke="#e05206" stroke-width="7" stroke-dasharray="5 3.6"/><circle r="5" fill="#fff"/></g></svg></div>
     <nav class="aj-nav" id="ajNav"></nav><button class="aj-out" type="button">Déconnexion</button></aside>
-   <div class="aj-main"><div class="aj-top"><b id="ajTitle">Accueil</b><span class="aj-user"><span>Paramètres utilisateurs</span><i aria-hidden="true">CF</i></span></div><div id="ajBody"></div></div>
+   <div class="aj-main"><div class="aj-top"><b id="ajTitle">Accueil</b><span class="aj-user"><span>Paramètres utilisateurs</span><img data-photo alt="" width="36" height="36"></span></div><div id="ajBody"></div></div>
   </div><p class="fake">Interface recréée d'après mon application, sur données fictives : noms, trains et chiffres inventés, sauf le total de comptes rendus.</p></div>
  </article>
 
  <article class="case reveal">
   <div><span class="chip">Airflow, dbt, Power BI</span><h3>Revue de performance IDFM</h3>
    <ul class="facts"><li>6 pipelines Airflow et dbt qui automatisent plus de 10 processus.</li><li>Un rapport Power BI utilisé par 34 personnes.</li><li>Environ 80 % de temps de production gagné.</li></ul>
-   <div class="stack-t"><span>Airflow</span><span>dbt</span><span>SQL</span><span>Power BI</span></div></div>
+   <div class="stack-t"><span>Airflow</span><span>dbt</span><span>SQL</span><span>Power BI</span><button type="button" class="gear" data-code="idfm" data-title="Revue de performance IDFM"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo"><div class="app"><div class="apphead">Pipeline du matin<small id="pipeState">En attente</small></div>
    <div class="pipe" id="pipe"></div><div class="ctl"><button id="pipeBtn">Lancer le pipeline</button></div></div><p class="fake">Schéma simplifié, sans données réelles.</p></div>
  </article>
@@ -258,7 +268,7 @@ select,button,input{font:inherit;font-size:16px}
  <article class="case reveal">
   <div><span class="chip">Excel, VBA, pilotage</span><h3>SOFS, la répartition du personnel sur les trains</h3>
    <ul class="facts"><li>Chaque train reçoit un salarié, avec l'heure et la voie de départ.</li><li>Le taux de couverture s'affiche en direct et l'astreinte se déclenche quand un train reste découvert.</li><li>Un outil de pilotage pour les managers, construit avec des règles métier formalisées.</li></ul>
-   <div class="stack-t"><span>Excel</span><span>VBA</span><span>Règles métier</span></div></div>
+   <div class="stack-t"><span>Excel</span><span>VBA</span><span>Règles métier</span><button type="button" class="gear" data-code="sofs" data-title="SOFS"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo"><div class="app"><div class="apphead">Programme du jour<small id="cov"></small></div><div style="overflow-x:auto"><table class="grid-x" id="sofs"></table></div>
    <div class="ctl"><button id="sofsBtn">Répartir</button><button id="absBtn" style="background:var(--blue)">Simuler une absence</button></div></div><p class="fake">Simulation sur données fictives, noms inventés.</p></div>
  </article>
@@ -292,6 +302,19 @@ select,button,input{font:inherit;font-size:16px}
 .ptabs button{flex:none;min-height:36px;padding:0 16px;border:0;background:#f3f2f1;color:#252423;font:inherit;cursor:pointer;border-radius:0}
 .ptabs button[aria-selected=true]{background:#fff;font-weight:600;box-shadow:inset 0 3px 0 #f2c811}
 .lg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#605e5c}
+.ajpbi{display:grid;grid-template-columns:150px minmax(0,1fr);min-height:560px;margin:-12px}
+.ajpbi aside{background:#fff;display:flex;flex-direction:column;padding:12px 0;border-right:1px solid #e1dfdd}.ajpbi aside b{font:600 15px "Segoe UI",Inter,sans-serif;padding:0 14px 10px}
+.ajpbi aside button{text-align:left;border:0;background:none;padding:9px 14px;font:13px "Segoe UI",Inter,sans-serif;color:#252423;cursor:pointer;border-left:3px solid transparent;min-height:36px}.ajpbi aside button[aria-current=true]{background:#ebebeb;border-left-color:#252423}
+.ajmain{position:relative;background:#0b2363;overflow:hidden;padding:14px}.ajw{position:absolute;inset:0;width:100%;height:100%}.ajin{position:relative;display:grid;gap:10px}
+.ajrow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}.ajk{background:#0e3a8a;border:1px solid #6f8fd8;color:#fff;padding:10px 14px;min-width:110px;flex:1;text-align:center;display:grid}.ajk b{font:600 26px "Segoe UI",Inter,sans-serif}.ajk span{font:700 12px "Segoe UI",Inter,sans-serif}.ajk.wide{flex:3}
+.ajf{background:#1565d8;color:#fff;padding:8px 12px;min-width:190px;display:grid;gap:6px}.ajf small{font-weight:700;font-size:10px}.ajf div{display:flex;gap:6px}.ajf span{border:1px solid #9cc0f5;padding:3px 6px;font-size:11px;font-weight:700}.ajf i{height:2px;background:#fff;position:relative;margin:6px 8px}.ajf i::before,.ajf i::after{content:"";position:absolute;top:-7px;width:14px;height:14px;border-radius:50%;background:#fff}.ajf i::after{right:0}
+.ajg2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px}.ajg2.eq{grid-template-columns:1fr 1fr}.ajg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ajv{background:#f4f6f9;padding:8px 10px}.ajv h5{margin:0 0 4px;font:700 13px "Segoe UI",Inter,sans-serif;color:#252423;text-align:center}.ajv svg{display:block;width:100%}
+.ajt{background:#fff;padding:4px;overflow:auto;max-height:300px}.ajt table{border-collapse:collapse;width:100%;font:700 11.5px "Segoe UI",Inter,sans-serif}.ajt th{background:#0b1430;color:#fff;text-align:left;padding:5px 6px;position:sticky;top:0;white-space:nowrap}.ajt td{color:#fff;padding:4px 6px;white-space:nowrap;background:#1e88e5}.ajt tr:nth-child(even) td{background:#1565c0}
+.ajh{color:#fff;margin:4px 0 0;font:700 13px "Segoe UI",Inter,sans-serif}.ajag{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:4px}.ajag button{background:#0e3a8a;color:#fff;border:1px solid #2c5bb8;min-height:38px;font:700 12px "Segoe UI",Inter,sans-serif;cursor:pointer}.ajag button[aria-pressed=true]{background:#1e88e5;border-color:#fff}
+.ajsoon{color:#fff;font:15px "Segoe UI",Inter,sans-serif;padding:40px 10px;max-width:46ch}
+.ajpbi button:focus-visible{outline:2px solid #f2c811;outline-offset:1px}
+@media(max-width:860px){.ajpbi{grid-template-columns:1fr}.ajpbi aside{flex-direction:row;overflow-x:auto;padding:6px}.ajpbi aside b{display:none}.ajpbi aside button{flex:none;border-left:0;border-bottom:3px solid transparent}.ajpbi aside button[aria-current=true]{border-bottom-color:#252423}.ajg2,.ajg2.eq,.ajg3{grid-template-columns:1fr}}
 .rp{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:14px;background:#c8d2dc;border-radius:28px;padding:16px;color:#252423}
 .rp-main{min-width:0;display:grid;gap:8px;align-content:start}
 .rp-title{background:#fff;border-radius:18px;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;box-shadow:0 6px 10px -6px rgba(0,0,0,.35)}
@@ -449,7 +472,7 @@ const draw=()=>{const A=$('#lgActs');$('#lgHello').textContent=tab==='home'?T.hi
  if(tab==='home')B.innerHTML=scene+logo+`<p class="lg-sub">${T.info}</p><div class="lg-tiles"><div style="background:#0b93c9">${T.tiles[0]}<b>${reps.length}</b></div><div style="background:#22c792">${T.tiles[1]}<b>14</b></div><div style="background:#e35f0b">${T.tiles[2]}<b>2</b></div></div>`;
  if(tab==='list')B.innerHTML=`<div class="lg-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f6f86" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/></svg><input id="lgQ" placeholder="${T.srch}" aria-label="${T.srch}"></div><div id="lgList"></div>`;
  if(tab==='users')B.innerHTML=`<p class="lg-sub" style="text-align:right;color:#c85a0a;padding-top:10px">${T.users} : ${users.length}</p><div class="lg-search"><input placeholder="${T.user}" aria-label="${T.user}"></div>`+users.map(u=>`<div class="lg-row"><div><b>${esc(u[0])}</b><small>${esc(u[1])}</small></div><span class="fn">${T.fn} :<br>${esc(u[2])}</span></div>`).join('');
- if(tab==='prof')B.innerHTML=`<div class="lg-prof"><div class="id"><span class="big">CF</span><div class="card"><b>${T.name} :</b><br>Clément Ferry MAMA<br><br><b>${T.sec} :</b><br>LAJ</div></div><div class="tg">${T.notif}<span><button type="button" id="lgN" aria-pressed="${notif}" aria-label="${T.notif}"></button> ${notif?T.yes:T.no}</span></div>${T.btn.map((b,i)=>`<button type="button" class="pb" ${i===0?'data-go="users"':''}>${b}</button>`).join('')}<button type="button" class="pb" style="justify-self:end;padding:0 18px">${T.out}</button></div>`;
+ if(tab==='prof')B.innerHTML=`<div class="lg-prof"><div class="id"><img class="big" data-photo alt=""><div class="card"><b>${T.name} :</b><br>Clément Ferry MAMA<br><br><b>${T.sec} :</b><br>LAJ</div></div><div class="tg">${T.notif}<span><button type="button" id="lgN" aria-pressed="${notif}" aria-label="${T.notif}"></button> ${notif?T.yes:T.no}</span></div>${T.btn.map((b,i)=>`<button type="button" class="pb" ${i===0?'data-go="users"':''}>${b}</button>`).join('')}<button type="button" class="pb" style="justify-self:end;padding:0 18px">${T.out}</button></div>`;
  $('#lgNav').innerHTML=[['home','home'],['list','list'],['prof','user']].map(([k,i])=>`<button type="button" data-t="${k}" aria-label="${k}" aria-current="${tab===k||(k==='prof'&&tab==='users')}">${ico[i]}</button>`).join('');
  if(tab==='list')drawList('')};
 const drawList=q=>{const L=reps.filter(r=>r[0].toLowerCase().includes(q.toLowerCase()));$('#lgList').innerHTML=L.map(r=>`<div class="lg-row"><span class="ic">◫</span><div><b>${esc(r[0])}</b><small>${esc(r[1])}</small></div><em>${T.date}<br>${r[2]}</em></div>`).join('')};
@@ -617,10 +640,42 @@ const renderRP=()=>{const mn=RP.months[mo];$('#pbName').textContent=' | '+RP.tit
   if(pg===2)html=`<div class="rp"><div class="rp-main"><div class="rp-title"><h3>${RP.cmp}, ${mn} ${EN?'vs':'vs'} ${RP.months[(mo+11)%12]} 2026, ${EN?'line':'ligne'} ${ln}</h3></div><div class="rp-pills"><span class="dk">${RP.gain} €<b>${keur(S)}</b></span><span>${RP.evo}<b>${(S-SP>=0?'+':'')+pc((S-SP)/Math.abs(SP||1)*100,2)}</b></span><span>${RP.gap}<b>${(S-SP>=0?'+':'')+keur(S-SP)}</b></span><span class="dk">${RP.gprev}<b>${keur(SP)}</b></span></div><div class="rp-two">${bars('rq1')}${bars('rq2')}</div></div>${side()}</div>`}
  $('#canvas').innerHTML=html;['rq1','rq2'].forEach(id=>{const s=document.getElementById(id);if(s)rpRO.observe(s)})};
 const rpRO=new ResizeObserver(es=>es.forEach(e=>{const s=e.target;if(s.id==='rq1')drawBars(s,cache.d,pg===2);if(s.id==='rq2')drawBars(s,cache.dp,true)}));
-const go=()=>{if(pg<3)renderRP();else{page=pg-2;render()}};
+/* rapport AJIG */
+const AJ=EN?{pages:['Extra stop','Luggage','Announcements','Transfers','Display error','VAEI','Daily report','NO GO','Staff recap'],pg:'Pages',k:['NO GO','NO GO followed','NO GO not followed','Compliance rate','% signal resumed'],flt:'Filter by date',cols:['Name','Time','Month','Day','Train no.','Reason','Delay'],hr:'Time of day',tr:'Sent by',mot:'Reason',mon:'NO GO by month',lin:'Line',er:'Display errors',cons:'Consequence',ecols:['Month','Day','Name','Track shown','Real track','Reason','Consequence'],tot:'Total reports',staff:'Staff',soon:'This page is part of the real report. The demo shows NO GO, Display error and Staff recap.',
+ motifs:['Late arrival','Other (to specify)','Waiting (absence)','Waiting VAE','Crossing','Cleaning','Brakes applied','Bag left','SPI','Held at departure','Run not done'],cons:['Driver on the platform','Crossing','Real departure of train','Delay applied','Transfer'],emot:['Other (to specify)','Last minute crossing','Track display error','Display forgotten'],no:'No',yes:'Yes'}
+:{pages:['Arrêt supp','Bagages','Prise de parole','Transbordement',"Erreur d'affichage",'VAEI','Rapport journalier','NOGO','Récap salarié'],pg:'Pages',k:['NOGO','NOGO respectés','NOGO non respectés','Taux de respect','% reprise du signal'],flt:'Filtrez par date',cols:['Nom Prénom','Heure','Mois','Jour','N° de train','Motif','Retard'],hr:'Répartition horaire',tr:'Transmis par',mot:'Motif',mon:'NOGO par mois',lin:'Ligne',er:"Erreurs d'affichage",cons:'Conséquence',ecols:['Mois','Jour','Nom Prénom','Voie affichée','Voie réelle','Motif','Conséquence'],tot:'Total rapports',staff:'Salariés',soon:'Cette page existe dans le vrai rapport. La démo montre NOGO, Erreur d\'affichage et Récap salarié.',
+ motifs:['Arrivée tardive','Autre (à préciser)','Attente (absence)','Attente VAE','Croisement','Nettoyage','Application du gel','Bagage abandonné','SPI','Rétention sur ordre','Coupe non réalisée'],cons:['Conducteur sur le quai','Croisement','Départ réel du train','Retard appliqué','Transbordement'],emot:['Autre (à préciser)','Croisement de dernière minute',"Erreur d'affichage voie","Oubli d'affichage"],no:'Non',yes:'Oui'};
+const AG=['Julien Marchand','Sonia Belkacem','Thomas Richard','Nadia Ouali','Hugo Lefèvre','Céline Dubois','Karim Haddad','Laura Petit','Yanis Morel','Emma Girard','Samir Benali','Chloé Roux','Mehdi Saïdi','Inès Garnier','Lucas Fabre'];
+let ajp=7,ajAgent=null;
+const MO=L.m;const rA=rnd(4242);
+const nogo=Array.from({length:40},(_,i)=>({n:AG[Math.floor(rA()*AG.length)],h:`${String(Math.floor(rA()*20)+4).padStart(2,'0')}:${String(Math.floor(rA()*60)).padStart(2,'0')}`,m:MO[3+Math.floor(rA()*8)],d:1+Math.floor(rA()*28),t:'13'+String(Math.floor(rA()*9000)+1000),mo:AJ.motifs[Math.min(10,Math.floor(rA()**2.2*11))],r:rA()<.92?AJ.no:AJ.yes}));
+const errs=Array.from({length:14},()=>{const v=1+Math.floor(rA()*20);return{m:MO[5+Math.floor(rA()*6)],d:1+Math.floor(rA()*28),n:AG[Math.floor(rA()*AG.length)],va:v,vr:rA()<.5?v:v+1+Math.floor(rA()*3),mo:AJ.emot[Math.floor(rA()*4)],c:AJ.cons[Math.floor(rA()*5)]}});
+const pie=(vals,cols,labels,W=330,H=170)=>{const tot=vals.reduce((a,b)=>a+b,0),r=56,cx=110,cy=H/2;let a0=-Math.PI/2,g='';vals.forEach((v,i)=>{const a1=a0+v/tot*2*Math.PI,lg=a1-a0>Math.PI?1:0,am=(a0+a1)/2;g+=`<path d="M${cx},${cy}L${cx+r*Math.cos(a0)},${cy+r*Math.sin(a0)}A${r},${r} 0 ${lg} 1 ${cx+r*Math.cos(a1)},${cy+r*Math.sin(a1)}Z" fill="${cols[i]}" stroke="#fff"/>`;if(v/tot>.06)g+=`<text x="${cx+(r+12)*Math.cos(am)}" y="${cy+(r+12)*Math.sin(am)+3}" font-size="9" text-anchor="${Math.cos(am)<0?'end':'start'}" fill="#252423">${v} (${pc(v/tot*100,1)})</text>`;a0=a1});
+ g+=labels.map((l,i)=>`<circle cx="${242}" cy="${30+i*16}" r="4" fill="${cols[i]}"/><text x="250" y="${33+i*16}" font-size="10" fill="#252423">${esc(l.length>15?l.slice(0,14)+'…':l)}</text>`).join('');return`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`};
+const waves=`<svg class="ajw" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true">${Array.from({length:22},(_,i)=>`<path d="M0 ${200+i*3} C200 ${40+i*9} 420 ${380-i*7} 800 ${120+i*6}" fill="none" stroke="#5fd3e8" stroke-opacity="${.08+i*.02}" stroke-width="1"/>`).join('')}</svg>`;
+const tbl=(cols,rows)=>`<div class="ajt"><table><thead><tr>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const kc=(v,l)=>`<div class="ajk"><b>${v}</b><span>${l}</span></div>`;
+const dateF=`<div class="ajf"><small>${AJ.flt}</small><div><span>01/04/2026</span><span>30/11/2026</span></div><i></i></div>`;
+const renderAJ=()=>{$('#pbName').textContent=' | AJIG';let m='';
+ if(ajp===7){const n=nogo.filter(x=>!ajAgent||x.n===ajAgent),tot=1840,ok=1796;
+  const hrs=Array.from({length:24},(_,h)=>h<4?0:Math.round((h>5&&h<9||h>16&&h<19?18:6)*(.5+rA())));
+  const mc=AJ.motifs.map((_,i)=>Math.round(1150/(i+1)**1.25));const months=[12,240,231,268,255,312,180,362,544,88];
+  const W=300,H=140,mx=Math.max(...months),xm=i=>20+i*(W-40)/(months.length-1),ym=v=>H-24-v/mx*(H-40);
+  m=`<div class="ajrow">${kc(fmt(tot),AJ.k[0])}${kc(fmt(ok),AJ.k[1])}${kc(tot-ok,AJ.k[2])}${kc(pc(ok/tot*100,1),AJ.k[3])}${kc(pc(2.8,2),AJ.k[4])}${dateF}</div>
+  <div class="ajg2">${tbl(AJ.cols,n.slice(0,12).map(x=>[x.n,x.h,x.m,x.d,x.t,x.mo,x.r]))}<div class="ajv"><h5>${AJ.hr}</h5><svg viewBox="0 0 300 110">${hrs.map((v,i)=>`<rect x="${14+i*11.8}" y="${96-v*3.4}" width="9" height="${v*3.4}" fill="#1565c0"/>`).join('')}${[0,6,12,18].map(h=>`<text x="${14+h*11.8}" y="108" font-size="8" fill="#605e5c">${h}:00</text>`).join('')}</svg><h5>${AJ.tr}</h5>${pie([1272,568],['#0d47a1','#1e88e5'],['GP/OSEG','SPT'],330,140)}</div></div>
+  <div class="ajg3"><div class="ajv"><h5>${AJ.mot}</h5><svg viewBox="0 0 300 190">${mc.map((v,i)=>`<text x="118" y="${14+i*16.5}" font-size="9" text-anchor="end" fill="#252423">${esc(AJ.motifs[i].length>20?AJ.motifs[i].slice(0,19)+'…':AJ.motifs[i])}</text><rect x="122" y="${5+i*16.5}" width="${v/mc[0]*140}" height="11" fill="#0d47a1"/><text x="${126+v/mc[0]*140}" y="${14+i*16.5}" font-size="9" fill="#252423">${v}</text>`).join('')}</svg></div>
+  <div class="ajv"><h5>${AJ.mon}</h5><svg viewBox="0 0 300 140"><polyline fill="none" stroke="#0d47a1" stroke-width="2" points="${months.map((v,i)=>xm(i)+','+ym(v)).join(' ')}"/>${months.map((v,i)=>`<circle cx="${xm(i)}" cy="${ym(v)}" r="2.5" fill="#0d47a1"/><text x="${xm(i)}" y="${ym(v)-6}" font-size="9" text-anchor="middle" fill="#252423">${v}</text><text x="${xm(i)}" y="${H-8}" font-size="8" text-anchor="middle" fill="#605e5c">${MO[2+i]}</text>`).join('')}</svg></div>
+  <div class="ajv"><h5>${AJ.lin}</h5>${pie([560,402,295,310,245],['#2e7d32','#5b2fe0','#4caf50','#3d1fb8','#43a047'],['J6','L2','J4','L3','J5'])}</div></div>`}
+ else if(ajp===4){const cs=[34,14,11,5,1],ms=[39,14,10,2];
+  m=`<div class="ajrow">${`<div class="ajk wide"><b>65</b><span>${AJ.er}</span></div>`}${dateF}</div><div class="ajg2 eq"><div class="ajv">${pie(cs,['#64b5f6','#7bc8a4','#4caf50','#1e88e5','#0d47a1'],AJ.cons,330,170)}<h5>${EN?'Consequence':'Conséquence'}</h5></div><div class="ajv">${pie(ms,['#64b5f6','#1e88e5','#7bc8a4','#0d47a1'],AJ.emot,330,170)}<h5>${AJ.mot}</h5></div></div>${tbl(AJ.ecols,errs.map(x=>[x.m,x.d,x.n,(EN?'Track ':'Voie ')+x.va,(EN?'Track ':'Voie ')+x.vr,x.mo,x.c]))}`}
+ else if(ajp===8){const c=ajAgent?[1,3,2,1,0,1]:[1840,136,453,410,154,106];
+  m=`<div class="ajrow"><div class="ajk wide"><b>${fmt(c.reduce((a,b)=>a+b,0))}</b><span>${AJ.tot}${ajAgent?' · '+esc(ajAgent):''}</span></div>${dateF}</div><div class="ajrow">${['NOGO',AJ.pages[1],AJ.pages[0],'VAEI',AJ.pages[3],AJ.pages[2]].map((l,i)=>kc(fmt(c[i]),l)).join('')}</div><h5 class="ajh">${AJ.staff}</h5><div class="ajag">${AG.map(a=>`<button type="button" data-ag="${esc(a)}" aria-pressed="${a===ajAgent}">${esc(a)}</button>`).join('')}</div>`}
+ else m=`<p class="ajsoon">${AJ.soon}</p>`;
+ $('#canvas').innerHTML=`<div class="ajpbi"><aside><b>${AJ.pg}</b>${AJ.pages.map((p,i)=>`<button type="button" data-ajp="${i}" aria-current="${i===ajp}">${p}</button>`).join('')}</aside><div class="ajmain">${waves}<div class="ajin">${m}</div></div></div>`};
+const go=()=>{if(pg<3)renderRP();else if(pg===3)renderAJ();else{page=pg-2;render()}};
 $('#ptabs').innerHTML=RP.tabs.map((x,i)=>`<button role="tab" aria-selected="${i===0}" data-p="${i}">${x}</button>`).join('');
 $('#ptabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;pg=+b.dataset.p;document.querySelectorAll('#ptabs button').forEach(x=>x.setAttribute('aria-selected',x===b));go()};
-$('#canvas').onclick=e=>{const b=e.target.closest('.slc button');if(b){line=b.dataset.l;render();return}if(e.target.closest('[data-reset]')){ln='J';mo=3;renderRP()}};
+$('#canvas').onclick=e=>{const p=e.target.closest('[data-ajp]');if(p){ajp=+p.dataset.ajp;renderAJ();return}const ag=e.target.closest('[data-ag]');if(ag){ajAgent=ajAgent===ag.dataset.ag?null:ag.dataset.ag;renderAJ();return}const b=e.target.closest('.slc button');if(b){line=b.dataset.l;render();return}if(e.target.closest('[data-reset]')){ln='J';mo=3;renderRP()}};
 $('#canvas').onchange=e=>{const s=e.target.dataset.s;if(s==='ln')ln=e.target.value;if(s==='mo')mo=+e.target.value;renderRP()};
 go();
 
@@ -688,6 +743,186 @@ const run=q=>{const qv=vec(norm(q));const r=dv.map((v,i)=>[cos(qv,v),i]).sort((a
 document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('askQ').value.trim();if(q)run(q)});
 const sg=["Combien d'utilisateurs sur vos applications ?","Quelles formations Power BI avez-vous validées ?","Quel projet d'IA avez-vous mis en production ?","Quand êtes-vous disponible ?"];
 const sb=document.getElementById('sugg');sg.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{document.getElementById('askQ').value=t;run(t)};sb.append(b)});
+}
+</script>
+<script>
+{
+const ph=document.querySelector('header.hero img');
+const fill=()=>document.querySelectorAll('img[data-photo]:not([src])').forEach(i=>{if(ph)i.src=ph.src});
+fill();new MutationObserver(fill).observe(document.body,{childList:true,subtree:true});
+const EN=document.documentElement.lang==='en';
+const C={
+lagit:[['Power Fx','Publication d\'une mission',`// Bouton « Publier » : enregistre la mission et prévient le secteur
+If(
+    IsBlank(txtMission.Text) || IsBlank(drpGare.Selected),
+    Notify("Renseignez la gare et la mission", NotificationType.Warning),
+    With(
+        { m: Patch(Missions, Defaults(Missions), {
+            Gare: drpGare.Selected.Title,
+            Secteur: drpGare.Selected.Secteur,
+            Mission: txtMission.Text,
+            Auteur: User().FullName,
+            DateMission: Now()
+        }) },
+        EnvoyerNotification.Run(m.ID, m.Secteur);
+        Notify("Mission partagée avec le secteur " & m.Secteur, NotificationType.Success);
+        Reset(txtMission)
+    )
+)`],['Power Automate','Notification push par secteur',`{
+  "trigger": "PowerApps (V2)",
+  "inputs": { "idMission": "number", "secteur": "string" },
+  "actions": {
+    "Lister_les_abonnés": {
+      "type": "SharePoint.GetItems",
+      "list": "Utilisateurs",
+      "filter": "Secteur eq '@{triggerBody()['secteur']}' and Notifications eq 1"
+    },
+    "Pour_chaque_abonné": {
+      "foreach": "@body('Lister_les_abonnés')?['value']",
+      "actions": {
+        "Envoyer_push": {
+          "type": "PowerAppsNotification.SendPushNotification",
+          "app": "LAGIT+",
+          "recipients": "@items('Pour_chaque_abonné')?['Mail']",
+          "message": "Nouvelle mission sur votre secteur",
+          "openApp": true,
+          "params": { "missionId": "@triggerBody()['idMission']" }
+        }
+      }
+    }
+  }
+}`]],
+inventim:[['Power Fx','Recherche de gare',`// Galerie des gares : recherche libre + filtre secteur, délégable sur Dataverse
+SortByColumns(
+    Filter(
+        Gares,
+        Ligne = varLigne,
+        IsBlank(drpSecteur.Selected.Value) || Secteur = drpSecteur.Selected.Value,
+        StartsWith(NomGare, txtRecherche.Text) || StartsWith(Secteur, txtRecherche.Text)
+    ),
+    "NomGare", SortOrder.Ascending
+)`],['Power Fx','« Le reste n\'est pas présent »',`// Passe en « Non » tous les éléments encore à traiter de la rubrique
+Patch(
+    LignesInventaire,
+    ForAll(
+        Filter(LignesInventaire, Rubrique.ID = varRubrique.ID, Statut = "À traiter"),
+        { ID: ThisRecord.ID, Statut: "Absent", Quantite: 0, SaisiPar: User().Email }
+    )
+);
+UpdateContext({ ctxOnglet: "Absents" })`],['Power Automate','Export de la ligne',`{
+  "trigger": "PowerApps (V2)",
+  "actions": {
+    "Lister_inventaires": { "type": "Dataverse.ListRows", "table": "inventaires",
+      "filter": "ligne eq '@{triggerBody()['ligne']}' and statut eq 'Validé'" },
+    "Créer_tableau_CSV": { "type": "Table", "format": "CSV",
+      "from": "@outputs('Lister_inventaires')?['body/value']" },
+    "Enregistrer_SharePoint": { "type": "SharePoint.CreateFile",
+      "folder": "/Exports INVENTIM",
+      "name": "Inventaire_@{triggerBody()['ligne']}_@{utcNow('yyyyMMdd')}.csv",
+      "content": "@body('Créer_tableau_CSV')" }
+  }
+}`]],
+ajig:[['Power Fx','Enregistrement d\'un compte rendu',`// Un seul formulaire pour les modules : le module courant pilote les champs affichés
+SubmitForm(frmRapport);
+If(
+    frmRapport.Error = Blank(),
+    Patch(Journal, Defaults(Journal), {
+        Module: varModule.Nom,
+        Motif: drpMotif.Selected.Value,
+        Gare: varGare,
+        Auteur: User().FullName,
+        Horodatage: Now()
+    });
+    Navigate(scrListe, ScreenTransition.Fade),
+    Notify(frmRapport.Error, NotificationType.Error)
+)`],['DAX','Mesures du rapport AJIG',`NOGO = COUNTROWS ( NOGO )
+
+NOGO respectés =
+CALCULATE ( [NOGO], NOGO[Circuit respecté] = "Oui" )
+
+Taux de respect =
+DIVIDE ( [NOGO respectés], [NOGO] )
+
+% reprise du signal =
+DIVIDE (
+    CALCULATE ( [NOGO], NOGO[Reprise du signal] = "Oui" ),
+    [NOGO]
+)
+
+NOGO mois précédent =
+CALCULATE ( [NOGO], DATEADD ( Calendrier[Date], -1, MONTH ) )`]],
+idfm:[['Python','DAG Airflow',`from airflow import DAG
+from airflow.operators.python import PythonOperator
+from airflow.operators.bash import BashOperator
+from datetime import datetime, timedelta
+
+with DAG(
+    "revue_performance_idfm",
+    start_date=datetime(2026, 1, 1),
+    schedule="0 6 * * 1-5",
+    catchup=False,
+    default_args={"retries": 2, "retry_delay": timedelta(minutes=10)},
+) as dag:
+    extraire = PythonOperator(task_id="extraire_sources", python_callable=extraire_sources)
+    controler = PythonOperator(task_id="controler_qualite", python_callable=controler_qualite)
+    transformer = BashOperator(task_id="dbt_run", bash_command="dbt run --select tag:idfm")
+    tester = BashOperator(task_id="dbt_test", bash_command="dbt test --select tag:idfm")
+    rafraichir = PythonOperator(task_id="rafraichir_power_bi", python_callable=rafraichir_dataset)
+
+    extraire >> controler >> transformer >> tester >> rafraichir`],['SQL (dbt)','Modèle bonus / malus',`-- models/marts/fct_bonus_malus.sql
+with mesures as (
+    select ligne, indicateur, famille, mois, valeur_mesuree, objectif, bonus_max
+    from {{ ref('stg_indicateurs_contrat') }}
+)
+select
+    ligne,
+    famille,
+    indicateur,
+    mois,
+    case
+        when valeur_mesuree >= objectif then bonus_max * least(1, (valeur_mesuree - objectif) / nullif(objectif * 0.05, 0))
+        else -bonus_max * least(1, (objectif - valeur_mesuree) / nullif(objectif * 0.05, 0))
+    end as gain_euros
+from mesures`],['DAX','Comparatif M / M-1',`Gain € = SUM ( fct_bonus_malus[gain_euros] )
+
+Gain M-1 € =
+CALCULATE ( [Gain €], DATEADD ( Calendrier[Date], -1, MONTH ) )
+
+Écart M vs M-1 = [Gain €] - [Gain M-1 €]
+
+% du bonus max =
+DIVIDE ( [Gain €], SUM ( Referentiel[bonus_max] ) )`]],
+sofs:[['VBA','Répartition des trains',`' Affecte un salarié disponible à chaque train du programme du jour
+Sub RepartirTrains()
+    Dim wsP As Worksheet, wsS As Worksheet, i As Long, j As Long
+    Set wsP = Sheets("Programme"): Set wsS = Sheets("Salariés")
+    Application.ScreenUpdating = False
+
+    For i = 2 To wsP.Cells(wsP.Rows.Count, 1).End(xlUp).Row
+        wsP.Cells(i, 4).ClearContents
+        For j = 2 To wsS.Cells(wsS.Rows.Count, 1).End(xlUp).Row
+            If EstDisponible(wsS.Cells(j, 1).Value, wsP.Cells(i, 1).Value) Then
+                wsP.Cells(i, 4).Value = wsS.Cells(j, 1).Value
+                Exit For
+            End If
+        Next j
+        If wsP.Cells(i, 4).Value = "" Then DeclencherAstreinte wsP.Cells(i, 1).Value, wsP.Cells(i, 2).Value
+    Next i
+
+    Sheets("Pilotage").Range("TauxCouverture").Value = _
+        Application.CountA(wsP.Range("D2:D500")) / Application.CountA(wsP.Range("A2:A500"))
+    Application.ScreenUpdating = True
+End Sub`]]};
+const dlg=document.createElement('div');dlg.id='codeDlg';dlg.hidden=true;dlg.setAttribute('role','dialog');dlg.setAttribute('aria-modal','true');
+dlg.innerHTML=`<div class="cd"><div class="cdh"><b id="cdT"></b><button type="button" id="cdX">${EN?'Close':'Fermer'}</button></div><div class="cdtabs" id="cdTabs"></div><p class="cdn">${EN?'Excerpts rewritten for this portfolio in the style of my apps: table and column names are generic.':'Extraits réécrits pour le portfolio dans le style de mes applications : noms de tables et de colonnes génériques.'}</p><div class="cdb"><button type="button" id="cdC">${EN?'Copy':'Copier'}</button><pre><code id="cdCode"></code></pre></div></div>`;
+document.body.append(dlg);
+let cur=null,ci=0;
+const show=()=>{const s=C[cur][ci];document.getElementById('cdTabs').innerHTML=C[cur].map((x,i)=>`<button type="button" data-ci="${i}" aria-pressed="${i===ci}">${x[0]} · ${x[1]}</button>`).join('');document.getElementById('cdCode').textContent=s[2]};
+document.addEventListener('click',e=>{const g=e.target.closest('[data-code]');if(g){cur=g.dataset.code;ci=0;document.getElementById('cdT').textContent=g.dataset.title;show();dlg.hidden=false;document.getElementById('cdX').focus();return}
+ const t=e.target.closest('[data-ci]');if(t){ci=+t.dataset.ci;show();return}
+ if(e.target.id==='cdX'||e.target===dlg)dlg.hidden=true;
+ if(e.target.id==='cdC'){navigator.clipboard?.writeText(C[cur][ci][2]).then(()=>{e.target.textContent=EN?'Copied':'Copié'},()=>{});setTimeout(()=>{e.target.textContent=EN?'Copy':'Copier'},1500)}});
+addEventListener('keydown',e=>{if(e.key==='Escape')dlg.hidden=true});
 }
 </script>
 </body>

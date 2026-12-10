@@ -124,6 +124,40 @@ select,button,input{font:inherit;font-size:16px}
 .node.run{border-color:var(--coral);box-shadow:0 0 0 3px color-mix(in srgb,var(--coral) 25%,transparent)}
 @media(max-width:760px){.case{grid-template-columns:1fr}.case:nth-child(even) .demo{order:0}.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style>
+.wide-case{grid-template-columns:1fr!important}.wide-case .demo{order:0!important}
+.aj-demo{padding:clamp(10px,2vw,22px)}
+.aj{display:grid;grid-template-columns:190px minmax(0,1fr);background:#e3eff7;color:#1d2a33;border-radius:18px;overflow:hidden;font:13px/1.35 Lato,Inter,system-ui,sans-serif;min-height:520px;box-shadow:0 30px 60px -32px rgba(10,40,70,.5);transform:rotateX(3deg);transition:transform .3s}
+.aj-side{background:#e8f2f9;border:2px solid var(--acc,#1f6f8b);border-radius:18px;margin:6px;display:flex;flex-direction:column;align-items:center;padding:16px 10px;gap:10px;transition:border-color .3s}
+.aj-logo{width:76px;height:76px;background:#fff;display:grid;place-items:center;border-radius:6px;box-shadow:0 4px 10px rgba(0,0,0,.12);margin-bottom:16px}
+.aj-nav{display:grid;gap:7px;width:100%}
+.aj-nav button,.aj-out{min-height:32px;border:1px solid #d4e2ec;background:#eef5fa;border-radius:16px;font:700 12px Arial,sans-serif;color:#1d2a33;cursor:pointer;display:flex;align-items:center;gap:8px;padding:0 12px}
+.aj-nav button i{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.aj-nav button[aria-current=true]{background:var(--c);color:#fff;border-color:var(--c)}.aj-nav button[aria-current=true] i{background:#fff}
+.aj-out{margin-top:auto;width:100%;color:#c8203f}
+.aj-nav button:focus-visible,.aj-out:focus-visible,.aj-main button:focus-visible{outline:2px solid #e05206;outline-offset:1px}
+.aj-main{padding:14px 18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.aj-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b9ccd8;padding:4px 0 12px;gap:10px;flex-wrap:wrap}.aj-top b{font:400 19px Lato,Inter,sans-serif;padding-left:6%}
+.aj-user{display:flex;align-items:center;gap:10px;font:700 12px Arial,sans-serif}.aj-user span{border:1px solid #cfdde7;border-radius:14px;padding:5px 10px;background:#eef5fa}.aj-user i{width:36px;height:36px;display:grid;place-items:center;background:#5d6a75;color:#fff;font-style:normal}
+.aj-hello small{color:#1b8fc0;font-size:13px}.aj-hello h4{font:400 24px Lato,Inter,sans-serif;margin:0}
+.aj-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.aj-kpi div{border-radius:20px;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:8px;font:400 clamp(15px,1.7vw,22px)/1.2 Lato,Inter,sans-serif;box-shadow:0 10px 20px -10px rgba(0,0,0,.35)}
+.aj-kpi b{font:700 clamp(18px,2vw,26px) Arial,sans-serif}
+.aj-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.aj-bar .new{margin:0 auto;background:#246c7c;color:#fff;border:0;border-radius:18px;min-height:38px;padding:0 22px;font:700 13px Arial,sans-serif;cursor:pointer}
+.aj-bar select{min-height:34px;border:2px solid #246c7c;border-radius:17px;background:#fff;padding:0 12px;font:13px Lato,Inter,sans-serif;color:#1d2a33}
+.aj-bar .rst{border:1px solid #cfdde7;background:#eef5fa;color:#c8203f;border-radius:17px;min-height:34px;padding:0 14px;cursor:pointer;font:13px Lato,Inter,sans-serif}
+.aj-list{display:grid;gap:8px;max-height:330px;overflow:auto;padding-right:4px}
+.aj-card{background:#cfe4ef;display:grid;grid-template-columns:70px repeat(3,minmax(0,1fr)) 130px;gap:12px;align-items:center;padding:12px;border-left:4px solid transparent;animation:slide .4s both}
+.aj-card:first-child{border-left-color:#246c7c}
+.aj-ico{width:64px;height:64px;background:#fff;display:grid;place-items:center;border-radius:6px}
+.aj-card dl{margin:0;display:grid;gap:3px}.aj-card dt{font-weight:700;color:#55636d;font-size:12px}.aj-card dd{margin:0 0 4px;font-size:13px}
+.aj-card .who{color:#17556a;font-weight:700}.aj-card .why{color:#c8203f}.aj-card .grn{color:#1e8a3a}
+.aj-st{display:grid;gap:8px;justify-items:stretch}.aj-st span{background:#fff;color:#1e8a3a;font:700 15px Lato,Inter,sans-serif;text-align:center;padding:8px;border-radius:6px}.aj-st span.run{color:#e05206}
+.aj-st button{background:#246c7c;color:#fff;border:0;border-radius:18px;min-height:36px;font:700 13px Arial,sans-serif;cursor:pointer}
+.aj-home{background:#e8f2f9;border:1px solid #9cc3d6;border-radius:18px;padding:8px;display:grid;gap:6px}
+.aj-row{display:flex;align-items:center;gap:16px;background:#e3eff7;padding:8px 10px;border-bottom:5px solid #fff}.aj-row b{display:block;font-size:15px}.aj-row span{margin-left:auto;color:#17556a;font-size:13px}
+@media(max-width:760px){.aj{grid-template-columns:1fr}.aj-side{flex-direction:row;flex-wrap:wrap;justify-content:center}.aj-logo,.aj-out{display:none}.aj-nav{display:flex;flex-wrap:wrap;justify-content:center}.aj-kpi{grid-template-columns:1fr}.aj-card{grid-template-columns:54px minmax(0,1fr)}.aj-card>dl,.aj-st{grid-column:2}.aj-ico{width:50px;height:50px}}
+</style>
 <section class="band" id="apps"><div class="in">
  <h2>Three Power Apps you can try</h2>
  <p class="lead">Each demo reproduces how an app I built at SNCF Voyageurs works. Screens are rebuilt and the data is made up: the company's real data stays inside the company.</p>
@@ -144,12 +178,15 @@ select,button,input{font:inherit;font-size:16px}
    <div class="ctl"><select id="invLine" aria-label="Choose a line"><option value="all">All lines</option><option>Line L</option><option>Line J</option><option>Line A</option></select><button id="invBtn">Check an item</button></div></div><p class="fake">Demo on sample data.</p></div>
  </article>
 
- <article class="case reveal">
+ <article class="case wide-case reveal">
   <div><span class="chip">Power Apps, Power BI</span><h3>AJIG, operations centre daily reports</h3>
-   <ul class="facts"><li>12 modules to file every operations centre report in one place.</li><li>A Power BI dashboard is built on top: staffing, incidents and station activity.</li><li>15 to 20 minutes saved per employee per day.</li></ul>
-   <div class="stack-t"><span>Power Apps</span><span>Power BI</span><span>SharePoint</span></div></div>
-  <div class="demo"><div class="app"><div class="apphead">AJIG<small>Today's report</small></div><div id="ajig"></div>
-   <div class="ctl"><button id="ajBtn">Send the report</button><span id="ajMsg" style="align-self:center;font-size:14px;color:var(--mute)"></span></div></div><p class="fake">Demo on sample data.</p></div>
+   <ul class="facts"><li>One module per event type: passenger transfers, announcements, GSM-R handsets, NO GO, extra stops, luggage, VAEI, display errors.</li><li>More than 3,700 reports created, feeding a Power BI dashboard that tracks staffing, incidents and station activity.</li><li>15 to 20 minutes saved per employee per day.</li></ul>
+   <div class="stack-t"><span>Power Apps</span><span>Power BI</span><span>SharePoint</span><span>Power Automate</span></div></div>
+  <div class="demo aj-demo"><div class="aj" id="aj">
+   <aside class="aj-side"><div class="aj-logo" aria-hidden="true"><svg viewBox="0 0 40 40" width="44" height="44"><g transform="translate(20 20)"><circle r="11" fill="none" stroke="#e05206" stroke-width="7" stroke-dasharray="5 3.6"/><circle r="5" fill="#fff"/></g></svg></div>
+    <nav class="aj-nav" id="ajNav"></nav><button class="aj-out" type="button">Log out</button></aside>
+   <div class="aj-main"><div class="aj-top"><b id="ajTitle">Home</b><span class="aj-user"><span>User settings</span><i aria-hidden="true">CF</i></span></div><div id="ajBody"></div></div>
+  </div><p class="fake">Interface rebuilt from my app on sample data: names, trains and figures are invented, except the total number of reports.</p></div>
  </article>
 
  <article class="case reveal">
@@ -327,10 +364,34 @@ const drawInv=()=>{const l=$('#invLine').value;const rows=inv.filter(r=>l==='all
 $('#invLine').onchange=drawInv;$('#invBtn').onclick=()=>{const l=$('#invLine').value;const r=inv.find(r=>!r[3]&&(l==='all'||r[0]===l));if(r)r[3]=1;drawInv()};drawInv();
 
 /* AJIG */
-const aj=[["Delays reported","3"],["Passenger incidents","1"],["Staff present","14 of 15"],["Security check","All clear"]];
-$('#ajig').innerHTML=aj.map(a=>`<div class="row"><span>${esc(a[0])}</span><b>${esc(a[1])}</b></div>`).join('');
-$('#ajBtn').onclick=()=>{$('#ajMsg').textContent='Report sent, Power BI dashboard updated.'};
-
+{
+const EN=document.documentElement.lang==='en';
+const T=EN?{home:'Home',greet:'Good afternoon, Clément',kp:["Today's reports",'Reports created','Reports in progress'],today:"Today's reports",nw:'New report',rst:'Reset',m1:'Filter by reason',m2:'Filter by author',a:'Author',r:'Reason',st:'Status',done:'Done',run:'In progress',ed:'Edit',saved:'Report saved',out:'Log out'}
+:{home:'Accueil',greet:'Bon après-midi, Clément',kp:['Rapports du jour','Rapports créés','Rapports en cours'],today:'Rapports du jour',nw:'Nouveau rapport',rst:'Réinitialiser',m1:'Chercher par motif',m2:'Chercher par auteur',a:'Auteur',r:'Motif',st:'État',done:'Terminé',run:'Running',ed:'Modifier',saved:'Rapport enregistré',out:'Déconnexion'};
+const people=['MARTIN Claire','DIALLO Ibrahim','LEROY Julie','NGUYEN Thomas','BENALI Sarah','DUPONT Hugo'];
+const mods=EN?[
+ ['home','Home','#1f6f8b'],['tr','Transfers','#c8203f'],['pp','Announcements','#6a4c93'],['gsmr','GSM-R handset','#0088ce'],['nogo','NO GO','#a64a1c'],['as','Extra stop','#00a37a'],['bag','Luggage','#daaa00'],['vaei','VAEI','#246c7c'],['err','Display error','#e05206'],['lnk','Useful links','#55636d']]
+:[['home','Accueil','#1f6f8b'],['tr','Transbordement','#c8203f'],['pp','Prise de parole','#6a4c93'],['gsmr','GSMR portative','#0088ce'],['nogo','NO GO','#a64a1c'],['as','Arrêt sup','#00a37a'],['bag','Bagages','#daaa00'],['vaei','VAEI','#246c7c'],['err','Erreur affichage','#e05206'],['lnk','Liens utiles','#55636d']];
+const R=EN?{tr:[['Abandoned luggage','Initial track 3','Departure track 1'],['Train set failure','Initial track 10','Departure track 11'],['Train cancelled','Initial track 7','Departure track 8']],pp:[['Delay over 15 min','Announcement made','Platforms 1 to 4'],['Works information','Announcement made','Whole station']],gsmr:[['Handset handed over','Battery checked','Handset 04'],['Handset returned','Battery low','Handset 07']],nogo:[['Late arrival','NO GO circuit followed: yes','Departure track 2'],['Doors blocked','NO GO circuit followed: yes','Departure track 6']],as:[['Extra stop requested','Signal box informed','Train 41xxx'],['Extra stop cancelled','Passengers informed','Train 52xxx']],bag:[['Unattended bag','Security called','Platform 3'],['Bag found','Handed to lost property','Hall']],vaei:[['Lift out of order','Maintenance called','Exit B'],['Escalator stopped','Maintenance called','Platform 5']],err:[['Wrong platform shown','Display corrected','Board hall 1'],['Train missing on board','Display corrected','Platform 2']]}
+:{tr:[['Bagage abandonné','Voie initiale 3','Voie de départ 1'],['Rame en panne','Voie initiale 10','Voie de départ 11'],['Suppression de train','Voie initiale 7','Voie de départ 8']],pp:[['Retard de plus de 15 min','Annonce faite','Voies 1 à 4'],['Information travaux','Annonce faite','Toute la gare']],gsmr:[['Remise du portatif','Batterie vérifiée','Portatif 04'],['Retour du portatif','Batterie faible','Portatif 07']],nogo:[['Arrivée tardive','Circuit NO GO respecté : oui','Voie de départ 2'],['Portes bloquées','Circuit NO GO respecté : oui','Voie de départ 6']],as:[['Arrêt supplémentaire demandé','Poste informé','Train 41xxx'],['Arrêt supprimé','Voyageurs informés','Train 52xxx']],bag:[['Bagage oublié','Sûreté appelée','Voie 3'],['Bagage retrouvé','Remis aux objets trouvés','Hall']],vaei:[['Ascenseur en panne','Maintenance appelée','Sortie B'],['Escalier mécanique arrêté','Maintenance appelée','Voie 5']],err:[['Mauvaise voie affichée','Affichage corrigé','Tableau hall 1'],['Train absent du tableau','Affichage corrigé','Voie 2']]};
+const icon=c=>`<div class="aj-ico"><svg viewBox="0 0 40 40" width="40" height="40"><rect x="9" y="6" width="22" height="24" rx="3" fill="${c}"/><rect x="12" y="10" width="16" height="8" fill="#fff" opacity=".85"/><circle cx="14" cy="25" r="2" fill="#fff"/><circle cx="26" cy="25" r="2" fill="#fff"/><path d="M12 31l-3 4M28 31l3 4" stroke="${c}" stroke-width="2"/></svg></div>`;
+const $=s=>document.querySelector(s),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur='home',created=3700,extra={};const now=new Date();
+const t=(h,m)=>String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');
+const listFor=k=>{const base=(R[k]||[]).map((r,i)=>({who:people[(i*2+k.length)%people.length],r,time:t(16-i*3,(i*17)%60),done:i>0}));return[...(extra[k]||[]),...base]};
+const card=(k,x)=>`<div class="aj-card">${icon(mods.find(m=>m[0]===k)[2])}<dl><dt>${T.a}</dt><dd class="who">${esc(x.who)}</dd><dt>${T.r}</dt><dd class="why">${esc(x.r[0])}</dd></dl><dl><dd>${esc(x.r[1])}</dd><dd class="grn">${esc(x.r[2])}</dd></dl><dl><dt>${EN?'Time':'Heure'}</dt><dd>${x.time}</dd></dl><div class="aj-st"><span class="${x.done?'':'run'}">${T.st}${EN?":":" :"} ${x.done?T.done:T.run}</span><button type="button" data-done="${k}">${T.ed}</button></div></div>`;
+const draw=()=>{const m=mods.find(m=>m[0]===cur);$('#aj').style.setProperty('--acc',m[2]);$('#ajTitle').textContent=m[1];
+ $('#ajNav').innerHTML=mods.map(x=>`<button type="button" data-k="${x[0]}" style="--c:${x[2]}" aria-current="${x[0]===cur}"><i></i>${x[1]}</button>`).join('');
+ if(cur==='home'){const all=Object.keys(R).flatMap(k=>listFor(k).slice(0,1).map(x=>[k,x]));const run=all.filter(a=>!a[1].done).length;
+  $('#ajBody').innerHTML=`<div class="aj-hello"><small>${now.toLocaleDateString(EN?'en-GB':'fr-FR',{day:'numeric',month:'long',year:'numeric'})}</small><h4>${T.greet}</h4></div><div class="aj-kpi"><div style="background:#0b93c9">${T.kp[0]}<b>${all.length}</b></div><div style="background:#22c792">${T.kp[1]}<b>${created.toLocaleString(EN?'en-GB':'fr-FR')}</b></div><div style="background:#e35f0b">${T.kp[2]}<b>${run}</b></div></div><b style="font-weight:400">${T.today}</b><div class="aj-home">${all.slice(0,4).map(([k,x])=>`<div class="aj-row">${icon(mods.find(m=>m[0]===k)[2])}<div><b>${esc(mods.find(m=>m[0]===k)[1])}</b>${x.time}</div><span>${esc(x.r[0])}</span></div>`).join('')}</div>`;return}
+ if(cur==='lnk'){$('#ajBody').innerHTML=`<div class="aj-home">${(EN?['Operating procedures','Station directory','Incident reporting guide','Power BI follow-up report']:['Procédures d\'exploitation','Annuaire des gares','Guide de remontée d\'incident','Rapport Power BI de suivi']).map(l=>`<div class="aj-row"><div><b>${l}</b></div><span>${EN?'Open':'Ouvrir'}</span></div>`).join('')}</div>`;return}
+ $('#ajBody').innerHTML=`<div class="aj-bar"><button class="new" type="button" data-new="${cur}">+ ${T.nw}</button></div><div class="aj-bar"><button class="rst" type="button">${T.rst}</button><select aria-label="${T.m1}"><option>${T.m1}</option>${R[cur].map(r=>`<option>${esc(r[0])}</option>`).join('')}</select><select aria-label="${T.m2}"><option>${T.m2}</option>${people.map(p=>`<option>${esc(p)}</option>`).join('')}</select></div><div class="aj-list">${listFor(cur).map(x=>card(cur,x)).join('')}</div>`};
+$('#aj').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.k){cur=b.dataset.k;draw()}
+ else if(b.dataset.new){const k=b.dataset.new,r=R[k][Math.floor(Math.random()*R[k].length)];(extra[k]??=[]).unshift({who:people[Math.floor(Math.random()*people.length)],r,time:t(now.getHours(),now.getMinutes()),done:false});created++;draw()}
+ else if(b.dataset.done){const card=b.closest('.aj-card'),s=card.querySelector('.aj-st span');s.className='';s.textContent=T.st+(EN?": ":" : ")+T.done;b.textContent=T.saved}});
+draw();
+}
 /* pipeline */
 const steps=[["Extraction","IDFM sources"],["Airflow","Orchestration"],["dbt","SQL models"],["Power BI","Report"]];
 $('#pipe').innerHTML=steps.map((s,i)=>`<div class="node" id="n${i}"><b>${s[0]}</b>${s[1]}</div>`).join('');
@@ -399,7 +460,7 @@ $('#canvas').onclick=e=>{const b=e.target.closest('.slc button');if(!b)return;li
 render();
 
 /* inclinaison 3D des maquettes */
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.demo').forEach(d=>{const a=d.querySelector('.app');d.addEventListener('pointermove',e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;a.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`});d.addEventListener('pointerleave',()=>a.style.transform='')});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.demo').forEach(d=>{const a=d.querySelector('.app');if(!a)return;d.addEventListener('pointermove',e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;a.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`});d.addEventListener('pointerleave',()=>a.style.transform='')});
 /* attestations */
 document.querySelectorAll('button.cert').forEach(b=>b.addEventListener('click',()=>{$('#lbI').src=b.dataset.img;$('#lbI').alt=b.querySelector('h3').textContent;$('#lb').hidden=false;$('#lbX').focus()}));
 const closeLb=()=>{$('#lb').hidden=true};$('#lbX').onclick=closeLb;$('#lb').onclick=e=>{if(e.target.id==='lb')closeLb()};addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});

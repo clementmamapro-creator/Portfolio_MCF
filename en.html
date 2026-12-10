@@ -80,7 +80,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
   <p class="lead">Three years at SNCF Voyageurs, the French national railway's passenger division: first working with passengers, then building the tools teams rely on. Power Apps, Power Automate, Power BI, and now AI agents with Copilot Studio.</p>
   <div class="btns"><a class="btn p" href="#apps">Try my apps</a><a class="btn" href="#certifs">See my certificates</a></div>
  </div>
- <div class="stage" aria-label="Animated demo of the LAGIT+ app">
+ <div class="stage" aria-label="Animated demo of the LAGIT+ app"><span class="dtag hero-tag"><i></i>Demo, sample data</span>
   <canvas id="three" aria-hidden="true"></canvas>
   <div class="phone"><div class="screen"><div class="bar">LAGIT+<small>Field missions by station area</small></div><div class="feed" id="feed"></div></div></div>
   <div class="float f1"><strong>9 000+</strong><span>employees on LAGIT+</span></div>
@@ -166,6 +166,8 @@ select,button,input{font:inherit;font-size:16px}
 @media(max-width:760px){.aj{grid-template-columns:1fr}.aj-side{flex-direction:row;flex-wrap:wrap;justify-content:center}.aj-logo,.aj-out{display:none}.aj-nav{display:flex;flex-wrap:wrap;justify-content:center}.aj-kpi{grid-template-columns:1fr}.aj-card{grid-template-columns:54px minmax(0,1fr)}.aj-card>dl,.aj-st{grid-column:2}.aj-ico{width:50px;height:50px}}
 </style>
 <style>
+.dtag{display:inline-flex;align-items:center;gap:8px;justify-self:start;align-self:start;background:#15171c;color:#fff;font:600 13px Inter,sans-serif;padding:6px 12px;margin-bottom:10px;border-left:4px solid #e4572e}.dtag i{width:8px;height:8px;border-radius:50%;background:#2fb16b;animation:pulse 1.6s infinite}
+.hero-tag{position:absolute;right:6%;top:2%;z-index:4}.stage{position:relative}
 .mob-demo{display:grid;justify-items:center;align-content:center;gap:8px}
 .mob{width:min(330px,100%);height:620px;border:10px solid #0d0f14;border-radius:34px;overflow:hidden;display:flex;flex-direction:column;box-shadow:24px 30px 60px -30px rgba(10,20,60,.55);transform:rotateY(-7deg) rotateX(3deg);transition:transform .3s;position:relative}
 .case:nth-child(even) .mob{transform:rotateY(7deg) rotateX(3deg)}
@@ -192,6 +194,10 @@ select,button,input{font:inherit;font-size:16px}
 .lg-prof .tg{background:#fff;border-radius:18px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:12px}
 .lg-prof .tg button{width:40px;height:22px;border-radius:11px;border:0;background:#bbb;position:relative}.lg-prof .tg button::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}.lg-prof .tg button[aria-pressed=true]{background:#1f6f86}.lg-prof .tg button[aria-pressed=true]::after{left:21px}
 .lg-prof .pb{background:#24697a;color:#fff;border:0;border-radius:18px;min-height:38px;font:700 12px Georgia,serif}
+.lg-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 0;font:12px Inter,sans-serif;color:#c85a0a}.lg-back{border:1px solid #1f6f86;background:#fff;color:#1f6f86;border-radius:16px;min-height:32px;padding:0 12px;font:600 12px Inter,sans-serif}
+.lg-prof textarea{width:100%;border:1px solid #9cc3d0;padding:8px;font:14px Georgia,serif;resize:vertical}
+.lg-row[role=button]{cursor:pointer}.lg-row[role=button]:hover{background:#e2eef2}.lg-row[role=button]:focus-visible{outline:2px solid #e05206}
+.lg-toast{position:absolute;left:16px;right:16px;bottom:86px;background:#1d2430;color:#fff;padding:10px 12px;font:13px Inter,sans-serif;z-index:3;animation:slide .3s both}
 .lg-nav{top:auto;z-index:2;backdrop-filter:none;border:0;position:absolute;left:12px;right:12px;bottom:12px;background:#1f6f86;border-radius:28px;display:flex;justify-content:space-around;padding:8px}
 .lg-nav button{width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:transparent;display:grid;place-items:center}.lg-nav button[aria-current=true]{background:#fff}
 .lg-nav svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8}.lg-nav button[aria-current=true] svg{stroke:#1f6f86}
@@ -282,21 +288,21 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
   <div><span class="chip">Power Apps, Power Automate, SharePoint</span><h3>LAGIT+, field updates shared across sites</h3>
    <ul class="facts"><li>More than 9,000 employees use it, with new users every day.</li><li>Every completed field mission is shared with the sites involved, with push notifications by station area.</li><li>Designed entirely by me, from mockup to production.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Power Automate</span><span>SharePoint</span><span>Push notifications</span><button type="button" class="gear" data-code="lagit" data-title="LAGIT+"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>See the code</span></button></div></div>
-  <div class="demo mob-demo"><div class="mob lg" id="lgApp"><div class="lg-head"><img class="av" data-photo alt=""><b id="lgHello">Good afternoon, Clément</b><span class="lg-acts" id="lgActs"></span></div><div class="lg-body" id="lgBody"></div><nav class="lg-nav" id="lgNav"></nav></div><p class="fake">Interface rebuilt from my app on sample data: names and reports are invented.</p></div>
+  <div class="demo mob-demo"><span class="dtag"><i></i>Interactive demo, click to try</span><div class="mob lg" id="lgApp"><div class="lg-head"><img class="av" data-photo alt=""><b id="lgHello">Good afternoon, Clément</b><span class="lg-acts" id="lgActs"></span></div><div class="lg-body" id="lgBody"></div><nav class="lg-nav" id="lgNav"></nav><div class="lg-toast" id="lgToast" hidden></div></div><p class="fake">Interface rebuilt from my app on sample data: names and reports are invented.</p></div>
  </article>
 
  <article class="case reveal">
   <div><span class="chip">Power Apps, Dataverse, SharePoint, Power Automate</span><h3>INVENTIM, station asset inventory</h3>
    <ul class="facts"><li>Mobile app to inventory assets across 53 stations on lines L, J and A.</li><li>I led the project from requirements to acceptance testing and built the Power Automate flows.</li><li>It replaces a hand-maintained Excel workbook.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Dataverse</span><span>SharePoint</span><span>Power Automate</span><button type="button" class="gear" data-code="inventim" data-title="INVENTIM"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>See the code</span></button></div></div>
-  <div class="demo mob-demo"><div class="mob iv" id="ivApp"></div><p class="fake">Interface rebuilt from my app on sample data. Station names are real, inventories are invented.</p></div>
+  <div class="demo mob-demo"><span class="dtag"><i></i>Interactive demo, click to try</span><div class="mob iv" id="ivApp"></div><p class="fake">Interface rebuilt from my app on sample data. Station names are real, inventories are invented.</p></div>
  </article>
 
  <article class="case wide-case reveal">
   <div><span class="chip">Power Apps, Power BI</span><h3>AJIG, operations centre daily reports</h3>
    <ul class="facts"><li>One module per event type: passenger transfers, announcements, GSM-R handsets, NO GO, extra stops, luggage, VAEI, display errors.</li><li>More than 3,700 reports created, feeding a Power BI dashboard that tracks staffing, incidents and station activity.</li><li>15 to 20 minutes saved per employee per day.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Power BI</span><span>SharePoint</span><span>Power Automate</span><button type="button" class="gear" data-code="ajig" data-title="AJIG"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>See the code</span></button></div></div>
-  <div class="demo aj-demo"><div class="aj" id="aj">
+  <div class="demo aj-demo"><span class="dtag"><i></i>Interactive demo, click to try</span><div class="aj" id="aj">
    <aside class="aj-side"><div class="aj-logo" aria-hidden="true"><svg viewBox="0 0 40 40" width="44" height="44"><g transform="translate(20 20)"><circle r="11" fill="none" stroke="#e05206" stroke-width="7" stroke-dasharray="5 3.6"/><circle r="5" fill="#fff"/></g></svg></div>
     <nav class="aj-nav" id="ajNav"></nav><button class="aj-out" type="button">Log out</button></aside>
    <div class="aj-main"><div class="aj-top"><b id="ajTitle">Home</b><span class="aj-user"><span>User settings</span><img data-photo alt="" width="36" height="36"></span></div><div id="ajBody"></div></div>
@@ -307,7 +313,7 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
   <div><span class="chip">Airflow, dbt, Power BI</span><h3>IDFM performance review</h3>
    <ul class="facts"><li>6 Airflow and dbt pipelines automating more than 10 processes.</li><li>A Power BI report used by 34 people.</li><li>About 80% of production time saved.</li></ul>
    <div class="stack-t"><span>Airflow</span><span>dbt</span><span>SQL</span><span>Power BI</span><button type="button" class="gear" data-code="idfm" data-title="IDFM performance review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>See the code</span></button></div></div>
-  <div class="demo pl-demo"><div class="pl" id="pl"><div class="pl-top"><b>Data flow architecture</b><span>Click a stage to see what it does</span></div><svg id="plSvg" viewBox="0 0 1000 250" role="img" aria-label="Data pipeline diagram"></svg><div class="pl-info" id="plInfo" aria-live="polite"></div>
+  <div class="demo pl-demo"><span class="dtag"><i></i>Interactive demo, click to try</span><div class="pl" id="pl"><div class="pl-top"><b>Data flow architecture</b><span>Click a stage to see what it does</span></div><svg id="plSvg" viewBox="0 0 1000 250" role="img" aria-label="Data pipeline diagram"></svg><div class="pl-info" id="plInfo" aria-live="polite"></div>
 <div class="af"><div class="af-h"><b>Airflow</b><span>DAG revue_performance_idfm</span><span class="af-s" id="afS"></span><button type="button" id="afRun">Lancer le DAG</button></div><div class="af-grid" id="afGrid"></div><div class="af-lg"><i class="ok"></i>success<i class="rt"></i>retried then succeeded<i class="rn"></i>running<i class="no"></i>queued</div></div></div><p class="fake">Concept diagram and simulated run history, no real data.</p></div>
  </article>
 
@@ -315,7 +321,7 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
   <div><span class="chip">Excel, VBA, operations steering</span><h3>SOFS, assigning staff to trains</h3>
    <ul class="facts"><li>Imports the train schedule, then assigns trains automatically to morning and evening staff based on their shifts.</li><li>Business rules by time slot and train type, two scenarios (2 or 3 staff) and a minimum of 5 minutes between two trains for the same person.</li><li>Live coverage rate, uncovered trains flagged, and a printable sheet for each staff member.</li></ul>
    <div class="stack-t"><span>Excel</span><span>VBA</span><span>Business rules</span><button type="button" class="gear" data-code="sofs" data-title="SOFS"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>See the code</span></button></div></div>
-  <div class="demo xl-demo"><div class="xl" id="xl"><div class="xl-title"><span>Tableau_de_repartition_SOFS.xlsm</span><span>Excel</span></div><div class="xl-rib"><button type="button" id="xImp"></button><button type="button" id="xChk"></button><button type="button" id="xRun" class="pr"></button><span class="xl-msg" id="xlMsg" hidden></span></div><div class="xl-fx"><b>fx</b><code id="xlFx"></code></div><div class="xl-body" id="xlBody"></div><div class="xl-tabs" id="xlTabs" role="tablist"></div></div><p class="fake">Rebuilt from my workbook and its VBA logic, on a sample day: names and train numbers are invented.</p></div>
+  <div class="demo xl-demo"><span class="dtag"><i></i>Interactive demo, click to try</span><div class="xl" id="xl"><div class="xl-title"><span>Tableau_de_repartition_SOFS.xlsm</span><span>Excel</span></div><div class="xl-rib"><button type="button" id="xImp"></button><button type="button" id="xChk"></button><button type="button" id="xRun" class="pr"></button><span class="xl-msg" id="xlMsg" hidden></span></div><div class="xl-fx"><b>fx</b><code id="xlFx"></code></div><div class="xl-body" id="xlBody"></div><div class="xl-tabs" id="xlTabs" role="tablist"></div></div><p class="fake">Rebuilt from my workbook and its VBA logic, on a sample day: names and train numbers are invented.</p></div>
  </article>
 </div></section>
 
@@ -384,7 +390,7 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
 <section class="band" id="dash"><div class="in">
  <h2>My Power BI reports</h2>
  <p class="lead">Rebuilt the way I build them: a header in the brand colours, slicers to filter, KPI cards, visuals that each answer one question, page tabs at the bottom. Click a line or switch pages.</p>
- <div class="pbi" id="pbi">
+ <span class="dtag"><i></i>Interactive demo, click to try</span><div class="pbi" id="pbi">
   <div class="pbtop"><i aria-hidden="true"></i>Power BI<span id="pbName"></span><b id="pbUpd"></b></div>
   <div class="pbody"><div class="canvas" id="canvas"></div><div class="fpane" aria-hidden="true">Filters</div></div>
   <div class="ptabs" role="tablist" id="ptabs"></div>
@@ -500,6 +506,7 @@ document.querySelectorAll('.reveal,[data-n]').forEach(el=>io.observe(el));
 /* LAGIT+ */
 {
 const EN=document.documentElement.lang==='en';
+const T2=EN?{back:'Back',ideas:'Idea box',idph:'Your idea to improve the app',send:'Send',sent:'Idea sent to the app team.',shared:'Share link copied (demo).',out:'Demo: log out is disabled here.',added:'Report added.',mis:'Mission',auth:'Author',when:'Date',st:'Status',done:'Done'}:{back:'Retour',ideas:'Boîte à idées',idph:'Votre idée pour améliorer l\'application',send:'Envoyer',sent:'Idée envoyée à l\'équipe de l\'application.',shared:'Lien de partage copié (démo).',out:'Démo : la déconnexion est désactivée ici.',added:'Rapport ajouté.',mis:'Mission',auth:'Auteur',when:'Date',st:'Statut',done:'Réalisée'};
 const T=EN?{hi:'Good afternoon, Clément',info:'Today on LAJ',tiles:['Reports','LAJ staff','Equipment incidents'],srch:'Search a station',upd:'Refresh',nw:'New',add:'Add',users:'Registered users',user:'Search a user',fn:'Role',name:'First and last name',sec:'Area',notif:'Notifications',yes:'Yes',no:'No',btn:['User settings','Idea box','Share the app'],out:'Log out',roles:['Area manager','Deputy area manager','Other'],date:'10 December 2026'}
 :{hi:'Bon après-midi, Clément',info:'Infos du jour sur LAJ',tiles:['Nombre de rapports','LAJ présent(s)','Incidents équipements'],srch:'Rechercher une gare',upd:'Actualiser',nw:'Nouveau',add:'Ajouter',users:'Utilisateurs enregistrés',user:'Rechercher un utilisateur',fn:'Fonction',name:'Prénom et nom',sec:'Secteur',notif:'Notifications',yes:'Oui',no:'Non',btn:['Paramètres utilisateurs','Boîte à idées',"Partagez l'application"],out:'Se déconnecter',roles:['Manager de secteur','Manager de secteur adjoint','Autre'],date:'10 décembre 2026'};
 const $=s=>document.querySelector(s),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -516,17 +523,25 @@ const draw=()=>{const A=$('#lgActs');$('#lgHello').textContent=tab==='home'?T.hi
  const B=$('#lgBody');
  if(tab==='home')B.innerHTML=scene+logo+`<p class="lg-sub">${T.info}</p><div class="lg-tiles"><div style="background:#0b93c9">${T.tiles[0]}<b>${reps.length}</b></div><div style="background:#22c792">${T.tiles[1]}<b>14</b></div><div style="background:#e35f0b">${T.tiles[2]}<b>2</b></div></div>`;
  if(tab==='list')B.innerHTML=`<div class="lg-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f6f86" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/></svg><input id="lgQ" placeholder="${T.srch}" aria-label="${T.srch}"></div><div id="lgList"></div>`;
- if(tab==='users')B.innerHTML=`<p class="lg-sub" style="text-align:right;color:#c85a0a;padding-top:10px">${T.users} : ${users.length}</p><div class="lg-search"><input placeholder="${T.user}" aria-label="${T.user}"></div>`+users.map(u=>`<div class="lg-row"><div><b>${esc(u[0])}</b><small>${esc(u[1])}</small></div><span class="fn">${T.fn} :<br>${esc(u[2])}</span></div>`).join('');
- if(tab==='prof')B.innerHTML=`<div class="lg-prof"><div class="id"><img class="big" data-photo alt=""><div class="card"><b>${T.name} :</b><br>Clément Ferry MAMA<br><br><b>${T.sec} :</b><br>LAJ</div></div><div class="tg">${T.notif}<span><button type="button" id="lgN" aria-pressed="${notif}" aria-label="${T.notif}"></button> ${notif?T.yes:T.no}</span></div>${T.btn.map((b,i)=>`<button type="button" class="pb" ${i===0?'data-go="users"':''}>${b}</button>`).join('')}<button type="button" class="pb" style="justify-self:end;padding:0 18px">${T.out}</button></div>`;
- $('#lgNav').innerHTML=[['home','home'],['list','list'],['prof','user']].map(([k,i])=>`<button type="button" data-t="${k}" aria-label="${k}" aria-current="${tab===k||(k==='prof'&&tab==='users')}">${ico[i]}</button>`).join('');
- if(tab==='list')drawList('')};
-const drawList=q=>{const L=reps.filter(r=>r[0].toLowerCase().includes(q.toLowerCase()));$('#lgList').innerHTML=L.map(r=>`<div class="lg-row"><span class="ic">◫</span><div><b>${esc(r[0])}</b><small>${esc(r[1])}</small></div><em>${T.date}<br>${r[2]}</em></div>`).join('')};
-$('#lgApp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(tab==='users')B.innerHTML=`<div class="lg-bar"><button type="button" class="lg-back" data-t="prof">← ${T2.back}</button><span>${T.users} : ${users.length}</span></div><div class="lg-search"><input id="lgUQ" placeholder="${T.user}" aria-label="${T.user}"></div><div id="lgUL"></div>`;
+ if(tab==='ideas')B.innerHTML=`<div class="lg-bar"><button type="button" class="lg-back" data-t="prof">← ${T2.back}</button><span>${T2.ideas}</span></div><div class="lg-prof"><textarea id="lgIdea" rows="5" placeholder="${T2.idph}" aria-label="${T2.idph}"></textarea><button type="button" class="pb" data-a="idea">${T2.send}</button></div>`;
+ if(tab==='rep'&&cur)B.innerHTML=`<div class="lg-bar"><button type="button" class="lg-back" data-t="list">← ${T2.back}</button><span>${esc(cur[0])}</span></div><div class="lg-prof"><div class="card"><b>${T2.auth} :</b> ${esc(cur[1])}<br><b>${T2.when} :</b> ${T.date}, ${cur[2]}<br><b>${T2.st} :</b> ${T2.done}</div><div class="card"><b>${T2.mis} :</b><br>${esc(cur[3]||mis[reps.indexOf(cur)%mis.length])}</div></div>`;
+ if(tab==='prof')B.innerHTML=`<div class="lg-prof"><div class="id"><img class="big" data-photo alt=""><div class="card"><b>${T.name} :</b><br>Clément Ferry MAMA<br><br><b>${T.sec} :</b><br>LAJ</div></div><div class="tg">${T.notif}<span><button type="button" id="lgN" aria-pressed="${notif}" aria-label="${T.notif}"></button> ${notif?T.yes:T.no}</span></div>${T.btn.map((b,i)=>`<button type="button" class="pb" ${['data-go="users"','data-go="ideas"','data-a="share"'][i]}>${b}</button>`).join('')}<button type="button" class="pb" data-a="out" style="justify-self:end;padding:0 18px">${T.out}</button></div>`;
+ $('#lgNav').innerHTML=[['home','home'],['list','list'],['prof','user']].map(([k,i])=>`<button type="button" data-t="${k}" aria-label="${k}" aria-current="${tab===k||(k==='prof'&&(tab==='users'||tab==='ideas'))||(k==='list'&&tab==='rep')}">${ico[i]}</button>`).join('');
+ if(tab==='list')drawList('');if(tab==='users')drawU('')};
+const drawU=q=>{$('#lgUL').innerHTML=users.filter(u=>(u[0]+' '+u[1]).toLowerCase().includes(q.toLowerCase())).map(u=>`<div class="lg-row"><div><b>${esc(u[0])}</b><small>${esc(u[1])}</small></div><span class="fn">${T.fn} :<br>${esc(u[2])}</span></div>`).join('')};
+const mis=EN?['Platform cleaning done','Information board repaired','Evening security patrol','Fire extinguishers checked','Works notice posted']:['Platform cleaning done','Panneau d\'information réparé','Evening security patrol','Fire extinguishers checked','Works notice posted'];let cur=null;
+const toast=t=>{let s=$('#lgToast');s.textContent=t;s.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>s.hidden=true,2200)};
+const drawList=q=>{const L=reps.filter(r=>r[0].toLowerCase().includes(q.toLowerCase()));$('#lgList').innerHTML=L.map(r=>`<div class="lg-row" role="button" tabindex="0" data-r="${reps.indexOf(r)}"><span class="ic">◫</span><div><b>${esc(r[0])}</b><small>${esc(r[1])}</small></div><em>${T.date}<br>${r[2]}</em></div>`).join('')};
+$('#lgApp').addEventListener('click',e=>{const rr=e.target.closest('[data-r]');if(rr){cur=reps[+rr.dataset.r];tab='rep';draw();return}const b=e.target.closest('button');if(!b)return;
  if(b.dataset.t){tab=b.dataset.t;draw()}else if(b.dataset.go){tab=b.dataset.go;draw()}
  else if(b.id==='lgN'){notif=!notif;draw()}
- else if(b.dataset.a==='new'){const g=['Ermont','Houilles','Argenteuil','Sartrouville'][reps.length%4];const n=new Date();reps.unshift([g,ppl[reps.length%ppl.length],n.getHours()+':'+String(n.getMinutes()).padStart(2,'0')]);draw()}
+ else if(b.dataset.a==='idea'){const v=$('#lgIdea').value.trim();if(v){toast(T2.sent);tab='prof';draw()}}
+ else if(b.dataset.a==='share')toast(T2.shared);else if(b.dataset.a==='out')toast(T2.out);
+ else if(b.dataset.a==='new'){const g=['Ermont','Houilles','Argenteuil','Sartrouville'][reps.length%4];const n=new Date();reps.unshift([g,ppl[reps.length%ppl.length],n.getHours()+':'+String(n.getMinutes()).padStart(2,'0')]);draw();toast(T2.added)}
  else if(b.dataset.a==='upd'){draw()}});
-$('#lgApp').addEventListener('input',e=>{if(e.target.id==='lgQ')drawList(e.target.value)});
+$('#lgApp').addEventListener('input',e=>{if(e.target.id==='lgQ')drawList(e.target.value);if(e.target.id==='lgUQ')drawU(e.target.value)});
+$('#lgApp').addEventListener('keydown',e=>{const rr=e.target.closest('[data-r]');if(rr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();rr.click()}});
 draw();
 }
 

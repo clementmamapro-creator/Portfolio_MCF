@@ -43,7 +43,7 @@ nav b{font-family:Poppins;font-size:17px;margin-right:auto}nav b span{color:var(
 nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a:hover{color:var(--coral)}
 @media(max-width:980px){nav .links{display:none!important}}
 </style>
-<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#ia">IA générative</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
+<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#ia">IA générative</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--bg)}
@@ -102,6 +102,27 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
  <div><strong data-n="12">0</strong><span>modules dans l'application AJIG</span></div>
  <div><strong>Expert</strong><span>formation Power BI Orsys validée, 2026</span></div>
 </div></section>
+<style>
+.why{background:var(--bg)}.why h2{max-width:22ch}
+.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.wgrid div{padding:22px 20px 22px 0;border-right:1px solid var(--line);margin-right:20px}.wgrid div:last-child{border-right:0}
+.wgrid b{font:600 20px/1.2 Poppins,sans-serif;display:block;margin:10px 0 8px}.wgrid p{margin:0;color:var(--mute);font-size:15px}.wgrid em{font-style:normal;font:700 13px Inter,sans-serif;color:var(--coral)}
+.ba{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:12px 0 6px;padding:12px 14px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.ba span{font:700 12px Inter,sans-serif;padding:3px 8px;align-self:start;text-transform:none}.ba .b0{background:var(--bg2);color:var(--mute)}.ba .b1{background:var(--coral);color:#fff}
+@media(max-width:860px){.wgrid{grid-template-columns:1fr 1fr}.wgrid div:nth-child(2){border-right:0}}@media(max-width:520px){.wgrid{grid-template-columns:1fr}.wgrid div{border-right:0;border-bottom:1px solid var(--line);margin-right:0}}
+</style>
+<section class="band why" id="apport"><div class="in">
+ <h2>Ce que j'apporte à une équipe</h2>
+ <p class="lead">Je ne livre pas des outils pour qu'ils restent dans un dossier. Je les construis avec ceux qui vont s'en servir, et je reste jusqu'à ce qu'ils les utilisent vraiment.</p>
+ <div class="wgrid">
+  <div class="reveal"><em>Terrain</em><b>Je pars du besoin réel</b><p>J'ai commencé au contact des voyageurs et des équipes en gare. J'écoute ceux qui vivent le problème avant d'ouvrir un outil.</p></div>
+  <div class="reveal"><em>Adoption</em><b>Des outils réellement utilisés</b><p>Plus de 9 000 salariés sur LAGIT+, plus de 3 700 comptes rendus dans AJIG. Un outil réussi, c'est un outil qu'on ouvre tous les jours.</p></div>
+  <div class="reveal"><em>Accompagnement</em><b>Je forme et j'embarque</b><p>Je forme les équipes à Power BI et Power Automate, j'anime des webinaires, et je rends les équipes autonomes sur leurs propres rapports.</p></div>
+  <div class="reveal"><em>IA appliquée</em><b>L'IA là où elle sert</b><p>Agents Copilot Studio, assistant RAG qui cite ses sources, modèle de scoring expliqué. Une IA qu'on peut vérifier et défendre.</p></div>
+ </div>
+</div></section>
+
+
 
 <style>
 .case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:36px 0;border-top:1px solid var(--line)}
@@ -233,7 +254,7 @@ select,button,input{font:inherit;font-size:16px}
 </style>
 <style>
 .gear{display:inline-flex;align-items:center;gap:10px;margin-top:16px;min-height:44px;padding:0 16px 0 10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;border-radius:2px}
-.gear svg{width:26px;height:26px;fill:none;stroke:var(--coral);stroke-width:1.8;transition:transform .6s}.gear:hover svg,.gear:focus-visible svg{transform:rotate(120deg)}.gear:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.stack-t .gear span{border:0;background:none;padding:0;font-size:15px}.gear svg{width:26px;height:26px;fill:none;stroke:var(--coral);stroke-width:1.8;transition:transform .6s}.gear:hover svg,.gear:focus-visible svg{transform:rotate(120deg)}.gear:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 #codeDlg{position:fixed;inset:0;z-index:60;background:rgba(8,10,16,.82);display:grid;place-items:center;padding:16px}#codeDlg[hidden]{display:none}
 .cd{width:min(860px,100%);max-height:88vh;display:grid;grid-template-rows:auto auto auto minmax(0,1fr);background:#0f1320;color:#e7e9ef;border:1px solid #2a3145}
 .cdh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #2a3145}.cdh b{font:600 17px Poppins,sans-serif}.cdh button,.cdb>button{min-height:40px;padding:0 14px;border:0;background:#fff;color:#0f1320;font-weight:600;cursor:pointer}
@@ -285,21 +306,21 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <p class="lead">Chaque démo reprend le fonctionnement d'une application que j'ai construite à SNCF Voyageurs. Les écrans sont refaits et les données sont fictives : les vraies données de l'entreprise restent dans l'entreprise.</p>
 
  <article class="case reveal">
-  <div><span class="chip">Power Apps, Power Automate, SharePoint</span><h3>LAGIT+, la communication entre établissements</h3>
+  <div><span class="chip">Power Apps, Power Automate, SharePoint</span><h3>LAGIT+, la communication entre établissements</h3><p class="ba"><span class="b0">Avant</span>Les missions terrain réalisées circulaient mal d'un établissement à l'autre.<span class="b1">Après</span>Un fil partagé, avec une notification au bon secteur de gare, utilisé par plus de 9 000 salariés.</p>
    <ul class="facts"><li>Plus de 9 000 salariés l'utilisent, et de nouvelles connexions arrivent chaque jour.</li><li>Chaque mission terrain réalisée est partagée avec les établissements concernés, avec des notifications par secteur de gare.</li><li>Conçue entièrement par moi, de la maquette à la mise en production.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Power Automate</span><span>SharePoint</span><span>Notifications push</span><button type="button" class="gear" data-code="lagit" data-title="LAGIT+"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo mob-demo"><span class="dtag"><i></i>Démo interactive, cliquez pour essayer</span><div class="mob lg" id="lgApp"><div class="lg-head"><img class="av" data-photo alt=""><b id="lgHello">Bon après-midi, Clément</b><span class="lg-acts" id="lgActs"></span></div><div class="lg-body" id="lgBody"></div><nav class="lg-nav" id="lgNav"></nav><div class="lg-toast" id="lgToast" hidden></div></div><p class="fake">Interface recréée d'après mon application, sur données fictives : noms et rapports inventés.</p></div>
  </article>
 
  <article class="case reveal">
-  <div><span class="chip">Power Apps, Dataverse, SharePoint, Power Automate</span><h3>INVENTIM, l'inventaire du patrimoine des gares</h3>
+  <div><span class="chip">Power Apps, Dataverse, SharePoint, Power Automate</span><h3>INVENTIM, l'inventaire du patrimoine des gares</h3><p class="ba"><span class="b0">Avant</span>Un classeur Excel tenu à la main, gare par gare.<span class="b1">Après</span>Une application mobile qui couvre 53 gares, avec export par ligne.</p>
    <ul class="facts"><li>Application mobile pour inventorier le patrimoine de 53 gares des lignes L, J et A.</li><li>J'ai piloté le projet, du cahier des charges à la recette, et conçu les flux Power Automate.</li><li>Elle remplace un classeur Excel tenu à la main.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Dataverse</span><span>SharePoint</span><span>Power Automate</span><button type="button" class="gear" data-code="inventim" data-title="INVENTIM"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo mob-demo"><span class="dtag"><i></i>Démo interactive, cliquez pour essayer</span><div class="mob iv" id="ivApp"></div><p class="fake">Interface recréée d'après mon application, sur données fictives. Les noms de gares sont réels, les inventaires sont inventés.</p></div>
  </article>
 
  <article class="case wide-case reveal">
-  <div><span class="chip">Power Apps, Power BI</span><h3>AJIG, les comptes rendus des centres opérationnels</h3>
+  <div><span class="chip">Power Apps, Power BI</span><h3>AJIG, les comptes rendus des centres opérationnels</h3><p class="ba"><span class="b0">Avant</span>Des comptes rendus éparpillés, difficiles à suivre.<span class="b1">Après</span>Un seul outil en 12 modules, plus de 3 700 comptes rendus, 15 à 20 minutes gagnées par salarié et par jour.</p>
    <ul class="facts"><li>Un module par type d'événement : transbordement, prise de parole, GSMR portative, NO GO, arrêt supplémentaire, bagages, VAEI, erreur d'affichage.</li><li>Plus de 3 700 comptes rendus créés, et un tableau de bord Power BI qui en découle pour suivre les salariés, les incidents et l'activité en gare.</li><li>15 à 20 minutes gagnées par salarié et par jour.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Power BI</span><span>SharePoint</span><span>Power Automate</span><button type="button" class="gear" data-code="ajig" data-title="AJIG"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo aj-demo"><span class="dtag"><i></i>Démo interactive, cliquez pour essayer</span><div class="aj" id="aj">
@@ -310,7 +331,7 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  </article>
 
  <article class="case wide-case reveal">
-  <div><span class="chip">Airflow, dbt, Power BI</span><h3>Revue de performance IDFM</h3>
+  <div><span class="chip">Airflow, dbt, Power BI</span><h3>Revue de performance IDFM</h3><p class="ba"><span class="b0">Avant</span>Un rapport reconstruit à la main chaque mois.<span class="b1">Après</span>Six pipelines automatisés, un rapport à jour chaque matin, environ 80 % de temps gagné.</p>
    <ul class="facts"><li>6 pipelines Airflow et dbt qui automatisent plus de 10 processus.</li><li>Un rapport Power BI utilisé par 34 personnes.</li><li>Environ 80 % de temps de production gagné.</li></ul>
    <div class="stack-t"><span>Airflow</span><span>dbt</span><span>SQL</span><span>Power BI</span><button type="button" class="gear" data-code="idfm" data-title="Revue de performance IDFM"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo pl-demo"><span class="dtag"><i></i>Démo interactive, cliquez pour essayer</span><div class="pl" id="pl"><div class="pl-top"><b>Architecture du flux</b><span>Cliquez sur une étape pour voir ce qu'elle fait</span></div><svg id="plSvg" viewBox="0 0 1000 250" role="img" aria-label="Schéma du pipeline de données"></svg><div class="pl-info" id="plInfo" aria-live="polite"></div>
@@ -318,7 +339,7 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  </article>
 
  <article class="case wide-case reveal">
-  <div><span class="chip">Excel, VBA, pilotage</span><h3>SOFS, la répartition du personnel sur les trains</h3>
+  <div><span class="chip">Excel, VBA, pilotage</span><h3>SOFS, la répartition du personnel sur les trains</h3><p class="ba"><span class="b0">Avant</span>Une répartition des trains faite à la main.<span class="b1">Après</span>Une répartition automatique selon les règles métier, avec le taux de couverture en direct.</p>
    <ul class="facts"><li>Import du programme des trains, puis répartition automatique entre les salariés de matinée et de soirée, selon leurs horaires de service.</li><li>Règles métier par créneau horaire et par type de train, avec deux scénarios (2 ou 3 salariés) et un délai minimal de 5 minutes entre deux trains pour un même salarié.</li><li>Taux de couverture en direct, trains non couverts signalés, et fiche individuelle prête à imprimer pour chaque salarié.</li></ul>
    <div class="stack-t"><span>Excel</span><span>VBA</span><span>Règles métier</span><button type="button" class="gear" data-code="sofs" data-title="SOFS"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 00-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 001.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 001.7-1l2.4 1 2-3.4z"/></svg><span>Voir le code</span></button></div></div>
   <div class="demo xl-demo"><span class="dtag"><i></i>Démo interactive, cliquez pour essayer</span><div class="xl" id="xl"><div class="xl-title"><span>Tableau_de_repartition_SOFS.xlsm</span><span>Excel</span></div><div class="xl-rib"><button type="button" id="xImp"></button><button type="button" id="xChk"></button><button type="button" id="xRun" class="pr"></button><span class="xl-msg" id="xlMsg" hidden></span></div><div class="xl-fx"><b>fx</b><code id="xlFx"></code></div><div class="xl-body" id="xlBody"></div><div class="xl-tabs" id="xlTabs" role="tablist"></div></div><p class="fake">Reconstruit d'après mon classeur et sa logique VBA, sur une journée fictive : noms et numéros de train inventés.</p></div>

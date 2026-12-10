@@ -43,7 +43,7 @@ nav b{font-family:Poppins;font-size:17px;margin-right:auto}nav b span{color:var(
 nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a:hover{color:var(--coral)}
 @media(max-width:980px){nav .links{display:none!important}}
 </style>
-<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#ia">IA générative</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
+<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#ia">IA générative</a><a href="#python">Python</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--bg)}
@@ -434,6 +434,34 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
   <div class="stack-t"><span>Python</span><span>RAG</span><span>SHAP</span><span>FastAPI</span><span>Docker</span></div>
   <div class="btns"><a class="btn p" href="https://acquit-solutions.fr">Voir le site</a><a class="btn" href="https://github.com/clementmamapro-creator">Voir le code</a></div></div>
  <div class="chat" id="chat" aria-label="Exemple de conversation avec l'assistant"></div>
+</div></section>
+
+<style>
+.py{background:#0f1726;color:#e6e9f0}.py h2{color:#fff}.py .lead{color:#aab3c5}
+.pyg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:start}
+.pyk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.pyk div{border-top:3px solid #ffd43b;padding-top:8px}.pyk b{font:700 28px Poppins,sans-serif;display:block;color:#fff}.pyk span{font-size:13px;color:#aab3c5}
+.pyc{display:flex;flex-wrap:wrap;gap:6px}.pyc span{font-size:13px;border:1px solid #2f3a52;padding:3px 10px;color:#d7dbe6}
+.pyed{background:#0b111d;border:1px solid #2a3145}.pyt{display:flex;gap:2px;border-bottom:1px solid #2a3145;overflow-x:auto}.pyt button{flex:none;min-height:40px;padding:0 14px;border:0;background:transparent;color:#8d94a8;font:13px ui-monospace,Consolas,monospace;cursor:pointer;border-bottom:2px solid transparent}.pyt button[aria-selected=true]{color:#fff;border-bottom-color:#ffd43b;background:#141c2c}.pyt button:focus-visible{outline:2px solid #ffd43b}
+.pyed pre{margin:0;padding:16px;overflow:auto;max-height:380px;font:12.5px/1.6 ui-monospace,Consolas,monospace;color:#d7dbe6}
+.pyed .kw{color:#ff7b72}.pyed .st{color:#a5d6ff}.pyed .cm{color:#8b949e;font-style:italic}.pyed .fn{color:#d2a8ff}
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:28px}
+.repos a{display:block;border:1px solid #2a3145;padding:12px 14px;color:#e6e9f0;text-decoration:none;background:#121b2c}.repos a:hover,.repos a:focus-visible{border-color:#ffd43b}.repos b{overflow-wrap:anywhere;font:600 14px ui-monospace,Consolas,monospace;color:#ffd43b;display:block}.repos small{color:#aab3c5;font-size:13px}
+@media(max-width:860px){.pyg{grid-template-columns:1fr}}
+</style>
+<section class="band py" id="python"><div class="in">
+ <div class="pyg"><div><span class="chip" style="color:#ffd43b">Python en production</span><h2>Je code aussi en Python</h2>
+  <p class="lead">À la SNCF, les pipelines de la revue de performance sont orchestrés en Python avec Airflow. Et Acquit Solutions est entièrement écrit en Python, de l'ingestion des données jusqu'à l'API. Voici de vrais extraits de son code.</p>
+  <div class="pyk"><div><b>3 000</b><span>lignes de Python dans Acquit Solutions</span></div><div><b>32</b><span>tests automatisés avec pytest</span></div><div><b>6</b><span>pipelines Airflow à la SNCF</span></div></div>
+  <div class="pyc"><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>LightGBM</span><span>SHAP</span><span>httpx</span><span>FastAPI</span><span>Pydantic</span><span>pytest</span><span>Airflow</span><span>PySpark</span></div></div>
+  <div class="pyed"><div class="pyt" id="pyTabs" role="tablist"></div><pre><code id="pyCode"></code></pre></div></div>
+ <div class="repos">
+  <a href="https://github.com/clementmamapro-creator/radar-anti-impayes"><b>radar-anti-impayes</b><small>Acquit Solutions : ingestion, scoring LightGBM, RAG, API FastAPI</small></a>
+  <a href="https://github.com/clementmamapro-creator/dataswipe"><b>dataswipe</b><small>Plateforme de bout en bout : Airflow, dbt, PostgreSQL, FastAPI</small></a>
+  <a href="https://github.com/clementmamapro-creator/pyspark-multisource-cleaning-pipeline"><b>pyspark-multisource-cleaning-pipeline</b><small>Nettoyage de données multi-sources avec PySpark</small></a>
+  <a href="https://github.com/clementmamapro-creator/airflow-ecommerce-project"><b>airflow-ecommerce-project</b><small>Orchestration d'un flux e-commerce avec Airflow</small></a>
+  <a href="https://github.com/clementmamapro-creator/har_deep_learning"><b>har_deep_learning</b><small>Reconnaissance d'activité humaine en deep learning</small></a>
+  <a href="https://github.com/clementmamapro-creator/emotion_voice_deep_learning"><b>emotion_voice_deep_learning</b><small>Reconnaissance des émotions dans la voix en deep learning</small></a>
+ </div>
 </div></section>
 
 <style>
@@ -1107,6 +1135,19 @@ document.addEventListener('click',e=>{const g=e.target.closest('[data-code]');if
  if(e.target.id==='cdX'||e.target===dlg)dlg.hidden=true;
  if(e.target.id==='cdC'){navigator.clipboard?.writeText(C[cur][ci][2]).then(()=>{e.target.textContent=EN?'Copied':'Copié'},()=>{});setTimeout(()=>{e.target.textContent=EN?'Copy':'Copier'},1500)}});
 addEventListener('keydown',e=>{if(e.key==='Escape')dlg.hidden=true});
+}
+</script>
+<script>
+{
+const EN=document.documentElement.lang==='en';
+const S=[["Ingestion", "ingest.py", "def download_export(base_url: str, dataset: str, dest: Path,\n                    where: str | None = None, timeout: float = 600.0) -> Path:\n    \"\"\"Télécharge l'export complet d'un jeu Opendatasoft en streaming.\"\"\"\n    dest.parent.mkdir(parents=True, exist_ok=True)\n    params = {\"where\": where} if where else {}\n    url = _export_url(base_url, dataset)\n    log.info(\"Téléchargement %s (%s)\", dataset, where or \"tout\")\n    with httpx.stream(\"GET\", url, params=params, timeout=timeout,\n                      follow_redirects=True) as r:\n        r.raise_for_status()\n        with open(dest, \"wb\") as f:\n            for chunk in r.iter_bytes(chunk_size=1 << 20):\n                f.write(chunk)\n    log.info(\"Écrit %s (%.1f Mo)\", dest, dest.stat().st_size / 1e6)\n    return dest"], ["Modèle", "train.py", "def temporal_split(df: pd.DataFrame, test_years: int):\n    years = sorted(df[\"annee_observation\"].unique())\n    cut = years[-test_years]\n    return df[df[\"annee_observation\"] < cut], df[df[\"annee_observation\"] >= cut]\n\ndef recall_at_top(y: np.ndarray, p: np.ndarray, share: float = 0.10) -> float:\n    \"\"\"Part des défaillances captées parmi les entreprises les plus risquées.\"\"\"\n    k = max(1, int(len(p) * share))\n    top = np.argsort(-p)[:k]\n    return float(y[top].sum() / y.sum())\n\n# Modèle principal : gradient boosting, calibré sur le passé, jamais sur le test\nbooster = lgb.LGBMClassifier(n_estimators=400, learning_rate=0.03, num_leaves=15,\n                             scale_pos_weight=pos_weight, random_state=rs)\ncalibrated = CalibratedClassifierCV(booster, method=\"isotonic\", cv=3)\ncalibrated.fit(X_tr, y_tr)\nmetrics = evaluate(y_te, calibrated.predict_proba(X_te)[:, 1])"], ["RAG", "rag/assistant.py", "def _contexte(articles: list[Article]) -> str:\n    return \"\\n\\n\".join(\n        f'<article reference=\"{a.code}, art. {a.num}\" '\n        f'en_vigueur_depuis=\"{a.date_debut}\">\\n{a.texte}\\n</article>'\n        for a in articles\n    )\n\ndef verifier_citations(texte: str, fournis: list[Article]) -> list[str]:\n    \"\"\"Articles cités dans la réponse mais absents des articles fournis.\"\"\"\n    nums = {a.num for a in fournis}\n    return sorted({num for _, num in CITATION_RE.findall(texte) if num not in nums})"], ["API", "api.py", "@app.get(\"/score/{siren}\")\ndef score(siren: str) -> dict:\n    digits = \"\".join(c for c in siren if c.isdigit())\n    if len(digits) != 9:\n        raise HTTPException(status_code=422, detail=\"Un SIREN comporte 9 chiffres.\")\n    if digits in _SCORES:\n        return _SCORES[digits]\n    res = get_scorer().score(digits).to_dict()\n    # On ne fige pas un résultat dont l'identité a échoué (panne passagère)\n    if res.get(\"identite\") is not None:\n        if len(_SCORES) >= _SCORES_MAX:\n            _SCORES.pop(next(iter(_SCORES)))\n        _SCORES[digits] = res\n    return res"]];
+const esc=v=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const tok=t=>t.replace(/("[^"]*"|'[^']*')|\b(def|return|if|for|in|with|as|not|is|None|raise|class|import|from|and|or|else)\b|\b([a-z_]+)(?=\()/g,(m,st,kw,fn)=>st?'<span class="st">'+st+'</span>':kw?'<span class="kw">'+kw+'</span>':'<span class="fn">'+fn+'</span>');
+const hl=c=>esc(c).split('\n').map(l=>{if(/^\s*#/.test(l))return '<span class="cm">'+l+'</span>';const i=l.indexOf('  # ');return i>=0?tok(l.slice(0,i))+'<span class="cm">'+l.slice(i)+'</span>':tok(l)}).join('\n');
+let cur=0;const tabs=document.getElementById('pyTabs'),code=document.getElementById('pyCode');
+const lab=EN?{Ingestion:'Ingestion','Modèle':'Model',RAG:'RAG',API:'API'}:null;
+const draw=()=>{tabs.innerHTML=S.map((s,i)=>`<button type="button" role="tab" aria-selected="${i===cur}" data-i="${i}">${s[1]}</button>`).join('');code.innerHTML=hl(S[cur][2])};
+tabs.onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;draw()}};draw();
 }
 </script>
 </body>

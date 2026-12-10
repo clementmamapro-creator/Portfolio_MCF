@@ -52,7 +52,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
 @keyframes morph{50%{border-radius:58% 42% 40% 60%/45% 60% 40% 55%}}
 .phone{z-index:2;position:absolute;left:50%;top:50%;width:230px;height:460px;transform:translate(-50%,-50%);background:#0d0f14;border-radius:34px;padding:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
 .screen{width:100%;height:100%;border-radius:26px;background:#fff;color:#15171c;overflow:hidden;font-size:12px;display:flex;flex-direction:column}
-.bar{background:#1f3a93;color:#fff;padding:22px 14px 12px;font:600 14px Poppins}
+.bar{background:#1f6f86;color:#fff;padding:22px 14px 12px;font:600 14px Poppins}
 .bar small{display:block;font:400 11px Inter;opacity:.8}
 .feed{padding:10px;display:grid;gap:8px;overflow:hidden}
 .post{border:1px solid #e6e3da;border-radius:6px;padding:9px;animation:slide .6s both}
@@ -130,7 +130,7 @@ select,button,input{font:inherit;font-size:16px}
 .aj{display:grid;grid-template-columns:190px minmax(0,1fr);background:#e3eff7;color:#1d2a33;border-radius:18px;overflow:hidden;font:13px/1.35 Lato,Inter,system-ui,sans-serif;min-height:520px;box-shadow:0 30px 60px -32px rgba(10,40,70,.5);transform:rotateX(3deg);transition:transform .3s}
 .aj-side{background:#e8f2f9;border:2px solid var(--acc,#1f6f8b);border-radius:18px;margin:6px;display:flex;flex-direction:column;align-items:center;padding:16px 10px;gap:10px;transition:border-color .3s}
 .aj-logo{width:76px;height:76px;background:#fff;display:grid;place-items:center;border-radius:6px;box-shadow:0 4px 10px rgba(0,0,0,.12);margin-bottom:16px}
-.aj-nav{display:grid;gap:7px;width:100%}
+.aj-nav{position:static;background:none;backdrop-filter:none;border:0;display:grid;gap:7px;width:100%}
 .aj-nav button,.aj-out{min-height:32px;border:1px solid #d4e2ec;background:#eef5fa;border-radius:16px;font:700 12px Arial,sans-serif;color:#1d2a33;cursor:pointer;display:flex;align-items:center;gap:8px;padding:0 12px}
 .aj-nav button i{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
 .aj-nav button[aria-current=true]{background:var(--c);color:#fff;border-color:var(--c)}.aj-nav button[aria-current=true] i{background:#fff}
@@ -158,6 +158,66 @@ select,button,input{font:inherit;font-size:16px}
 .aj-row{display:flex;align-items:center;gap:16px;background:#e3eff7;padding:8px 10px;border-bottom:5px solid #fff}.aj-row b{display:block;font-size:15px}.aj-row span{margin-left:auto;color:#17556a;font-size:13px}
 @media(max-width:760px){.aj{grid-template-columns:1fr}.aj-side{flex-direction:row;flex-wrap:wrap;justify-content:center}.aj-logo,.aj-out{display:none}.aj-nav{display:flex;flex-wrap:wrap;justify-content:center}.aj-kpi{grid-template-columns:1fr}.aj-card{grid-template-columns:54px minmax(0,1fr)}.aj-card>dl,.aj-st{grid-column:2}.aj-ico{width:50px;height:50px}}
 </style>
+<style>
+.mob-demo{display:grid;justify-items:center;align-content:center;gap:8px}
+.mob{width:min(330px,100%);height:620px;border:10px solid #0d0f14;border-radius:34px;overflow:hidden;display:flex;flex-direction:column;box-shadow:24px 30px 60px -30px rgba(10,20,60,.55);transform:rotateY(-7deg) rotateX(3deg);transition:transform .3s;position:relative}
+.case:nth-child(even) .mob{transform:rotateY(7deg) rotateX(3deg)}
+.mob button{font:inherit;cursor:pointer}.mob button:focus-visible,.mob input:focus-visible,.mob select:focus-visible{outline:2px solid #e05206;outline-offset:1px}
+.lg{background:#f3f3f3;color:#1d2a33;font:13px/1.35 Georgia,"Times New Roman",serif}
+.lg-head{background:#1f6f86;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:64px}
+.lg-head .av{width:40px;height:40px;border-radius:50%;background:#c9d6dc;color:#1f6f86;display:grid;place-items:center;font:700 13px Inter,sans-serif;border:2px solid #fff;flex:none}
+.lg-head b{font-size:13px;font-weight:700}.lg-acts{margin-left:auto;display:flex;gap:12px}.lg-acts button{background:none;border:0;color:#fff;font:11px Inter,sans-serif;display:grid;justify-items:center;gap:2px}
+.lg-acts svg{width:20px;height:20px}
+.lg-body{flex:1;overflow:auto;padding-bottom:84px}
+.lg-scene{display:block;width:100%;height:170px;border-radius:0 0 36px 36px}
+.lg-logo{display:block;margin:12px auto 4px}
+.lg-sub{font:12px Inter,sans-serif;color:#555;padding:0 12px}
+.lg-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px 10px}
+.lg-tiles div{border-radius:16px;color:#fff;padding:12px 8px;min-height:84px;font:600 10px Inter,sans-serif;box-shadow:0 8px 14px -8px rgba(0,0,0,.4);display:flex;flex-direction:column;justify-content:space-between}.lg-tiles b{font:700 20px Inter,sans-serif}
+.lg-search{margin:14px 14px 8px;display:flex;align-items:center;gap:8px;border:1.5px solid #1f6f86;border-radius:20px;padding:6px 12px;background:#fff}.lg-search input{border:0;outline:0;font:15px Georgia,serif;width:100%;background:none;color:#1d2a33}
+.lg-row{display:flex;gap:10px;align-items:center;background:#ececec;border-bottom:4px solid #fff;padding:10px 12px;animation:slide .35s both}
+.lg-row:first-child{border-left:3px solid #1f6f86}.lg-row .ic{width:30px;height:34px;border:2px solid #1d2a33;border-radius:3px;flex:none;display:grid;place-items:center;font:700 10px Inter,sans-serif}
+.lg-row b{color:#1f6f86;font-size:14px;display:block}.lg-row small{font-size:11px;color:#333}.lg-row em{margin-left:auto;font-style:normal;font-size:11px;text-align:right;white-space:nowrap}
+.lg-row .fn{color:#e35f0b;font-size:11px;margin-left:auto;text-align:right}
+.lg-prof{margin:14px;background:#a9d0dd;border-radius:6px;padding:16px;display:grid;gap:12px}
+.lg-prof .id{display:flex;gap:12px;align-items:center}.lg-prof .big{width:80px;height:80px;border-radius:50%;background:#c9d6dc;display:grid;place-items:center;font:700 22px Inter,sans-serif;color:#1f6f86;flex:none}
+.lg-prof .card{background:#b9dbe6;border:1px solid #9cc3d0;padding:8px;font-size:11px}
+.lg-prof .tg{background:#fff;border-radius:18px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:12px}
+.lg-prof .tg button{width:40px;height:22px;border-radius:11px;border:0;background:#bbb;position:relative}.lg-prof .tg button::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}.lg-prof .tg button[aria-pressed=true]{background:#1f6f86}.lg-prof .tg button[aria-pressed=true]::after{left:21px}
+.lg-prof .pb{background:#24697a;color:#fff;border:0;border-radius:18px;min-height:38px;font:700 12px Georgia,serif}
+.lg-nav{top:auto;z-index:2;backdrop-filter:none;border:0;position:absolute;left:12px;right:12px;bottom:12px;background:#1f6f86;border-radius:28px;display:flex;justify-content:space-around;padding:8px}
+.lg-nav button{width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:transparent;display:grid;place-items:center}.lg-nav button[aria-current=true]{background:#fff}
+.lg-nav svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8}.lg-nav button[aria-current=true] svg{stroke:#1f6f86}
+.iv{background:#f1efea;color:#16213a;font:13px/1.35 "Segoe UI",Inter,system-ui,sans-serif}
+.iv-head{background:#16213a;color:#fff;padding:16px 18px 18px;position:relative}
+.iv-head small{font-weight:700;font-size:11px;letter-spacing:.02em}.iv-head h4{font:800 23px/1.08 "Segoe UI",Inter,sans-serif;margin:8px 0 14px;max-width:60%}
+.iv-head svg.st{position:absolute;right:10px;top:12px;width:92px}
+.iv-line{background:#fff;color:#16213a;border:0;border-radius:6px;min-height:38px;padding:0 22px;font-weight:700}
+.iv-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.iv-top button{background:none;border:0;color:#fff;font-size:12px}.iv-top .exp{border:1px solid #5a6680;border-radius:18px;padding:7px 14px;background:#243150;font-weight:700}
+.iv-plus{position:absolute;right:16px;bottom:18px;width:46px;height:46px;background:#fff;color:#16213a;border:0;border-radius:6px;font:700 24px Inter,sans-serif}
+.iv-body{flex:1;overflow:auto;padding:12px 14px 80px;display:grid;gap:8px;align-content:start}
+.iv-body label{font-size:12px;font-weight:600}
+.iv-in{width:100%;min-height:44px;border:1.5px solid #16213a;border-radius:6px;padding:0 12px;font:14px "Segoe UI",Inter,sans-serif;background:#fff;color:#16213a}
+.iv-sel{display:flex;border:1.5px solid #16213a;background:#fff;min-height:40px}.iv-sel select{flex:1;border:0;background:none;padding:0 10px;font:13px "Segoe UI",Inter,sans-serif;color:#16213a;appearance:none}.iv-sel span{width:40px;background:#16213a;color:#fff;display:grid;place-items:center}
+.iv-meta{font-size:11px;color:#555}
+.iv-g{background:#fff;border:1px solid #e6e2d9;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;color:#16213a;animation:slide .35s both}
+.iv-g b{display:block;font-size:14px}.iv-g small{font-size:11px;color:#666}.iv-g i{font-style:normal;color:#0d6e5e;font-size:22px}
+.iv-foot{position:absolute;left:0;right:0;bottom:0;background:#fff;padding:10px 14px;border-top:1px solid #e6e2d9}
+.iv-foot button{width:100%;min-height:44px;border:1.5px solid #0d6e5e;background:#fff;color:#0d6e5e;border-radius:6px;font-weight:700}
+.iv-card{background:#fff;border:1px solid #e6e2d9;padding:12px 14px;display:grid;gap:6px;animation:slide .35s both}
+.iv-card .t{display:flex;justify-content:space-between;align-items:center}.iv-card b{font-size:15px}
+.badge{font-size:11px;font-weight:700;padding:4px 10px}.badge.v{background:#e3f0ec;color:#0d6e5e}.badge.m{background:#fde9d6;color:#c85a0a}.badge.c{background:#e8eaf0;color:#16213a}
+.iv-card small{color:#666;font-size:11px}.iv-card .warn{color:#c85a0a}
+.iv-card .g{background:#0d6e5e;color:#fff;border:0;border-radius:6px;min-height:34px;font-weight:700}
+.iv-card .two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.iv-card .two button{min-height:32px;border-radius:6px;background:#fff;font-weight:700}.two .md{border:1.5px solid #16213a;color:#16213a}.two .sp{border:1.5px solid #c8203f;color:#c8203f}
+.iv-prog{height:6px;background:#e0ddd5}.iv-prog i{display:block;height:100%;background:#0d6e5e;transition:width .3s}
+.iv-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.iv-tabs button{min-height:36px;border:1.5px solid #9aa0ad;border-radius:18px;background:#fff;color:#16213a;font-weight:700;font-size:12px}.iv-tabs button[aria-pressed=true]{background:#16213a;color:#fff;border-color:#16213a}
+.iv-it{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e6e2d9;padding:8px 10px}
+.iv-it .n{width:28px;height:28px;background:#e3f0ec;color:#0d6e5e;display:grid;place-items:center;font-weight:700;font-size:11px;flex:none}
+.iv-it span{flex:1}.iv-it button{min-width:52px;min-height:32px;border-radius:16px;font-weight:700;font-size:12px;border:1px solid #d6d3cc;background:#fff;color:#16213a}.iv-it .oui{background:#0d6e5e;color:#fff;border-color:#0d6e5e}
+.iv-add{background:#e3f0ec;padding:10px;display:grid;gap:6px}.iv-add b{font-size:12px;color:#0d6e5e}
+@media(max-width:760px){.mob{transform:none!important;height:580px}}
+</style>
 <section class="band" id="apps"><div class="in">
  <h2>Trois applications Power Apps, à essayer</h2>
  <p class="lead">Chaque démo reprend le fonctionnement d'une application que j'ai construite à SNCF Voyageurs. Les écrans sont refaits et les données sont fictives : les vraies données de l'entreprise restent dans l'entreprise.</p>
@@ -166,16 +226,14 @@ select,button,input{font:inherit;font-size:16px}
   <div><span class="chip">Power Apps, Power Automate, SharePoint</span><h3>LAGIT+, la communication entre établissements</h3>
    <ul class="facts"><li>Plus de 9 000 salariés l'utilisent, et de nouvelles connexions arrivent chaque jour.</li><li>Chaque mission terrain réalisée est partagée avec les établissements concernés, avec des notifications par secteur de gare.</li><li>Conçue entièrement par moi, de la maquette à la mise en production.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Power Automate</span><span>SharePoint</span><span>Notifications push</span></div></div>
-  <div class="demo"><div class="app"><div class="apphead">LAGIT+<small id="lagCount"></small></div><div id="lagList"></div>
-   <div class="ctl"><select id="lagSec" aria-label="Choisir un secteur"><option value="all">Tous les secteurs</option><option>Secteur Ouest</option><option>Secteur Nord</option><option>Secteur J</option></select><button id="lagBtn">Publier une mission</button></div></div><p class="fake">Démo sur données fictives.</p></div>
+  <div class="demo mob-demo"><div class="mob lg" id="lgApp"><div class="lg-head"><span class="av">CF</span><b id="lgHello">Bon après-midi, Clément</b><span class="lg-acts" id="lgActs"></span></div><div class="lg-body" id="lgBody"></div><nav class="lg-nav" id="lgNav"></nav></div><p class="fake">Interface recréée d'après mon application, sur données fictives : noms et rapports inventés.</p></div>
  </article>
 
  <article class="case reveal">
   <div><span class="chip">Power Apps, Dataverse, SharePoint, Power Automate</span><h3>INVENTIM, l'inventaire du patrimoine des gares</h3>
    <ul class="facts"><li>Application mobile pour inventorier le patrimoine de 53 gares des lignes L, J et A.</li><li>J'ai piloté le projet, du cahier des charges à la recette, et conçu les flux Power Automate.</li><li>Elle remplace un classeur Excel tenu à la main.</li></ul>
    <div class="stack-t"><span>Power Apps</span><span>Dataverse</span><span>SharePoint</span><span>Power Automate</span></div></div>
-  <div class="demo"><div class="app"><div class="apphead">INVENTIM<small id="invCount"></small></div><div id="invList"></div>
-   <div class="ctl"><select id="invLine" aria-label="Choisir une ligne"><option value="all">Toutes les lignes</option><option>Ligne L</option><option>Ligne J</option><option>Ligne A</option></select><button id="invBtn">Valider un équipement</button></div></div><p class="fake">Démo sur données fictives.</p></div>
+  <div class="demo mob-demo"><div class="mob iv" id="ivApp"></div><p class="fake">Interface recréée d'après mon application, sur données fictives. Les noms de gares sont réels, les inventaires sont inventés.</p></div>
  </article>
 
  <article class="case wide-case reveal">
@@ -302,7 +360,7 @@ select,button,input{font:inherit;font-size:16px}
   <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, novembre 2025, 1 jour</span><h3>Power BI débutant</h3><p>Sources de données, visuels, rapports et partage.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
   <button class="cert reveal" data-img="certifs/cert_rgpd.webp"><span class="chip">SNCF Voyageurs, 2024</span><h3>RGPD, salariés en contact clients</h3><p>Protection des données personnelles, confidentialité, violations de données.</p><img src="certifs/cert_rgpd.webp" alt="Certificat formation RGPD" loading="lazy"></button>
   <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Mastère Data Engineer</h3><p>Titre RNCP, en alternance à SNCF Voyageurs.</p></div>
-  <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Master Chef de Projet et Marketing Digital</h3><p>Gestion de projet IT, recueil des besoins, conduite du changement.</p></div>
+  <button class="cert reveal" data-img="certifs/cert_dip.webp"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Expert en stratégie et transformation digitale</h3><p>Titre RNCP de niveau 7, équivalent master. Gestion de projet IT, recueil des besoins, conduite du changement.</p><img src="certifs/cert_dip.webp" alt="Diplôme Expert en stratégie et transformation digitale" loading="lazy"></button>
  </div>
  <div id="lb" hidden><button id="lbX" aria-label="Fermer">Fermer</button><img id="lbI" alt=""></div>
 </div></section>
@@ -353,15 +411,62 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 document.querySelectorAll('.reveal,[data-n]').forEach(el=>io.observe(el));
 
 /* LAGIT+ */
-const lag=[["Secteur Ouest","Gare de Bécon","Nettoyage des quais terminé"],["Secteur Nord","Gare d'Argenteuil","Panneau d'information réparé"],["Secteur J","Gare de Mantes","Mission sûreté en soirée"],["Secteur Ouest","Gare de Houilles","Contrôle des extincteurs fait"]];
-const extra=[["Secteur Nord","Gare d'Ermont","Affichage travaux posé"],["Secteur J","Gare de Poissy","Accueil renforcé en pointe"],["Secteur Ouest","Gare de Nanterre","Ascenseur remis en service"]];let ei=0;
-const drawLag=()=>{const s=$('#lagSec').value;const r=lag.filter(x=>s==='all'||x[0]===s);$('#lagList').innerHTML=r.slice(0,5).map(x=>`<div class="row"><span><b>${esc(x[2])}</b><br><small style="color:var(--mute)">${esc(x[1])}</small></span><span class="pill wait">${esc(x[0])}</span></div>`).join('');$('#lagCount').textContent=r.length+' missions partagées'};
-$('#lagSec').onchange=drawLag;$('#lagBtn').onclick=()=>{lag.unshift(extra[ei++%extra.length]);drawLag()};drawLag();
+{
+const EN=document.documentElement.lang==='en';
+const T=EN?{hi:'Good afternoon, Clément',info:'Today on LAJ',tiles:['Reports','LAJ staff','Equipment incidents'],srch:'Search a station',upd:'Refresh',nw:'New',add:'Add',users:'Registered users',user:'Search a user',fn:'Role',name:'First and last name',sec:'Area',notif:'Notifications',yes:'Yes',no:'No',btn:['User settings','Idea box','Share the app'],out:'Log out',roles:['Area manager','Deputy area manager','Other'],date:'10 December 2026'}
+:{hi:'Bon après-midi, Clément',info:'Infos du jour sur LAJ',tiles:['Nombre de rapports','LAJ présent(s)','Incidents équipements'],srch:'Rechercher une gare',upd:'Actualiser',nw:'Nouveau',add:'Ajouter',users:'Utilisateurs enregistrés',user:'Rechercher un utilisateur',fn:'Fonction',name:'Prénom et nom',sec:'Secteur',notif:'Notifications',yes:'Oui',no:'Non',btn:['Paramètres utilisateurs','Boîte à idées',"Partagez l'application"],out:'Se déconnecter',roles:['Manager de secteur','Manager de secteur adjoint','Autre'],date:'10 décembre 2026'};
+const $=s=>document.querySelector(s),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gares=['Liancourt-Saint-Pierre','Lavilletertre','Mantes-Station','Chars','Les Clairières de Verneuil','Chaumont-en-Vexin','Conflans-Sainte-Honorine','Poissy'];
+const ppl=['MOREAU Antoine','TRAORE Aïcha','LAMBERT Nicolas','FONTAINE Inès','GARCIA Paul','PETIT Camille'];
+let reps=gares.map((g,i)=>[g,ppl[i%2],`11:${String(45-i*7).padStart(2,'0')}`]);let tab='home',notif=false;
+const ico={home:'<svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/><path d="M9 20v-6h6v6"/></svg>',list:'<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',user:'<svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c1-4 4-6 7-6s4 1 5 2"/><circle cx="18" cy="17" r="3"/></svg>'};
+const act=(k,l,d)=>`<button type="button" data-a="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8">${d}</svg>${l}</button>`;
+const scene=`<svg class="lg-scene" viewBox="0 0 330 170" preserveAspectRatio="xMidYMid slice"><rect width="330" height="170" fill="#e7ecef"/><rect y="40" width="330" height="80" fill="#2aa79b"/><rect y="40" width="330" height="10" fill="#1f8a80"/>${[0,1,2,3,4,5].map(i=>`<rect x="${10+i*55}" y="55" width="40" height="45" fill="#7fd1c7" opacity=".6"/>`).join('')}<rect y="120" width="330" height="50" fill="#e6b980"/><rect x="250" y="60" width="50" height="90" fill="#3b3f4a"/><rect x="255" y="66" width="40" height="64" fill="#f4f4f0"/><path d="M262 80c8-6 20 4 28-2M260 95c10 6 18-6 30 2M266 110c8-4 14 4 22 0" stroke="#e35f0b" stroke-width="2" fill="none"/><g><circle cx="120" cy="62" r="9" fill="#f1c7a3"/><rect x="110" y="72" width="20" height="36" rx="4" fill="#f08a24"/><rect x="112" y="106" width="7" height="40" fill="#d8c3a5"/><rect x="121" y="106" width="7" height="40" fill="#d8c3a5"/></g><g><circle cx="160" cy="66" r="9" fill="#a0694a"/><rect x="150" y="76" width="20" height="34" rx="4" fill="#3b3f4a"/><rect x="151" y="108" width="7" height="38" fill="#4a5568"/><rect x="161" y="108" width="7" height="38" fill="#4a5568"/><rect x="168" y="90" width="10" height="12" fill="#c8203f"/></g><g><circle cx="40" cy="40" r="8" fill="#f1c7a3"/><rect x="31" y="49" width="18" height="30" rx="4" fill="#fff"/><rect x="33" y="78" width="6" height="30" fill="#4a5568"/><rect x="41" y="78" width="6" height="30" fill="#4a5568"/></g><path d="M0 120L70 30" stroke="#9aa5ad" stroke-width="3"/></svg>`;
+const logo=`<svg class="lg-logo" width="64" height="64" viewBox="0 0 64 64">${['#8e3c8f','#3b7dd8','#c8203f','#3aa35b'].map((c,i)=>{const a=i*Math.PI/2+Math.PI/4,x=32+20*Math.cos(a),y=32+20*Math.sin(a);return`<circle cx="${x}" cy="${y}" r="7" fill="${c}"/><path d="M32 32L${x} ${y}" stroke="${c}" stroke-width="8" stroke-linecap="round"/>`}).join('')}<circle cx="32" cy="32" r="5" fill="#fff"/></svg>`;
+const users=ppl.map((p,i)=>[p,['Mantes-la-Jolie','Conflans-Sainte-Honorine','Poissy','Siège EST','Mantes-la-Jolie','Ermont'][i],T.roles[i%3]]);
+const draw=()=>{const A=$('#lgActs');$('#lgHello').textContent=tab==='home'?T.hi:'';
+ A.innerHTML=tab==='list'?act('upd',T.upd,'<path d="M4 12a8 8 0 0114-5M20 12a8 8 0 01-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/>')+act('new',T.nw,'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 8v8M8 12h8"/>'):tab==='users'?act('upd',T.upd,'<path d="M4 12a8 8 0 0114-5M20 12a8 8 0 01-14 5"/>')+act('addu',T.add,'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 8v8M8 12h8"/>'):'<button type="button" aria-label="Info" style="font:700 16px Georgia">i</button>';
+ const B=$('#lgBody');
+ if(tab==='home')B.innerHTML=scene+logo+`<p class="lg-sub">${T.info}</p><div class="lg-tiles"><div style="background:#0b93c9">${T.tiles[0]}<b>${reps.length}</b></div><div style="background:#22c792">${T.tiles[1]}<b>14</b></div><div style="background:#e35f0b">${T.tiles[2]}<b>2</b></div></div>`;
+ if(tab==='list')B.innerHTML=`<div class="lg-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f6f86" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/></svg><input id="lgQ" placeholder="${T.srch}" aria-label="${T.srch}"></div><div id="lgList"></div>`;
+ if(tab==='users')B.innerHTML=`<p class="lg-sub" style="text-align:right;color:#c85a0a;padding-top:10px">${T.users} : ${users.length}</p><div class="lg-search"><input placeholder="${T.user}" aria-label="${T.user}"></div>`+users.map(u=>`<div class="lg-row"><div><b>${esc(u[0])}</b><small>${esc(u[1])}</small></div><span class="fn">${T.fn} :<br>${esc(u[2])}</span></div>`).join('');
+ if(tab==='prof')B.innerHTML=`<div class="lg-prof"><div class="id"><span class="big">CF</span><div class="card"><b>${T.name} :</b><br>Clément Ferry MAMA<br><br><b>${T.sec} :</b><br>LAJ</div></div><div class="tg">${T.notif}<span><button type="button" id="lgN" aria-pressed="${notif}" aria-label="${T.notif}"></button> ${notif?T.yes:T.no}</span></div>${T.btn.map((b,i)=>`<button type="button" class="pb" ${i===0?'data-go="users"':''}>${b}</button>`).join('')}<button type="button" class="pb" style="justify-self:end;padding:0 18px">${T.out}</button></div>`;
+ $('#lgNav').innerHTML=[['home','home'],['list','list'],['prof','user']].map(([k,i])=>`<button type="button" data-t="${k}" aria-label="${k}" aria-current="${tab===k||(k==='prof'&&tab==='users')}">${ico[i]}</button>`).join('');
+ if(tab==='list')drawList('')};
+const drawList=q=>{const L=reps.filter(r=>r[0].toLowerCase().includes(q.toLowerCase()));$('#lgList').innerHTML=L.map(r=>`<div class="lg-row"><span class="ic">◫</span><div><b>${esc(r[0])}</b><small>${esc(r[1])}</small></div><em>${T.date}<br>${r[2]}</em></div>`).join('')};
+$('#lgApp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.t){tab=b.dataset.t;draw()}else if(b.dataset.go){tab=b.dataset.go;draw()}
+ else if(b.id==='lgN'){notif=!notif;draw()}
+ else if(b.dataset.a==='new'){const g=['Ermont','Houilles','Argenteuil','Sartrouville'][reps.length%4];const n=new Date();reps.unshift([g,ppl[reps.length%ppl.length],n.getHours()+':'+String(n.getMinutes()).padStart(2,'0')]);draw()}
+ else if(b.dataset.a==='upd'){draw()}});
+$('#lgApp').addEventListener('input',e=>{if(e.target.id==='lgQ')drawList(e.target.value)});
+draw();
+}
 
 /* INVENTIM */
-const inv=[["Ligne L","Gare de Bécon","Banc voyageurs",1],["Ligne L","Gare de Suresnes","Écran d'information",0],["Ligne J","Gare de Conflans","Abri vélos",1],["Ligne J","Gare de Poissy","Distributeur de titres",0],["Ligne A","Gare de Cergy","Défibrillateur",1],["Ligne A","Gare de Maisons-Laffitte","Horloge de quai",0]];
-const drawInv=()=>{const l=$('#invLine').value;const rows=inv.filter(r=>l==='all'||r[0]===l);$('#invList').innerHTML=rows.map(r=>`<div class="row"><span><b>${esc(r[2])}</b><br><small style="color:var(--mute)">${esc(r[1])}, ${esc(r[0])}</small></span><span class="pill ${r[3]?'ok':'wait'}">${r[3]?'Inventorié':'À vérifier'}</span></div>`).join('');$('#invCount').textContent=rows.filter(r=>r[3]).length+' sur '+rows.length+' inventoriés'};
-$('#invLine').onchange=drawInv;$('#invBtn').onclick=()=>{const l=$('#invLine').value;const r=inv.find(r=>!r[3]&&(l==='all'||r[0]===l));if(r)r[3]=1;drawInv()};drawInv();
+{
+const EN=document.documentElement.lang==='en';
+const T=EN?{find:'FIND MY STATION',lbl:'Station or area name',ph:'e.g. Marly-le-Roi, Étang, Défense',all:'All areas',gn:'stations',sec:'Area',todo:'To inventory',mine:'My inventories',home:'Home',exp:'Export Line L',my:'MY INVENTORIES',invs:'inventories',val:'Validated',mod:'Modified',cur:'In progress',see:'See items',edit:'Edit',del:'Delete',bld:'bldg',rub:'sections',el:'items',un:'units',after:'Modified after the report was sent',bo:'Back office level 1',rubh:'SECTION',back:'Back to sections',addl:'Add an item: catalogue or « Other »',addp:'Type 2 letters (e.g. chair, fridge, bench)',tabs:['To check','Present','Absent'],yes:'Yes',no:'No',rest:'The rest is not present: all to « No »',pres:'present',abs:'absent',tod:'to check'}
+:{find:'RECHERCHER MA GARE',lbl:'Nom de la gare ou du secteur',ph:'Ex. marly le roi, etang, defense',all:'Tous les secteurs',gn:'gares',sec:'Secteur',todo:'À inventorier',mine:'Mes inventaires',home:'Accueil',exp:'Exporter la ligne L',my:'MES INVENTAIRES',invs:'inventaires',val:'Validé',mod:'Modifié',cur:'En cours',see:'Voir les éléments',edit:'Modifier',del:'Supprimer',bld:'bât.',rub:'rubriques',el:'éléments',un:'unités',after:'Modifié après envoi du compte rendu',bo:'Back office niveau 1',rubh:'RUBRIQUE',back:'Retour aux rubriques',addl:'Ajouter un élément : catalogue ou « Autre »',addp:'Tapez 2 lettres (ex. chaise, frigo, banc)',tabs:['À traiter','Présents','Absents'],yes:'Oui',no:'Non',rest:'Le reste n\'est pas présent : tout en « Non »',pres:'présent(s)',abs:'absent(s)',tod:'à traiter'};
+const $=s=>document.querySelector(s),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const G=[['Asnières-sur-Seine','Asnières-sur-Seine'],['Clichy-Levallois','Asnières-sur-Seine'],['Pont-Cardinet','Asnières-sur-Seine'],['Bécon-les-Bruyères','Bécon-les-Bruyères'],['Courbevoie','Bécon-les-Bruyères'],['La Défense','La Défense'],['Puteaux','La Défense'],['Suresnes-Mont-Valérien','La Défense'],['Saint-Cloud','Saint-Cloud'],['Marly-le-Roi','Saint-Cloud']];
+let inv=[['La Défense','La Défense','08/12/2026',[1,16,102,219],'v'],['Courbevoie','Bécon-les-Bruyères','02/12/2026',[1,4,28,47],'m'],['Puteaux','La Défense','02/12/2026',[2,3,25,32],'v']];
+const items=EN?['High cabinets','Key cabinets','Mobile air conditioners','Screens','Internal notice boards','Fridge','Chairs','Microwave','First aid kit']:['Armoires hautes','Armoires à clés','Climatiseurs mobiles','Écrans','Panneaux de communication interne','Réfrigérateur','Chaises','Micro-ondes','Trousse de secours'];
+let st=items.map(()=>null),view='search',ttab=0;
+const station=`<svg class="st" viewBox="0 0 120 80" fill="none" stroke="#fff" stroke-width="2.2"><path d="M14 36L56 12l42 24"/><path d="M20 34v26h72V34"/><circle cx="56" cy="28" r="6"/><path d="M56 25v3l2 2"/><path d="M32 60V46a5 5 0 0110 0v14M51 60V46a5 5 0 0110 0v14M70 60V46a5 5 0 0110 0v14"/><path d="M8 66h96M8 72h96" stroke="#5ad1c4"/>${[14,26,38,50,62,74,86,98].map(x=>`<path d="M${x} 64v10" stroke="#5ad1c4"/>`).join('')}<circle cx="104" cy="12" r="8" stroke="#5ad1c4"/><path d="M110 18l8 8" stroke="#5ad1c4"/></svg>`;
+const A=()=>$('#ivApp');
+const search=()=>{A().innerHTML=`<div class="iv-head"><small>INVENTIM</small><h4>${T.find}</h4>${station}<button type="button" class="iv-line">${EN?'Line L':'Ligne L'}</button></div><div class="iv-body"><label for="ivQ">${T.lbl}</label><input class="iv-in" id="ivQ" placeholder="${T.ph}"><div class="iv-sel"><select id="ivS" aria-label="${T.sec}"><option value="">${T.all}</option>${[...new Set(G.map(g=>g[1]))].map(s=>`<option>${esc(s)}</option>`).join('')}</select><span aria-hidden="true">⌄</span></div><span class="iv-meta" id="ivM"></span><div id="ivL" style="display:grid;gap:6px"></div></div><div class="iv-foot"><button type="button" data-v="mine">${T.mine}</button></div>`;
+ const f=()=>{const q=$('#ivQ').value.toLowerCase(),s=$('#ivS').value;const L=G.filter(g=>(!s||g[1]===s)&&(g[0]+' '+g[1]).toLowerCase().includes(q));$('#ivM').textContent=L.length+' '+T.gn+(EN?' · Line L':' · Ligne L');$('#ivL').innerHTML=L.map(g=>`<button type="button" class="iv-g" data-v="rub"><span><b>${esc(g[0])}</b><small>${T.sec} ${esc(g[1])} · ${T.todo}</small></span><i>›</i></button>`).join('')};
+ $('#ivQ').oninput=f;$('#ivS').onchange=f;f()};
+const mine=()=>{A().innerHTML=`<div class="iv-head"><div class="iv-top"><button type="button" data-v="search">← ${T.home}</button><button type="button" class="exp">${T.exp}</button></div><h4 style="max-width:none">${T.my}</h4><button type="button" class="iv-plus" data-v="search" aria-label="+">+</button><button type="button" class="iv-line">${EN?'Line L':'Ligne L'}</button></div><div class="iv-body"><span class="iv-meta">${inv.length} ${T.invs}</span>${inv.map((x,i)=>`<div class="iv-card"><div class="t"><b>${esc(x[0])}</b><span class="badge ${x[4]}">${x[4]==='v'?T.val:x[4]==='m'?T.mod:T.cur}</span></div><small>${esc(x[1])} · ${x[2]}</small><small class="${x[4]==='m'?'warn':''}">${x[3][0]} ${T.bld} · ${x[3][1]} ${T.rub} · ${x[3][2]} ${T.el} · ${x[3][3]} ${T.un}${x[4]==='m'?' · '+T.after:''}</small><button type="button" class="g" data-v="rub">${T.see}</button><div class="two"><button type="button" class="md" data-v="rub">${T.edit}</button><button type="button" class="sp" data-del="${i}">${T.del}</button></div></div>`).join('')}</div>`};
+const rub=()=>{const cnt=k=>st.filter(s=>s===k).length,p=cnt(1),a=cnt(0),t=cnt(null);const idx=st.map((s,i)=>i).filter(i=>ttab===0?st[i]===null:ttab===1?st[i]===1:st[i]===0);
+ A().innerHTML=`<div class="iv-head"><div class="iv-top"><button type="button" data-v="mine">← ${T.bo} · Asnières-sur-Seine</button></div><small style="font-weight:400;opacity:.8">${T.rubh}</small><div style="border:1px solid #3a4560;padding:10px 12px;margin-top:6px;font:700 17px 'Segoe UI',Inter,sans-serif">${EN?'Managers\' office':'Bureau encadrants'}</div></div><div class="iv-body"><div class="iv-prog"><i style="width:${(p+a)/st.length*100}%"></i></div><span class="iv-meta">${p} ${T.pres} · ${a} ${T.abs} · ${t} ${T.tod}</span><div class="iv-add"><b>${T.addl}</b><input class="iv-in" placeholder="${T.addp}" aria-label="${T.addl}"></div><div class="iv-tabs">${T.tabs.map((x,i)=>`<button type="button" data-tt="${i}" aria-pressed="${ttab===i}">${x} (${[t,p,a][i]})</button>`).join('')}</div>${idx.map(i=>`<div class="iv-it"><span class="n">${String(i*4+1).padStart(2,'0')}</span><span>${esc(items[i])}</span><button type="button" data-no="${i}" class="${st[i]===0?'oui':''}">${T.no}</button><button type="button" data-yes="${i}" class="${st[i]===1?'oui':''}">${T.yes}</button></div>`).join('')}${ttab===0&&t?`<button type="button" class="iv-g" data-rest="1" style="justify-content:center;font-size:12px;color:#555">${T.rest}</button>`:''}</div><div class="iv-foot"><button type="button" data-v="mine" style="border-color:#16213a;color:#16213a">${T.back}</button></div>`};
+const go=v=>{view=v;({search,mine,rub})[v]()};
+A().addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.v)go(d.v);else if(d.del){inv.splice(+d.del,1);mine()}else if(d.tt){ttab=+d.tt;rub()}
+ else if(d.yes){st[+d.yes]=1;rub()}else if(d.no){st[+d.no]=0;rub()}else if(d.rest){st=st.map(s=>s===null?0:s);rub()}});
+go('search');
+}
 
 /* AJIG */
 {

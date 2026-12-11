@@ -43,7 +43,7 @@ nav b{font-family:Poppins;font-size:17px;margin-right:auto}nav b span{color:var(
 nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a:hover{color:var(--coral)}
 @media(max-width:980px){nav .links{display:none!important}}
 </style>
-<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">What I bring</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#ia">Generative AI</a><a href="#python">Python</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Career</a></span><a href="index.html" lang="fr" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">FR</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Contact me</a></div></nav>
+<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">What I bring</a><a href="#ia">Acquit Solutions</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#python">Python</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Career</a></span><a href="index.html" lang="fr" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">FR</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Contact me</a></div></nav>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--bg)}
@@ -121,6 +121,37 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
   <div class="reveal"><em>Applied AI</em><b>AI where it helps</b><p>Copilot Studio agents, a RAG assistant that cites its sources, an explained scoring model. AI you can check and defend.</p></div>
  </div>
 </div></section>
+
+<style>
+.ia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:10px;min-height:320px;align-content:start}
+.msg{max-width:85%;padding:10px 14px;border-radius:6px;font-size:14px;animation:slide .5s both}
+.u{justify-self:end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.b{background:var(--bg2);border-bottom-left-radius:4px}.b small{display:block;color:var(--mute);margin-top:4px;font-size:12px}
+.acq{background:var(--bg2)}
+.acq h2{max-width:24ch}
+.acq-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);margin:clamp(24px,4vw,40px) 0}
+.acq-shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.acq-shot a{display:block;line-height:0;border-bottom:1px solid var(--line)}
+.acq-shot img{width:100%;height:auto;aspect-ratio:1372/620;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+.acq-shot a:hover img,.acq-shot a:focus-visible img{transform:scale(1.02)}
+.acq-shot figcaption{padding:14px 16px 16px}.acq-shot b{font:600 17px/1.3 Poppins,sans-serif;display:block;margin-bottom:6px}.acq-shot p{margin:0;color:var(--mute);font-size:15px}
+.acq-next{border-left:3px solid var(--coral);padding:4px 0 4px 16px;margin:18px 0 20px;color:var(--mute);max-width:70ch}
+@media(max-width:760px){.ia,.acq-shots{grid-template-columns:1fr}}
+</style>
+<section class="band acq" id="ia"><div class="in">
+ <span class="chip">My AI product in production</span><h2>Acquit Solutions: an AI product I designed, coded and shipped on my own</h2>
+ <p class="lead">A free tool that tells a craftsman or a small business, in a few seconds, whether to ask for a deposit before signing. Behind a simple interface: millions of public records, an explained machine learning model and a generative AI assistant.</p>
+ <div class="acq-shots"><figure class="acq-shot reveal"><a href="assets/acquit/acquit-fiche.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-fiche.jpg" alt="Acquit Solutions customer sheet: risk level and recommended deposit" loading="lazy" width="1372" height="620"></a><figcaption><b>A clear answer before signing</b><p>The risk level, the recommended deposit and the factors that weigh most, explained in plain words with SHAP.</p></figcaption></figure><figure class="acq-shot reveal"><a href="assets/acquit/acquit-carte.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-carte.jpg" alt="Animated map of insolvency proceedings published in the BODACC" loading="lazy" width="1372" height="620"></a><figcaption><b>Public data refreshed every week</b><p>Company accounts filed with INPI and BODACC legal notices, ingested and checked automatically, then made readable.</p></figcaption></figure><figure class="acq-shot reveal"><a href="assets/acquit/acquit-assistant.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-assistant.jpg" alt="Acquit Solutions legal assistant citing articles of law" loading="lazy" width="1372" height="620"></a><figcaption><b>A legal assistant that cites the law</b><p>A RAG over Légifrance texts: every answer relies on the articles it cites, checked before display.</p></figcaption></figure><figure class="acq-shot reveal"><a href="assets/acquit/acquit-capot.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-capot.jpg" alt="Under the hood page: live server metrics and architecture" loading="lazy" width="1372" height="620"></a><figcaption><b>A product you can observe live</b><p>API latency, model quality, architecture: the Under the hood page shows what the service is doing right now.</p></figcaption></figure></div>
+ <div class="ia">
+  <div><ul class="facts"><li>6.8 million company accounts (INPI) and 3.4 million legal notices (BODACC) ingested every week, with quality checks.</li><li>A scoring model tested on 599,000 companies and explained with SHAP.</li><li>A legal RAG assistant that cites its sources, evaluated every week.</li></ul>
+   <div class="stack-t"><span>Python</span><span>DuckDB</span><span>LightGBM</span><span>SHAP</span><span>RAG</span><span>Claude</span><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span></div>
+   <p class="acq-next">I keep developing Acquit Solutions: it is where I deepen my understanding of how AI works and grow my technical stack.</p>
+   <div class="btns"><a class="btn p" href="https://acquit-solutions.fr">Try Acquit Solutions</a><a class="btn" href="https://acquit-solutions.fr/sous-le-capot">Under the hood</a><a class="btn" href="https://github.com/clementmamapro-creator/radar-anti-impayes">Source code</a></div></div>
+  <div class="chat" id="chat" aria-label="Sample conversation with the assistant"></div>
+ </div>
+</div></section>
+
 
 
 
@@ -419,22 +450,6 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <p class="fake">Demo reports on sample data, rebuilt for this portfolio.</p>
 </div></section>
 
-<style>
-.ia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.chat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:10px;min-height:320px;align-content:start}
-.msg{max-width:85%;padding:10px 14px;border-radius:6px;font-size:14px;animation:slide .5s both}
-.u{justify-self:end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
-.b{background:var(--bg2);border-bottom-left-radius:4px}.b small{display:block;color:var(--mute);margin-top:4px;font-size:12px}
-@media(max-width:760px){.ia{grid-template-columns:1fr}}
-</style>
-<section class="band" id="ia"><div class="in ia">
- <div><span class="chip">Personal project in production</span><h2>Acquit Solutions, AI against unpaid invoices for small businesses</h2>
-  <p class="lead" style="margin-bottom:12px">A radar that helps small businesses spot a fragile customer before extending credit. Built and shipped on my own, free and open source.</p>
-  <ul class="facts"><li>6.8 million company accounts (INPI) and 3.4 million legal notices (BODACC) ingested every week, with quality checks.</li><li>A scoring model tested on 599,000 companies and explained with SHAP.</li><li>A legal RAG assistant that cites its sources, evaluated every week.</li></ul>
-  <div class="stack-t"><span>Python</span><span>RAG</span><span>SHAP</span><span>FastAPI</span><span>Docker</span></div>
-  <div class="btns"><a class="btn p" href="https://acquit-solutions.fr">Visit the site</a><a class="btn" href="https://github.com/clementmamapro-creator">See the code</a></div></div>
- <div class="chat" id="chat" aria-label="Sample conversation with the assistant"></div>
-</div></section>
 
 <style>
 .py{background:#0f1726;color:#e6e9f0}.py h2{color:#fff}.py .lead{color:#aab3c5}
@@ -497,11 +512,11 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <h2>Training and degrees</h2>
  <p class="lead">Full Power BI track at Orsys, from beginner to expert, each level passed with an assessment. Certificates are watermarked and personal details are hidden. Click to enlarge.</p>
  <div class="certs">
-  <button class="cert reveal" data-img="certifs/cert_exp.webp"><span class="chip">Orsys, October 2026, 3 days</span><h3>Power BI Expert</h3><p>M language, advanced DAX, report optimisation, finding slow queries.</p><div class="lvl"><i></i><i></i><i></i></div><img src="certifs/cert_exp.webp" alt="Attestation Power BI Expert, Orsys" loading="lazy"></button>
-  <button class="cert reveal" data-img="certifs/cert_avc.webp"><span class="chip">Orsys, December 2025, 2 days</span><h3>Power BI advanced</h3><p>Queries across mixed sources, DAX columns and measures, report sharing.</p><div class="lvl"><i></i><i></i><i style="opacity:.2"></i></div><img src="certifs/cert_avc.webp" alt="Attestation Power BI avancé, Orsys" loading="lazy"></button>
-  <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, November 2025, 1 day</span><h3>Power BI beginner</h3><p>Data sources, visuals, reports and sharing.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_exp.webp"><span class="chip">Orsys, 2026, 3 days</span><h3>Power BI Expert</h3><p>M language, advanced DAX, report optimisation, finding slow queries.</p><div class="lvl"><i></i><i></i><i></i></div><img src="certifs/cert_exp.webp" alt="Attestation Power BI Expert, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_avc.webp"><span class="chip">Orsys, 2025, 2 days</span><h3>Power BI advanced</h3><p>Queries across mixed sources, DAX columns and measures, report sharing.</p><div class="lvl"><i></i><i></i><i style="opacity:.2"></i></div><img src="certifs/cert_avc.webp" alt="Attestation Power BI avancé, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, 2025, 1 day</span><h3>Power BI beginner</h3><p>Data sources, visuals, reports and sharing.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
   <button class="cert reveal" data-img="certifs/cert_rgpd.webp"><span class="chip">SNCF Voyageurs, 2024</span><h3>GDPR for customer-facing staff</h3><p>Personal data protection, confidentiality, data breaches.</p><img src="certifs/cert_rgpd.webp" alt="Certificat formation RGPD" loading="lazy"></button>
-  <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Mastère Data Engineer</h3><p>State-recognised master's degree, work-study at SNCF Voyageurs.</p></div>
+  <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Master's in Data Engineering</h3><p>State-recognised master's degree (level 7).</p></div>
   <button class="cert reveal" data-img="certifs/cert_dip.webp"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Expert in digital strategy and transformation</h3><p>French state-recognised level 7 qualification (master's level). IT project management, requirements gathering, change management.</p><img src="certifs/cert_dip.webp" alt="Diploma, Expert in digital strategy and transformation" loading="lazy"></button>
  </div>
  <div id="lb" hidden><button id="lbX" aria-label="Close">Close</button><img id="lbI" alt=""></div>
@@ -517,10 +532,10 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <h2>Career</h2>
  <p class="lead">I started on the passenger side. That is why I build tools for the people who use them, not for the people who order them.</p>
  <div class="tl">
-  <div class="reveal"><small>Since June 2026</small><b>IT project manager, SNCF Voyageurs</b><p>Splitting the Power Platform tools of lines L, A and J, INVENTIM, training teams on Power BI and Power Automate.</p></div>
-  <div class="reveal"><small>July 2025 to June 2026</small><b>Data and AI assistant, Data Steward, SNCF Voyageurs</b><p>IDFM pipelines, LAGIT+, AJIG, SOFS, data quality and training webinars.</p></div>
-  <div class="reveal"><small>December 2023 to July 2025</small><b>Customer experience, line H, SNCF Voyageurs</b><p>Service quality surveys, a field reporting app for the 2024 Olympic Games across 45 stations, internal communication to teams.</p></div>
-  <div class="reveal"><small>Since October 2026</small><b>Founder, Acquit Solutions</b><p>AI and data project for small businesses, in production.</p></div>
+  <div class="reveal"><small>Since 2026</small><b>Founder, Acquit Solutions</b><p>AI and data product for small businesses, designed, coded and shipped on my own.</p></div>
+  <div class="reveal"><small>Since 2026</small><b>IT project manager, SNCF Voyageurs</b><p>Splitting the Power Platform tools of lines L, A and J, INVENTIM, training teams on Power BI and Power Automate.</p></div>
+  <div class="reveal"><small>2025 to 2026</small><b>Data Steward, Data and AI, SNCF Voyageurs</b><p>IDFM pipelines, LAGIT+, AJIG, SOFS, data quality and training webinars.</p></div>
+  <div class="reveal"><small>2023 to 2025</small><b>Customer experience, line H, SNCF Voyageurs</b><p>Service quality surveys, a field reporting app for the 2024 Olympic Games across 45 stations, internal communication to teams.</p></div>
  </div>
 </div></section>
 
@@ -904,7 +919,7 @@ const kb=[
  ["IDFM performance review","I set up 6 Airflow and dbt pipelines automating more than 10 processes, and a Power BI report used by 34 people. About 80% of production time saved."],
  ["SOFS","SOFS is an Excel and VBA tool that assigns staff to trains: time, platform, coverage rate, and an on-call alert when a train is uncovered. A steering tool for managers."],
  ["Acquit Solutions","Acquit Solutions is my AI project in production for small businesses: 6.8 million company accounts and 3.4 million legal notices ingested every week, a scoring model tested on 599,000 companies and explained with SHAP, and a legal RAG assistant that cites its sources."],
- ["Certificates","I completed the full Orsys Power BI training track, beginner, advanced and then expert in October 2026, each level passed with an assessment. Data Engineering master's from DSP Digital School of Paris (2026), master's in IT project management and digital marketing (2025), GDPR training (2024)."],
+ ["Certificates","I completed the full Orsys Power BI training track, beginner, advanced and then expert in 2026, each level passed with an assessment. Data Engineering master's from DSP Digital School of Paris (2026), master's in IT project management and digital marketing (2025), GDPR training (2024)."],
  ["Copilot Studio and AI","I use Copilot and Copilot Studio in the Microsoft ecosystem and work with AI agents every day. My Acquit Solutions project runs a RAG assistant and a scoring model in production."],
  ["Supporting teams","I coach teams on Power BI, including workspace management, and support them on Power Automate. I have run webinars on our tools."],
  ["Career","I started at SNCF Voyageurs in customer experience on line H, then moved to data and AI. I am looking for a permanent role from January 2027, anywhere in France, especially Montpellier, Toulouse, Pau, Lille or Strasbourg."],

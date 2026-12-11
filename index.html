@@ -43,7 +43,7 @@ nav b{font-family:Poppins;font-size:17px;margin-right:auto}nav b span{color:var(
 nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a:hover{color:var(--coral)}
 @media(max-width:980px){nav .links{display:none!important}}
 </style>
-<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#ia">IA générative</a><a href="#python">Python</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
+<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#ia">Acquit Solutions</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#python">Python</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--bg)}
@@ -121,6 +121,37 @@ nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a
   <div class="reveal"><em>IA appliquée</em><b>L'IA là où elle sert</b><p>Agents Copilot Studio, assistant RAG qui cite ses sources, modèle de scoring expliqué. Une IA qu'on peut vérifier et défendre.</p></div>
  </div>
 </div></section>
+
+<style>
+.ia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:10px;min-height:320px;align-content:start}
+.msg{max-width:85%;padding:10px 14px;border-radius:6px;font-size:14px;animation:slide .5s both}
+.u{justify-self:end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.b{background:var(--bg2);border-bottom-left-radius:4px}.b small{display:block;color:var(--mute);margin-top:4px;font-size:12px}
+.acq{background:var(--bg2)}
+.acq h2{max-width:24ch}
+.acq-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);margin:clamp(24px,4vw,40px) 0}
+.acq-shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.acq-shot a{display:block;line-height:0;border-bottom:1px solid var(--line)}
+.acq-shot img{width:100%;height:auto;aspect-ratio:1372/620;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+.acq-shot a:hover img,.acq-shot a:focus-visible img{transform:scale(1.02)}
+.acq-shot figcaption{padding:14px 16px 16px}.acq-shot b{font:600 17px/1.3 Poppins,sans-serif;display:block;margin-bottom:6px}.acq-shot p{margin:0;color:var(--mute);font-size:15px}
+.acq-next{border-left:3px solid var(--coral);padding:4px 0 4px 16px;margin:18px 0 20px;color:var(--mute);max-width:70ch}
+@media(max-width:760px){.ia,.acq-shots{grid-template-columns:1fr}}
+</style>
+<section class="band acq" id="ia"><div class="in">
+ <span class="chip">Mon produit d'IA en production</span><h2>Acquit Solutions : un produit d'IA que j'ai conçu, codé et mis en production seul</h2>
+ <p class="lead">Un outil gratuit qui dit à un artisan ou à une TPE, en quelques secondes, s'il doit demander un acompte avant de signer. Derrière une interface simple : des millions de données publiques, un modèle de machine learning expliqué et un assistant d'IA générative.</p>
+ <div class="acq-shots"><figure class="acq-shot reveal"><a href="assets/acquit/acquit-fiche.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-fiche.jpg" alt="Fiche client d'Acquit Solutions : niveau de risque et acompte conseillé" loading="lazy" width="1372" height="620"></a><figcaption><b>Une réponse claire avant de signer</b><p>Le niveau de risque, l'acompte conseillé et les facteurs qui pèsent le plus, expliqués en langage simple avec SHAP.</p></figcaption></figure><figure class="acq-shot reveal"><a href="assets/acquit/acquit-carte.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-carte.jpg" alt="Carte animée des procédures collectives publiées au BODACC" loading="lazy" width="1372" height="620"></a><figcaption><b>Des données publiques mises à jour chaque semaine</b><p>Les comptes déposés à l'INPI et les annonces du BODACC, ingérés et contrôlés automatiquement, puis rendus lisibles.</p></figcaption></figure><figure class="acq-shot reveal"><a href="assets/acquit/acquit-assistant.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-assistant.jpg" alt="Assistant juridique d'Acquit Solutions qui cite les articles de loi" loading="lazy" width="1372" height="620"></a><figcaption><b>Un assistant juridique qui cite la loi</b><p>Un RAG sur les textes de Légifrance : chaque réponse s'appuie sur les articles cités, vérifiés avant affichage.</p></figcaption></figure><figure class="acq-shot reveal"><a href="assets/acquit/acquit-capot.jpg" target="_blank" rel="noopener"><img src="assets/acquit/acquit-capot.jpg" alt="Page Sous le capot : indicateurs du serveur et architecture en temps réel" loading="lazy" width="1372" height="620"></a><figcaption><b>Un produit observable en temps réel</b><p>Latence de l'API, qualité du modèle, architecture : la page « Sous le capot » montre ce que fait le service à l'instant.</p></figcaption></figure></div>
+ <div class="ia">
+  <div><ul class="facts"><li>6,8 millions de bilans INPI et 3,4 millions d'annonces BODACC ingérés chaque semaine, avec contrôle qualité.</li><li>Un modèle de scoring testé sur 599 000 entreprises et expliqué avec SHAP.</li><li>Un assistant juridique RAG qui cite ses sources, évalué chaque semaine.</li></ul>
+   <div class="stack-t"><span>Python</span><span>DuckDB</span><span>LightGBM</span><span>SHAP</span><span>RAG</span><span>Claude</span><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span></div>
+   <p class="acq-next">Je continue à faire évoluer Acquit Solutions : c'est mon terrain pour approfondir le fonctionnement de l'IA et enrichir ma stack technique.</p>
+   <div class="btns"><a class="btn p" href="https://acquit-solutions.fr">Essayer Acquit Solutions</a><a class="btn" href="https://acquit-solutions.fr/sous-le-capot">Sous le capot</a><a class="btn" href="https://github.com/clementmamapro-creator/radar-anti-impayes">Code source</a></div></div>
+  <div class="chat" id="chat" aria-label="Exemple de conversation avec l'assistant"></div>
+ </div>
+</div></section>
+
 
 
 
@@ -419,22 +450,6 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <p class="fake">Rapports de démonstration sur données fictives, recréés pour le portfolio.</p>
 </div></section>
 
-<style>
-.ia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.chat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:10px;min-height:320px;align-content:start}
-.msg{max-width:85%;padding:10px 14px;border-radius:6px;font-size:14px;animation:slide .5s both}
-.u{justify-self:end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
-.b{background:var(--bg2);border-bottom-left-radius:4px}.b small{display:block;color:var(--mute);margin-top:4px;font-size:12px}
-@media(max-width:760px){.ia{grid-template-columns:1fr}}
-</style>
-<section class="band" id="ia"><div class="in ia">
- <div><span class="chip">Projet personnel en production</span><h2>Acquit Solutions, l'IA contre les impayés des TPE</h2>
-  <p class="lead" style="margin-bottom:12px">Un radar qui aide les petites entreprises à repérer un client fragile avant de lui faire crédit. Conçu et mis en production seul, gratuit et open source.</p>
-  <ul class="facts"><li>6,8 millions de bilans INPI et 3,4 millions d'annonces BODACC ingérés chaque semaine, avec contrôle qualité.</li><li>Un modèle de scoring testé sur 599 000 entreprises et expliqué avec SHAP.</li><li>Un assistant juridique RAG qui cite ses sources, évalué chaque semaine.</li></ul>
-  <div class="stack-t"><span>Python</span><span>RAG</span><span>SHAP</span><span>FastAPI</span><span>Docker</span></div>
-  <div class="btns"><a class="btn p" href="https://acquit-solutions.fr">Voir le site</a><a class="btn" href="https://github.com/clementmamapro-creator">Voir le code</a></div></div>
- <div class="chat" id="chat" aria-label="Exemple de conversation avec l'assistant"></div>
-</div></section>
 
 <style>
 .py{background:#0f1726;color:#e6e9f0}.py h2{color:#fff}.py .lead{color:#aab3c5}
@@ -497,11 +512,11 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <h2>Formations et diplômes</h2>
  <p class="lead">Parcours Power BI complet chez Orsys, du niveau débutant au niveau expert, chaque niveau validé par une évaluation. Les attestations sont affichées avec un filigrane, et les informations personnelles sont masquées. Cliquez pour agrandir.</p>
  <div class="certs">
-  <button class="cert reveal" data-img="certifs/cert_exp.webp"><span class="chip">Orsys, octobre 2026, 3 jours</span><h3>Power BI Expert</h3><p>Langage M, DAX avancé, optimisation des rapports, détection des traitements longs.</p><div class="lvl"><i></i><i></i><i></i></div><img src="certifs/cert_exp.webp" alt="Attestation Power BI Expert, Orsys" loading="lazy"></button>
-  <button class="cert reveal" data-img="certifs/cert_avc.webp"><span class="chip">Orsys, décembre 2025, 2 jours</span><h3>Power BI avancé</h3><p>Requêtes sur sources hétérogènes, colonnes et mesures DAX, diffusion des rapports.</p><div class="lvl"><i></i><i></i><i style="opacity:.2"></i></div><img src="certifs/cert_avc.webp" alt="Attestation Power BI avancé, Orsys" loading="lazy"></button>
-  <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, novembre 2025, 1 jour</span><h3>Power BI débutant</h3><p>Sources de données, visuels, rapports et partage.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_exp.webp"><span class="chip">Orsys, 2026, 3 jours</span><h3>Power BI Expert</h3><p>Langage M, DAX avancé, optimisation des rapports, détection des traitements longs.</p><div class="lvl"><i></i><i></i><i></i></div><img src="certifs/cert_exp.webp" alt="Attestation Power BI Expert, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_avc.webp"><span class="chip">Orsys, 2025, 2 jours</span><h3>Power BI avancé</h3><p>Requêtes sur sources hétérogènes, colonnes et mesures DAX, diffusion des rapports.</p><div class="lvl"><i></i><i></i><i style="opacity:.2"></i></div><img src="certifs/cert_avc.webp" alt="Attestation Power BI avancé, Orsys" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, 2025, 1 jour</span><h3>Power BI débutant</h3><p>Sources de données, visuels, rapports et partage.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
   <button class="cert reveal" data-img="certifs/cert_rgpd.webp"><span class="chip">SNCF Voyageurs, 2024</span><h3>RGPD, salariés en contact clients</h3><p>Protection des données personnelles, confidentialité, violations de données.</p><img src="certifs/cert_rgpd.webp" alt="Certificat formation RGPD" loading="lazy"></button>
-  <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Mastère Data Engineer</h3><p>Titre RNCP, en alternance à SNCF Voyageurs.</p></div>
+  <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Master Data Engineer</h3><p>Titre RNCP de niveau 7, Bac+5.</p></div>
   <button class="cert reveal" data-img="certifs/cert_dip.webp"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Expert en stratégie et transformation digitale</h3><p>Titre RNCP de niveau 7, équivalent master. Gestion de projet IT, recueil des besoins, conduite du changement.</p><img src="certifs/cert_dip.webp" alt="Diplôme Expert en stratégie et transformation digitale" loading="lazy"></button>
  </div>
  <div id="lb" hidden><button id="lbX" aria-label="Fermer">Fermer</button><img id="lbI" alt=""></div>
@@ -517,10 +532,10 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
  <h2>Parcours</h2>
  <p class="lead">J'ai commencé côté voyageurs. C'est ce qui me fait construire des outils pour ceux qui les utilisent, pas pour ceux qui les commandent.</p>
  <div class="tl">
-  <div class="reveal"><small>Depuis juin 2026</small><b>Gestionnaire de projet IT, SNCF Voyageurs</b><p>Démutualisation des outils Power Platform des lignes L, A et J, INVENTIM, formation des équipes à Power BI et Power Automate.</p></div>
-  <div class="reveal"><small>Juillet 2025 à juin 2026</small><b>Assistant data et IA, Data Steward, SNCF Voyageurs</b><p>Pipelines IDFM, LAGIT+, AJIG, SOFS, qualité des données et webinaires de formation.</p></div>
-  <div class="reveal"><small>Décembre 2023 à juillet 2025</small><b>Expérience client, ligne H, SNCF Voyageurs</b><p>Enquêtes de qualité de service, application de remontées terrain des Jeux 2024 dans 45 gares, communication auprès des équipes.</p></div>
-  <div class="reveal"><small>Depuis octobre 2026</small><b>Fondateur, Acquit Solutions</b><p>Projet IA et data pour les TPE, en production.</p></div>
+  <div class="reveal"><small>Depuis 2026</small><b>Fondateur, Acquit Solutions</b><p>Produit d'IA et de data pour les TPE, conçu, codé et mis en production seul.</p></div>
+  <div class="reveal"><small>Depuis 2026</small><b>Gestionnaire de projet IT, SNCF Voyageurs</b><p>Démutualisation des outils Power Platform des lignes L, A et J, INVENTIM, formation des équipes à Power BI et Power Automate.</p></div>
+  <div class="reveal"><small>2025 à 2026</small><b>Data Steward, Data et IA, SNCF Voyageurs</b><p>Pipelines IDFM, LAGIT+, AJIG, SOFS, qualité des données et webinaires de formation.</p></div>
+  <div class="reveal"><small>2023 à 2025</small><b>Expérience client, ligne H, SNCF Voyageurs</b><p>Enquêtes de qualité de service, application de remontées terrain des Jeux 2024 dans 45 gares, communication auprès des équipes.</p></div>
  </div>
 </div></section>
 
@@ -904,7 +919,7 @@ const kb=[
  ["Revue de performance IDFM","J'ai mis en place 6 pipelines Airflow et dbt qui automatisent plus de 10 processus, et un rapport Power BI utilisé par 34 personnes. Environ 80 % de temps de production gagné."],
  ["SOFS","SOFS est un outil Excel et VBA de répartition du personnel sur les trains : heure, voie, taux de couverture, astreinte déclenchée quand un train est découvert. Un outil de pilotage pour les managers."],
  ["Acquit Solutions","Acquit Solutions est mon projet d'IA en production pour les TPE : 6,8 millions de bilans INPI et 3,4 millions d'annonces BODACC ingérés chaque semaine, un scoring testé sur 599 000 entreprises et expliqué avec SHAP, un assistant juridique RAG qui cite ses sources."],
- ["Formations","J'ai suivi tout le parcours de formation Power BI d'Orsys, débutant, avancé puis expert en octobre 2026, chaque niveau validé par une évaluation. Mastère Data Engineer à DSP Digital School of Paris en 2026, Master Chef de Projet et Marketing Digital en 2025. Formation RGPD en 2024."],
+ ["Formations","J'ai suivi tout le parcours de formation Power BI d'Orsys, débutant, avancé puis expert en 2026, chaque niveau validé par une évaluation. Master Data Engineer (Bac+5) à DSP Digital School of Paris en 2026, Master Chef de Projet et Marketing Digital en 2025. Formation RGPD en 2024."],
  ["Copilot Studio et IA","J'utilise Copilot et Copilot Studio dans l'écosystème Microsoft, et je travaille avec des agents IA au quotidien. Mon projet Acquit Solutions met en production un RAG et un modèle de scoring."],
  ["Accompagnement des équipes","J'accompagne les équipes sur Power BI, notamment à la gestion des espaces de travail, et je les accompagne sur Power Automate. J'ai animé des webinaires sur nos outils."],
  ["Parcours","J'ai commencé à SNCF Voyageurs côté expérience client sur la ligne H, avant de passer à la data et à l'IA. Je cherche un CDI à partir de janvier 2027, partout en France, notamment à Montpellier, Toulouse, Pau, Lille ou Strasbourg."],

@@ -32,6 +32,9 @@ h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
 .fake{font-size:13px;color:var(--mute)}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+#toTop{position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:20;width:48px;height:48px;border-radius:50%;border:0;background:var(--coral);color:#fff;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.22);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s}#toTop.on{opacity:1;transform:none;pointer-events:auto}#toTop:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#toTop{transition:none}}
 </style>
 </head>
 <body>
@@ -517,7 +520,7 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
   <button class="cert reveal" data-img="certifs/cert_deb.webp"><span class="chip">Orsys, 2025, 1 jour</span><h3>Power BI débutant</h3><p>Sources de données, visuels, rapports et partage.</p><div class="lvl"><i></i><i style="opacity:.2"></i><i style="opacity:.2"></i></div><img src="certifs/cert_deb.webp" alt="Attestation Power BI débutant, Orsys" loading="lazy"></button>
   <button class="cert reveal" data-img="certifs/cert_rgpd.webp"><span class="chip">SNCF Voyageurs, 2024</span><h3>RGPD, salariés en contact clients</h3><p>Protection des données personnelles, confidentialité, violations de données.</p><img src="certifs/cert_rgpd.webp" alt="Certificat formation RGPD" loading="lazy"></button>
   <div class="cert reveal"><span class="chip">DSP Digital School of Paris, 2026</span><h3>Master Data Engineer</h3><p>Titre RNCP de niveau 7, Bac+5.</p></div>
-  <button class="cert reveal" data-img="certifs/cert_dip.webp"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Expert en stratégie et transformation digitale</h3><p>Titre RNCP de niveau 7, équivalent master. Gestion de projet IT, recueil des besoins, conduite du changement.</p><img src="certifs/cert_dip.webp" alt="Diplôme Expert en stratégie et transformation digitale" loading="lazy"></button>
+  <button class="cert reveal" data-img="certifs/cert_dip.webp"><span class="chip">DSP Digital School of Paris, 2025</span><h3>Master, Expert IT, Applications intelligentes et Big Data</h3><p>Certification RNCP de niveau 7, Bac+5, « Expert en stratégie et transformation digitale ». Gestion de projet IT, recueil des besoins, conduite du changement.</p><img src="certifs/cert_dip.webp" alt="Diplôme du Master Expert IT, certification RNCP Expert en stratégie et transformation digitale" loading="lazy"></button>
  </div>
  <div id="lb" hidden><button id="lbX" aria-label="Fermer">Fermer</button><img id="lbI" alt=""></div>
 </div></section>
@@ -547,7 +550,7 @@ footer{padding:20px;text-align:center;font-size:13px;color:var(--mute)}
 </style>
 <section class="band" id="contact"><div class="in">
  <h2>Un projet Power Platform ou IA à lancer ?</h2>
- <p>Je cherche un CDI à partir de janvier 2027, à Montpellier, Toulouse, Pau, Lille, Strasbourg ou Paris. Écrivez-moi, je réponds sous 24 heures.</p>
+ <p>Je cherche un CDI dès janvier 2027, à Montpellier, Toulouse, Pau, Lille, Strasbourg ou Paris. Écrivez-moi, je réponds sous 24 heures.</p>
  <div class="btns" style="justify-content:center"><a class="btn p" href="mailto:clementmamapro@gmail.com">clementmamapro@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/cl%C3%A9ment-ferry-mama-681895212/">LinkedIn</a><a class="btn" href="https://github.com/clementmamapro-creator">GitHub</a></div>
 </div></section>
 <footer>Clément Ferry Mama, 2026. Démos et tableaux sur données fictives.</footer>
@@ -919,11 +922,11 @@ const kb=[
  ["Revue de performance IDFM","J'ai mis en place 6 pipelines Airflow et dbt qui automatisent plus de 10 processus, et un rapport Power BI utilisé par 34 personnes. Environ 80 % de temps de production gagné."],
  ["SOFS","SOFS est un outil Excel et VBA de répartition du personnel sur les trains : heure, voie, taux de couverture, astreinte déclenchée quand un train est découvert. Un outil de pilotage pour les managers."],
  ["Acquit Solutions","Acquit Solutions est mon projet d'IA en production pour les TPE : 6,8 millions de bilans INPI et 3,4 millions d'annonces BODACC ingérés chaque semaine, un scoring testé sur 599 000 entreprises et expliqué avec SHAP, un assistant juridique RAG qui cite ses sources."],
- ["Formations","J'ai suivi tout le parcours de formation Power BI d'Orsys, débutant, avancé puis expert en 2026, chaque niveau validé par une évaluation. Master Data Engineer (Bac+5) à DSP Digital School of Paris en 2026, Master Chef de Projet et Marketing Digital en 2025. Formation RGPD en 2024."],
+ ["Formations","J'ai suivi tout le parcours de formation Power BI d'Orsys, débutant, avancé puis expert en 2026, chaque niveau validé par une évaluation. Master Data Engineer (Bac+5) à DSP Digital School of Paris en 2026, Master Expert IT, Applications intelligentes et Big Data en 2025. Formation RGPD en 2024."],
  ["Copilot Studio et IA","J'utilise Copilot et Copilot Studio dans l'écosystème Microsoft, et je travaille avec des agents IA au quotidien. Mon projet Acquit Solutions met en production un RAG et un modèle de scoring."],
  ["Accompagnement des équipes","J'accompagne les équipes sur Power BI, notamment à la gestion des espaces de travail, et je les accompagne sur Power Automate. J'ai animé des webinaires sur nos outils."],
- ["Parcours","J'ai commencé à SNCF Voyageurs côté expérience client sur la ligne H, avant de passer à la data et à l'IA. Je cherche un CDI à partir de janvier 2027, partout en France, notamment à Montpellier, Toulouse, Pau, Lille ou Strasbourg."],
- ["Contact","Vous pouvez m'écrire à clementmamapro@gmail.com ou sur LinkedIn. Je suis disponible à partir de janvier 2027."]];
+ ["Parcours","J'ai commencé à SNCF Voyageurs côté expérience client sur la ligne H, avant de passer à la data et à l'IA. Je cherche un CDI dès janvier 2027, partout en France, notamment à Montpellier, Toulouse, Pau, Lille ou Strasbourg."],
+ ["Contact","Vous pouvez m'écrire à clementmamapro@gmail.com ou sur LinkedIn. Je suis disponible dès janvier 2027."]];
 const stop=new Set("le la les un une des de du d l et en à au aux sur pour par avec vous votre vos mon ma mes je j est sont quel quelle quels quelles combien comment qui que quoi qu a ce cet cette il elle on y ne pas plus".split(' '));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9+ ]/g,' ').split(/\s+/).filter(w=>w&&!stop.has(w)).map(w=>w.length>5?w.slice(0,6):w);
 const docs=kb.map(d=>norm(d[0]+' '+d[1]+' '+d[0]));const df={};docs.forEach(d=>new Set(d).forEach(w=>df[w]=(df[w]||0)+1));
@@ -1165,5 +1168,7 @@ const draw=()=>{tabs.innerHTML=S.map((s,i)=>`<button type="button" role="tab" ar
 tabs.onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;draw()}};draw();
 }
 </script>
+<button id="toTop" type="button" aria-label="Remonter en haut de la page" title="Remonter en haut de la page">↑</button>
+<script>(()=>{const b=document.getElementById("toTop");const f=()=>b.classList.toggle("on",scrollY>600);addEventListener("scroll",f,{passive:true});f();b.addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));})();</script>
 </body>
 </html>

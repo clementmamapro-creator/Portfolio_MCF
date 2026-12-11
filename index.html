@@ -46,7 +46,7 @@ nav b{font-family:Poppins;font-size:17px;margin-right:auto}nav b span{color:var(
 nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 2px}nav a:hover{color:var(--coral)}
 @media(max-width:980px){nav .links{display:none!important}}
 </style>
-<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#ia">Acquit Solutions</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#python">Python</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
+<nav><div class="in"><b>Ferry<span>.</span></b><span class="links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="#apport">Mon apport</a><a href="#ia">Acquit Solutions</a><a href="#apps">Applications</a><a href="#dash">Power BI</a><a href="#stack">Stack technique</a><a href="#assistant">Assistant</a><a href="#certifs">Certifications</a><a href="#parcours">Parcours</a></span><a href="en.html" lang="en" style="font-weight:600;border:1px solid var(--line);padding:8px 12px;border-radius:2px">EN</a><a href="#contact" style="background:var(--coral);color:#fff;padding:9px 16px;border-radius:2px">Me contacter</a></div></nav>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--bg)}
@@ -455,31 +455,35 @@ table.xl input{font:inherit;border:0;background:#fffbe6;padding:2px}
 
 
 <style>
-.py{background:#0f1726;color:#e6e9f0}.py h2{color:#fff}.py .lead{color:#aab3c5}
-.pyg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:start}
-.pyk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.pyk div{border-top:3px solid #ffd43b;padding-top:8px}.pyk b{font:700 28px Poppins,sans-serif;display:block;color:#fff}.pyk span{font-size:13px;color:#aab3c5}
-.pyc{display:flex;flex-wrap:wrap;gap:6px}.pyc span{font-size:13px;border:1px solid #2f3a52;padding:3px 10px;color:#d7dbe6}
-.pyed{background:#0b111d;border:1px solid #2a3145}.pyt{display:flex;gap:2px;border-bottom:1px solid #2a3145;overflow-x:auto}.pyt button{flex:none;min-height:40px;padding:0 14px;border:0;background:transparent;color:#8d94a8;font:13px ui-monospace,Consolas,monospace;cursor:pointer;border-bottom:2px solid transparent}.pyt button[aria-selected=true]{color:#fff;border-bottom-color:#ffd43b;background:#141c2c}.pyt button:focus-visible{outline:2px solid #ffd43b}
-.pyed pre{margin:0;padding:16px;overflow:auto;max-height:380px;font:12.5px/1.6 ui-monospace,Consolas,monospace;color:#d7dbe6}
-.pyed .kw{color:#ff7b72}.pyed .st{color:#a5d6ff}.pyed .cm{color:#8b949e;font-style:italic}.pyed .fn{color:#d2a8ff}
-.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:28px}
-.repos a{display:block;border:1px solid #2a3145;padding:12px 14px;color:#e6e9f0;text-decoration:none;background:#121b2c}.repos a:hover,.repos a:focus-visible{border-color:#ffd43b}.repos b{overflow-wrap:anywhere;font:600 14px ui-monospace,Consolas,monospace;color:#ffd43b;display:block}.repos small{color:#aab3c5;font-size:13px}
-@media(max-width:860px){.pyg{grid-template-columns:1fr}}
+.stk{background:var(--bg)}
+.stk-wrap{position:relative;margin-top:clamp(18px,3vw,32px)}
+.stk svg{width:100%;height:auto;display:block;overflow:visible}
+.stk .ln{stroke:var(--line);stroke-width:1.5;transition:opacity .25s,stroke .25s}
+.stk .ln.g{stroke-width:2.5}
+.stk .nd{transition:opacity .25s}
+.stk .nd text{font:500 15px Inter,system-ui,sans-serif;fill:var(--ink)}
+.stk .hub rect{rx:18;ry:18}
+.stk .hub text{font:600 15px Poppins,Inter,sans-serif;fill:#fff}
+.stk .hub{cursor:pointer;outline:none}
+.stk .hub:focus-visible rect{stroke:var(--ink);stroke-width:3}
+.stk .ctr circle{fill:var(--ink)}.stk .ctr text{font:700 18px Poppins,sans-serif;fill:var(--bg)}
+.stk svg.dim .nd:not(.on),.stk svg.dim .ln:not(.on){opacity:.12}
+.stk svg .tw{animation:tw 4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.55}}
+.stk-list{display:none;gap:16px}
+.stk-list div{border-left:4px solid var(--c);padding:2px 0 2px 12px}
+.stk-list b{font:600 16px Poppins,sans-serif;display:block;margin-bottom:6px}
+.stk-list span{display:inline-block;font-size:14px;border:1px solid var(--line);padding:3px 9px;margin:0 6px 6px 0;background:var(--card)}
+.stk-code{margin-top:18px}
+@media(max-width:720px){.stk svg{display:none}.stk-list{display:grid}}
+@media(prefers-reduced-motion:reduce){.stk svg .tw{animation:none}}
 </style>
-<section class="band py" id="python"><div class="in">
- <div class="pyg"><div><span class="chip" style="color:#ffd43b">Python en production</span><h2>Je code aussi en Python</h2>
-  <p class="lead">À la SNCF, les pipelines de la revue de performance sont orchestrés en Python avec Airflow. Et Acquit Solutions est entièrement écrit en Python, de l'ingestion des données jusqu'à l'API. Voici de vrais extraits de son code.</p>
-  <div class="pyk"><div><b>3 000</b><span>lignes de Python dans Acquit Solutions</span></div><div><b>32</b><span>tests automatisés avec pytest</span></div><div><b>6</b><span>pipelines Airflow à la SNCF</span></div></div>
-  <div class="pyc"><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>LightGBM</span><span>SHAP</span><span>httpx</span><span>FastAPI</span><span>Pydantic</span><span>pytest</span><span>Airflow</span><span>PySpark</span></div></div>
-  <div class="pyed"><div class="pyt" id="pyTabs" role="tablist"></div><pre><code id="pyCode"></code></pre></div></div>
- <div class="repos">
-  <a href="https://github.com/clementmamapro-creator/radar-anti-impayes"><b>radar-anti-impayes</b><small>Acquit Solutions : ingestion, scoring LightGBM, RAG, API FastAPI</small></a>
-  <a href="https://github.com/clementmamapro-creator/dataswipe"><b>dataswipe</b><small>Plateforme de bout en bout : Airflow, dbt, PostgreSQL, FastAPI</small></a>
-  <a href="https://github.com/clementmamapro-creator/pyspark-multisource-cleaning-pipeline"><b>pyspark-multisource-cleaning-pipeline</b><small>Nettoyage de données multi-sources avec PySpark</small></a>
-  <a href="https://github.com/clementmamapro-creator/airflow-ecommerce-project"><b>airflow-ecommerce-project</b><small>Orchestration d'un flux e-commerce avec Airflow</small></a>
-  <a href="https://github.com/clementmamapro-creator/har_deep_learning"><b>har_deep_learning</b><small>Reconnaissance d'activité humaine en deep learning</small></a>
-  <a href="https://github.com/clementmamapro-creator/emotion_voice_deep_learning"><b>emotion_voice_deep_learning</b><small>Reconnaissance des émotions dans la voix en deep learning</small></a>
- </div>
+<section class="band stk" id="stack"><div class="in">
+ <span class="chip">Mes outils</span><h2>Ma stack technique</h2>
+ <p class="lead">Les outils que j'utilise pour livrer, regroupés par usage. Survolez ou touchez un groupe pour l'isoler.</p>
+ <div class="stk-wrap"><svg id="stkSvg" viewBox="0 0 1100 800" role="img" aria-label="Carte en étoile de ma stack technique, reliée par groupes"></svg>
+  <div class="stk-list"><div style="--c:#2f6fd6"><b>Power Platform et BI</b><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Power Apps</span><span>Power Automate</span><span>Copilot Studio</span><span>Dataverse</span><span>SharePoint</span></div><div style="--c:#e4572e"><b>Data engineering</b><span>Python</span><span>SQL</span><span>Airflow</span><span>dbt</span><span>PostgreSQL</span><span>DuckDB</span><span>Snowflake</span><span>PySpark</span></div><div style="--c:#8a4fd1"><b>IA générative</b><span>RAG</span><span>LLM</span><span>API Claude</span><span>Azure OpenAI</span><span>LangChain</span><span>Embeddings</span></div><div style="--c:#1f9d6b"><b>Machine learning</b><span>pandas</span><span>scikit-learn</span><span>LightGBM</span><span>SHAP</span><span>OR-Tools</span></div><div style="--c:#c98a12"><b>Production et MLOps</b><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span><span>Git</span><span>pytest</span><span>Observabilité</span></div></div></div>
+ <p class="stk-code"><a class="btn" href="https://github.com/clementmamapro-creator">Mon code est sur GitHub</a></p>
 </div></section>
 
 <style>
@@ -1156,17 +1160,36 @@ addEventListener('keydown',e=>{if(e.key==='Escape')dlg.hidden=true});
 }
 </script>
 <script>
-{
-const EN=document.documentElement.lang==='en';
-const S=[["Ingestion", "ingest.py", "def download_export(base_url: str, dataset: str, dest: Path,\n                    where: str | None = None, timeout: float = 600.0) -> Path:\n    \"\"\"Télécharge l'export complet d'un jeu Opendatasoft en streaming.\"\"\"\n    dest.parent.mkdir(parents=True, exist_ok=True)\n    params = {\"where\": where} if where else {}\n    url = _export_url(base_url, dataset)\n    log.info(\"Téléchargement %s (%s)\", dataset, where or \"tout\")\n    with httpx.stream(\"GET\", url, params=params, timeout=timeout,\n                      follow_redirects=True) as r:\n        r.raise_for_status()\n        with open(dest, \"wb\") as f:\n            for chunk in r.iter_bytes(chunk_size=1 << 20):\n                f.write(chunk)\n    log.info(\"Écrit %s (%.1f Mo)\", dest, dest.stat().st_size / 1e6)\n    return dest"], ["Modèle", "train.py", "def temporal_split(df: pd.DataFrame, test_years: int):\n    years = sorted(df[\"annee_observation\"].unique())\n    cut = years[-test_years]\n    return df[df[\"annee_observation\"] < cut], df[df[\"annee_observation\"] >= cut]\n\ndef recall_at_top(y: np.ndarray, p: np.ndarray, share: float = 0.10) -> float:\n    \"\"\"Part des défaillances captées parmi les entreprises les plus risquées.\"\"\"\n    k = max(1, int(len(p) * share))\n    top = np.argsort(-p)[:k]\n    return float(y[top].sum() / y.sum())\n\n# Modèle principal : gradient boosting, calibré sur le passé, jamais sur le test\nbooster = lgb.LGBMClassifier(n_estimators=400, learning_rate=0.03, num_leaves=15,\n                             scale_pos_weight=pos_weight, random_state=rs)\ncalibrated = CalibratedClassifierCV(booster, method=\"isotonic\", cv=3)\ncalibrated.fit(X_tr, y_tr)\nmetrics = evaluate(y_te, calibrated.predict_proba(X_te)[:, 1])"], ["RAG", "rag/assistant.py", "def _contexte(articles: list[Article]) -> str:\n    return \"\\n\\n\".join(\n        f'<article reference=\"{a.code}, art. {a.num}\" '\n        f'en_vigueur_depuis=\"{a.date_debut}\">\\n{a.texte}\\n</article>'\n        for a in articles\n    )\n\ndef verifier_citations(texte: str, fournis: list[Article]) -> list[str]:\n    \"\"\"Articles cités dans la réponse mais absents des articles fournis.\"\"\"\n    nums = {a.num for a in fournis}\n    return sorted({num for _, num in CITATION_RE.findall(texte) if num not in nums})"], ["API", "api.py", "@app.get(\"/score/{siren}\")\ndef score(siren: str) -> dict:\n    digits = \"\".join(c for c in siren if c.isdigit())\n    if len(digits) != 9:\n        raise HTTPException(status_code=422, detail=\"Un SIREN comporte 9 chiffres.\")\n    if digits in _SCORES:\n        return _SCORES[digits]\n    res = get_scorer().score(digits).to_dict()\n    # On ne fige pas un résultat dont l'identité a échoué (panne passagère)\n    if res.get(\"identite\") is not None:\n        if len(_SCORES) >= _SCORES_MAX:\n            _SCORES.pop(next(iter(_SCORES)))\n        _SCORES[digits] = res\n    return res"]];
-const esc=v=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const tok=t=>t.replace(/("[^"]*"|'[^']*')|\b(def|return|if|for|in|with|as|not|is|None|raise|class|import|from|and|or|else)\b|\b([a-z_]+)(?=\()/g,(m,st,kw,fn)=>st?'<span class="st">'+st+'</span>':kw?'<span class="kw">'+kw+'</span>':'<span class="fn">'+fn+'</span>');
-const hl=c=>esc(c).split('\n').map(l=>{if(/^\s*#/.test(l))return '<span class="cm">'+l+'</span>';const i=l.indexOf('  # ');return i>=0?tok(l.slice(0,i))+'<span class="cm">'+l.slice(i)+'</span>':tok(l)}).join('\n');
-let cur=0;const tabs=document.getElementById('pyTabs'),code=document.getElementById('pyCode');
-const lab=EN?{Ingestion:'Ingestion','Modèle':'Model',RAG:'RAG',API:'API'}:null;
-const draw=()=>{tabs.innerHTML=S.map((s,i)=>`<button type="button" role="tab" aria-selected="${i===cur}" data-i="${i}">${s[1]}</button>`).join('');code.innerHTML=hl(S[cur][2])};
-tabs.onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;draw()}};draw();
-}
+(()=>{const svg=document.getElementById('stkSvg');if(!svg)return;
+const G=[["#2f6fd6","Power Platform et BI",["Power BI","DAX","Power Query","Power Apps","Power Automate","Copilot Studio","Dataverse","SharePoint"]],["#e4572e","Data engineering",["Python","SQL","Airflow","dbt","PostgreSQL","DuckDB","Snowflake","PySpark"]],["#8a4fd1","IA générative",["RAG","LLM","API Claude","Azure OpenAI","LangChain","Embeddings"]],["#1f9d6b","Machine learning",["pandas","scikit-learn","LightGBM","SHAP","OR-Tools"]],["#c98a12","Production et MLOps",["FastAPI","Docker","GitHub Actions","Git","pytest","Observabilité"]]];const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e};
+const W=1100,H=800,cx=W/2,cy=H/2,R1=230,R2=120;
+const lines=el('g',{}),nodes=el('g',{});
+const H2=[],L=[];
+G.forEach((g,gi)=>{const a=-Math.PI/2+gi*2*Math.PI/G.length;const hx=cx+R1*Math.cos(a)*1.25,hy=cy+R1*Math.sin(a)*1.05;H2.push([hx,hy,a]);
+ const n=g[2].length,spread=Math.min(2.4,0.4*n);
+ g[2].forEach((tool,ti)=>{const b=a+(n>1?(ti/(n-1)-.5)*spread:0);const rr=R2+(ti%2)*30;
+  const x=hx+rr*Math.cos(b)*1.2,y=hy+rr*Math.sin(b);const right=Math.cos(b)>=-0.15;
+  L.push({gi,tool,x,y,right,w:tool.length*8.3+16})});});
+const box=p=>p.right?[p.x-6,p.x+p.w]:[p.x-p.w,p.x+6];
+for(let it=0;it<400;it++){let moved=false;for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const A=L[i],B=L[j];const a=box(A),b=box(B);
+ if(a[0]<b[1]&&b[0]<a[1]&&Math.abs(A.y-B.y)<22){const d=(22-Math.abs(A.y-B.y))/2+.5;const s=A.y<=B.y?-1:1;A.y+=s*d;B.y-=s*d;moved=true}}
+ L.forEach(p=>{p.y=Math.max(14,Math.min(H-10,p.y))});if(!moved)break}
+G.forEach((g,gi)=>{const [hx,hy]=H2[gi];const cls='k'+gi;
+ el('line',{x1:cx,y1:cy,x2:hx,y2:hy,class:'ln g '+cls},lines).style.stroke=g[0];
+ L.filter(p=>p.gi===gi).forEach((p,ti)=>{el('line',{x1:hx,y1:hy,x2:p.x,y2:p.y,class:'ln '+cls},lines);
+  const nd=el('g',{class:'nd '+cls},nodes);
+  el('circle',{cx:p.x,cy:p.y,r:6,fill:g[0],class:'tw',style:'animation-delay:'+((gi*7+ti)%10)*.4+'s'},nd);
+  const tt=el('text',{x:p.x+(p.right?11:-11),y:p.y+5,'text-anchor':p.right?'start':'end'},nd);tt.textContent=p.tool;});
+ const hub=el('g',{class:'nd hub '+cls,tabindex:0,role:'button','aria-label':g[1]},nodes);
+ const w=g[1].length*8.6+34;el('rect',{x:hx-w/2,y:hy-18,width:w,height:36,fill:g[0]},hub);
+ const ht=el('text',{x:hx,y:hy+5,'text-anchor':'middle'},hub);ht.textContent=g[1];
+ const on=()=>{svg.classList.add('dim');svg.querySelectorAll('.'+cls).forEach(e=>e.classList.add('on'))};
+ const off=()=>{svg.classList.remove('dim');svg.querySelectorAll('.on').forEach(e=>e.classList.remove('on'))};
+ hub.addEventListener('mouseenter',on);hub.addEventListener('mouseleave',off);hub.addEventListener('focus',on);hub.addEventListener('blur',off);
+ hub.addEventListener('click',()=>svg.classList.contains('dim')?off():on());});
+const c=el('g',{class:'ctr'},nodes);el('circle',{cx:cx,cy:cy,r:48},c);const ct=el('text',{x:cx,y:cy+6,'text-anchor':'middle'},c);ct.textContent='Ferry';
+})();
 </script>
 <button id="toTop" type="button" aria-label="Remonter en haut de la page" title="Remonter en haut de la page">↑</button>
 <script>(()=>{const b=document.getElementById("toTop");const f=()=>b.classList.toggle("on",scrollY>600);addEventListener("scroll",f,{passive:true});f();b.addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));})();</script>
